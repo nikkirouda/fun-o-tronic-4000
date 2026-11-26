@@ -764,6 +764,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-057b307b528e": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-05a772468858": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -804,8 +809,18 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-076be131a545": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-07dd3be67e4c": {
 "first_seen": "2026-11-09T15:34-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-08087525fa45": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -851,6 +866,16 @@
 },
 "brown-events-09be6e174867": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-0a275a0470d4": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-0a348a787ec5": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -1189,6 +1214,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-1621879ab701": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-1690830ae004": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -1321,6 +1351,11 @@
 },
 "brown-events-1c65639bd277": {
 "first_seen": "2026-11-23T16:57-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-1c9a267daa90": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -1534,6 +1569,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-2428e9be00cd": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-2444432ad3f3": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -1541,6 +1581,11 @@
 },
 "brown-events-2458ab36d3fe": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-245dde964fcf": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -1606,6 +1651,11 @@
 },
 "brown-events-25b67965ea50": {
 "first_seen": "2026-11-09T15:34-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-25e8a3985ba4": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -1716,6 +1766,11 @@
 },
 "brown-events-2a53d972bf69": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-2a56e8e885d3": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -2314,6 +2369,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-41a38c965b42": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-4265eebeb7e6": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -2584,6 +2644,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-4c3bf7fef296": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-4c56b2f098e6": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -2804,6 +2869,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-52b0b291f44c": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-52e186b3fb6c": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -3014,6 +3084,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-5956bdcb90a1": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-59593aa35d9d": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -3056,6 +3131,11 @@
 },
 "brown-events-5a6433e64233": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-5b71077a3b92": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -3294,6 +3374,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-65d4fd0e2b35": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-65dce921e1ec": {
 "first_seen": "2026-11-19T13:55-05:00",
 "on_sale": null,
@@ -3426,6 +3511,11 @@
 },
 "brown-events-6c676d13a9cf": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-6cab4ba1cb76": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -3934,6 +4024,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-7efc77aef5c3": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-7f27680f7cc4": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -3961,6 +4056,11 @@
 },
 "brown-events-7f9d92c27b0e": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-7fc4ef413b98": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -4319,6 +4419,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-902db725b710": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-90abd442175d": {
 "first_seen": "2026-11-07T21:00-05:00",
 "on_sale": null,
@@ -4361,6 +4466,11 @@
 },
 "brown-events-91289d7fec35": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-9151a0324617": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -4444,6 +4554,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-94e67af42cee": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-95115cf60163": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -4456,6 +4571,11 @@
 },
 "brown-events-95c35a494367": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-9602f89e712e": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -4479,8 +4599,18 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-97119caaa7bd": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-972edbe4b6de": {
 "first_seen": "2026-11-16T15:10-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-9734a12971b7": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -4714,6 +4844,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-a11188d297f3": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-a13285446748": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -4851,6 +4986,11 @@
 },
 "brown-events-a71eb319a901": {
 "first_seen": "2026-11-18T16:04-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-a7415a8ba194": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -5099,6 +5239,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-aef8a3e81c45": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-af50d8f974bf": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -5136,6 +5281,11 @@
 },
 "brown-events-b0cdebf13a0f": {
 "first_seen": "2026-11-09T15:34-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-b11844446238": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -5419,6 +5569,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-bab34c110ad0": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-baddaa5c927f": {
 "first_seen": "2026-11-12T13:02-05:00",
 "on_sale": null,
@@ -5661,6 +5816,11 @@
 },
 "brown-events-c4ccca5c6853": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-c5a00bcec1e8": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -5911,6 +6071,11 @@
 },
 "brown-events-d08b57039b79": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-d08dff290889": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -6881,6 +7046,11 @@
 },
 "brown-events-f997d82aab72": {
 "first_seen": "2026-11-09T15:34-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-fa8ac39dedf9": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -8087,7 +8257,7 @@
 "ch-shubertnh-5ae8b38eb4f0": {
 "first_seen": "2026-11-07T12:16-05:00",
 "on_sale": null,
-"ticket": false
+"ticket": true
 },
 "ch-shubertnh-61254174aec3": {
 "first_seen": "2026-11-07T12:16-05:00",
@@ -8311,6 +8481,11 @@
 },
 "ch-tdgarden-2654cb983f64": {
 "first_seen": "2026-11-07T12:16-05:00",
+"on_sale": null,
+"ticket": false
+},
+"ch-tdgarden-27272f8215ab": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -8672,7 +8847,7 @@
 "ch-tdgarden-eedf511c61d0": {
 "first_seen": "2026-11-07T12:16-05:00",
 "on_sale": null,
-"ticket": false
+"ticket": true
 },
 "ch-tdgarden-f0bd57375368": {
 "first_seen": "2026-11-07T12:16-05:00",
@@ -9051,6 +9226,11 @@
 },
 "college-sports-424cbae6176b": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-42ddb604f6fc": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -10089,6 +10269,11 @@
 "on_sale": "2026-08-14T00:00-04:00",
 "ticket": true
 },
+"comedy-connection-73054ce1c293": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "comedy-connection-74b9d8f4e5b9": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": "2026-06-03T11:00-04:00",
@@ -10223,6 +10408,11 @@
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": "2026-09-02T00:00-04:00",
 "ticket": true
+},
+"comedy-connection-a9594718e055": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
 },
 "comedy-connection-aa7758ba7664": {
 "first_seen": "2026-11-07T09:17-05:00",
@@ -10689,6 +10879,11 @@
 "on_sale": null,
 "ticket": false
 },
+"ics-riffraff-f4e5cc15bfdc": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "ics-riffraff-f8080ed03a1d": {
 "first_seen": "2026-11-09T09:41-05:00",
 "on_sale": null,
@@ -10704,6 +10899,11 @@
 "on_sale": null,
 "ticket": false
 },
+"ics-uptown-08f8853eeee6": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "ics-uptown-0de143fe5745": {
 "first_seen": "2026-11-15T12:19-05:00",
 "on_sale": null,
@@ -10711,6 +10911,16 @@
 },
 "ics-uptown-1e1a9dfe01c4": {
 "first_seen": "2026-11-15T12:19-05:00",
+"on_sale": null,
+"ticket": false
+},
+"ics-uptown-233bb2d6ffb1": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
+"ics-uptown-275a64ce691d": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -10731,6 +10941,11 @@
 },
 "ics-uptown-4c94255b0647": {
 "first_seen": "2026-11-23T16:57-05:00",
+"on_sale": null,
+"ticket": false
+},
+"ics-uptown-4cfe7e005207": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -11059,6 +11274,11 @@
 "on_sale": null,
 "ticket": true
 },
+"jpt-668228e5fa06": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "jpt-67e509be9efc": {
 "first_seen": "2026-11-07T16:51-05:00",
 "on_sale": null,
@@ -11129,6 +11349,11 @@
 "on_sale": null,
 "ticket": true
 },
+"jpt-8a3628cf2009": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "jpt-8a73052d7bcd": {
 "first_seen": "2026-11-07T16:51-05:00",
 "on_sale": null,
@@ -11161,6 +11386,11 @@
 },
 "jpt-92db7dbed7b0": {
 "first_seen": "2026-11-15T12:19-05:00",
+"on_sale": null,
+"ticket": true
+},
+"jpt-92ecf1fc84f0": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -11339,6 +11569,11 @@
 "on_sale": null,
 "ticket": true
 },
+"jpt-d003e03659d3": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "jpt-d2f11d212214": {
 "first_seen": "2026-11-15T12:19-05:00",
 "on_sale": null,
@@ -11414,8 +11649,18 @@
 "on_sale": null,
 "ticket": true
 },
+"jpt-f9a8638b0d4d": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "jpt-f9a9a79a9de1": {
 "first_seen": "2026-11-16T15:10-05:00",
+"on_sale": null,
+"ticket": true
+},
+"jpt-fa7c03e8b847": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -11884,6 +12129,11 @@
 "on_sale": null,
 "ticket": true
 },
+"odeum-4490af954b31": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "odeum-4ae64d063550": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -11986,6 +12236,11 @@
 },
 "odeum-c25647e9804d": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": true
+},
+"odeum-c7e674261457": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -12206,6 +12461,11 @@
 },
 "pm-gamm-130ba956b70e": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": true
+},
+"pm-gamm-1961a66160bc": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -14849,6 +15109,11 @@
 "on_sale": null,
 "ticket": true
 },
+"pro-woosox-686bd8bece5b": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "pro-woosox-6a6e01c2a342": {
 "first_seen": "2026-11-07T16:06-05:00",
 "on_sale": null,
@@ -14904,6 +15169,11 @@
 "on_sale": null,
 "ticket": true
 },
+"pro-woosox-8f55e7a9aef6": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "pro-woosox-92037c9cca93": {
 "first_seen": "2026-11-07T16:06-05:00",
 "on_sale": null,
@@ -14916,6 +15186,11 @@
 },
 "pro-woosox-95b190bc3e4a": {
 "first_seen": "2026-11-09T10:26-05:00",
+"on_sale": null,
+"ticket": true
+},
+"pro-woosox-963d1ca74506": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -15009,6 +15284,11 @@
 "on_sale": null,
 "ticket": true
 },
+"pro-woosox-cbef700c9198": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
 "pro-woosox-cc45ec4a36fa": {
 "first_seen": "2026-11-07T16:06-05:00",
 "on_sale": null,
@@ -15026,6 +15306,11 @@
 },
 "pro-woosox-ddecc2533962": {
 "first_seen": "2026-11-07T16:06-05:00",
+"on_sale": null,
+"ticket": true
+},
+"pro-woosox-e30732269aa9": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -15146,6 +15431,16 @@
 },
 "rhp-strand-5e4ef32f9734": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": true
+},
+"rhp-strand-5fb27acfd112": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": true
+},
+"rhp-strand-8519bf80cf54": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -15331,6 +15626,11 @@
 },
 "risd-engage-36ca3b157ee0": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"risd-engage-3bf4405ddc92": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -15679,6 +15979,11 @@
 "on_sale": null,
 "ticket": false
 },
+"sqs-as220-69ec229bcb9a": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "sqs-as220-751795846818": {
 "first_seen": "2026-11-07T18:51-05:00",
 "on_sale": null,
@@ -15779,6 +16084,11 @@
 "on_sale": null,
 "ticket": true
 },
+"sqs-as220-cdbc6ba264ed": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "sqs-as220-d00b658cc900": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -15786,6 +16096,11 @@
 },
 "sqs-as220-d070de8c06a8": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"sqs-as220-d0b741a27544": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -15979,6 +16294,11 @@
 "on_sale": null,
 "ticket": true
 },
+"sqs-longlive-0040fac1c6d3": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "sqs-longlive-039c04d6da0e": {
 "first_seen": "2026-11-07T12:16-05:00",
 "on_sale": null,
@@ -16084,6 +16404,11 @@
 "on_sale": null,
 "ticket": true
 },
+"sqs-longlive-4371300d9440": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "sqs-longlive-437344702269": {
 "first_seen": "2026-11-07T12:16-05:00",
 "on_sale": null,
@@ -16159,8 +16484,18 @@
 "on_sale": null,
 "ticket": false
 },
+"sqs-longlive-7889769e9a52": {
+"first_seen": "2026-11-26T14:28-05:00",
+"on_sale": null,
+"ticket": false
+},
 "sqs-longlive-7a0de36e3b43": {
 "first_seen": "2026-11-18T16:04-05:00",
+"on_sale": null,
+"ticket": false
+},
+"sqs-longlive-7a27b140f0a5": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -16171,6 +16506,11 @@
 },
 "sqs-longlive-7e60898a9443": {
 "first_seen": "2026-11-07T12:16-05:00",
+"on_sale": null,
+"ticket": false
+},
+"sqs-longlive-8169762952b0": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -16201,6 +16541,11 @@
 },
 "sqs-longlive-8b6244fb7b3c": {
 "first_seen": "2026-11-07T12:16-05:00",
+"on_sale": null,
+"ticket": false
+},
+"sqs-longlive-9248dd7f005d": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -16321,6 +16666,11 @@
 },
 "sqs-longlive-d56866c75e27": {
 "first_seen": "2026-11-07T12:16-05:00",
+"on_sale": null,
+"ticket": false
+},
+"sqs-longlive-d64c67a20979": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -16561,6 +16911,11 @@
 },
 "stadium-93f2e27a5084": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": true
+},
+"stadium-94d13433d48c": {
+"first_seen": "2026-11-26T14:28-05:00",
 "on_sale": null,
 "ticket": true
 },

@@ -1,171 +1,171 @@
 {
- "generated": "2026-11-23T16:57-05:00",
- "count": 2360,
+ "generated": "2026-11-26T14:28-05:00",
+ "count": 2062,
  "sources": {
   "alchemy": {
    "ok": true,
-   "count": 26,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 23,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "avon": {
    "ok": true,
-   "count": 23,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 17,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "brown_events": {
    "ok": true,
-   "count": 584,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 578,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "carbonhouse": {
    "ok": true,
-   "count": 61,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 59,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "carbonhouse_rss": {
    "ok": true,
-   "count": 171,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 170,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "college_sports": {
    "ok": true,
-   "count": 242,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 245,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "comedy_connection": {
    "ok": true,
    "count": 117,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "ics_feeds": {
    "ok": true,
-   "count": 40,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 41,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "indie_bookstores": {
    "ok": true,
    "count": 13,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "jane_pickens": {
    "ok": true,
-   "count": 77,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 79,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "machines": {
    "ok": true,
    "count": 1,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "narrows": {
    "ok": true,
    "count": 41,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "newport_classical": {
    "ok": true,
    "count": 58,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "nfl_windows": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "odeum": {
    "ok": true,
-   "count": 33,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 35,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "onsale_watch": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "patronmanager": {
    "ok": true,
-   "count": 314,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 310,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "pbruins": {
    "ok": true,
    "count": 26,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "pig": {
    "ok": true,
    "count": 2,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "pro_sports": {
    "ok": true,
-   "count": 238,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 237,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "rhp_venues": {
    "ok": true,
    "count": 51,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "riphil": {
    "ok": true,
    "count": 16,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "risd_engage": {
    "ok": true,
-   "count": 23,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 19,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "squarespace": {
    "ok": true,
-   "count": 88,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 89,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "stadium": {
    "ok": true,
-   "count": 37,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 35,
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "ticketmaster": {
    "ok": true,
    "count": 0,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "last_ok": "2026-11-26T14:28-05:00"
   },
   "tribe_sites": {
    "ok": true,
-   "count": 486,
-   "last_ok": "2026-11-23T16:57-05:00"
+   "count": 199,
+   "last_ok": "2026-11-26T14:28-05:00"
   }
  },
  "categories": {
-  "sports": 493,
-  "theater": 411,
-  "community": 330,
-  "talk": 273,
-  "music": 236,
-  "comedy": 169,
-  "film": 167,
-  "art": 113,
-  "classical": 61,
-  "food": 57,
-  "dance": 18,
-  "other": 17,
-  "festival": 13,
+  "sports": 504,
+  "theater": 392,
+  "talk": 243,
+  "music": 227,
+  "comedy": 164,
+  "film": 158,
+  "community": 110,
+  "art": 100,
+  "classical": 62,
+  "food": 56,
+  "dance": 19,
+  "other": 16,
+  "festival": 9,
   "family": 2
  },
  "cities": {
-  "Providence": 1501,
-  "Boston, MA": 217,
+  "Providence": 1207,
+  "Boston, MA": 216,
   "East Providence": 117,
-  "Warwick": 113,
-  "Worcester, MA": 108,
-  "Newport": 96,
-  "Smithfield": 45,
+  "Warwick": 112,
+  "Worcester, MA": 107,
+  "Newport": 97,
+  "Smithfield": 44,
   "Fall River": 41,
-  "Woonsocket": 39,
-  "East Greenwich": 34,
-  "New Haven, CT": 33,
+  "Woonsocket": 37,
+  "East Greenwich": 36,
+  "New Haven, CT": 32,
   "Kingston": 11,
   "Foxborough, MA": 4,
   "Pawtucket": 1
