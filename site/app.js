@@ -616,14 +616,19 @@
   $("#calPrev").onclick = () => { const [y, m] = S.calMonth.split("-").map(Number); S.calMonth = `${m === 1 ? y - 1 : y}-${String(m === 1 ? 12 : m - 1).padStart(2, "0")}`; render(); };
   $("#calNext").onclick = () => { const [y, m] = S.calMonth.split("-").map(Number); S.calMonth = `${m === 12 ? y + 1 : y}-${String(m === 12 ? 1 : m + 1).padStart(2, "0")}`; render(); };
 
+  // inline handlers are refused by the page's CSP; these two do their old jobs (security pass 2026-12-15)
+  document.addEventListener("error", ev => { const t = ev.target; if (t && t.tagName === "IMG" && t.classList.contains("hero")) t.remove(); }, true);
+  document.addEventListener("click", ev => { const t = ev.target; if (t && t.matches && t.matches("input[data-select]")) t.select(); });
+
   // --------------------------------------------------------------- map ---
   let map, layer;
   async function renderMap(list) {
     if (!window.L) {
       await Promise.all([
-        new Promise(r => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"; l.onload = r; document.head.appendChild(l); }),
-        new Promise(r => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"; s.onload = r; document.head.appendChild(s); }),
+        new Promise(r => { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"; l.integrity = "sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw=="; l.crossOrigin = "anonymous"; l.referrerPolicy = "no-referrer"; l.onload = r; document.head.appendChild(l); }),
+        new Promise(r => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"; s.integrity = "sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g=="; s.crossOrigin = "anonymous"; s.referrerPolicy = "no-referrer"; s.onload = r; s.onerror = r; document.head.appendChild(s); }),
       ]);
+      if (!window.L) { $("#map").textContent = "The map library did not load (or failed its integrity check)."; return; }
     }
     if (!map) {
       map = L.map("map", { zoomControl: true }).setView([41.8268, -71.4025], 12);
@@ -668,7 +673,7 @@
       const soon = soonLabel(e);
       const issue = `${REPO}/issues/new?title=${encodeURIComponent("Listing: " + e.title)}&body=${encodeURIComponent(`id: ${e.id}\nsource: ${e.source}\nwhat's wrong: `)}`;
       sh.innerHTML = `<div class="grip"></div><button class="close" aria-label="Close">×</button>
-        ${e.image ? `<img class="hero" src="${esc(e.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+        ${e.image ? `<img class="hero" src="${esc(e.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
         <div class="top" style="--cc:var(--c-${e.category})"><span class="cat">${CATS[e.category] || e.category}</span> <span class="flags">${flags(e)}</span></div>
         <h2>${esc(e.title)}</h2>
         ${e.performer && e.performer !== e.title ? `<div class="meta"><span>${esc(e.performer)}</span></div>` : ""}
@@ -867,7 +872,7 @@
         <div><b>Going.</b> ${S.going.size} booked. The day's tile shows it first and dims the rest; it lives under ★ too.</div>
         <div><b>Mood.</b> Quiet night ↔ big night. Tilts <i>Best for you</i>, Surprise me and the calendar's picks; the list itself stays as sorted.<div class="mood-row">🕯 Quiet <input type="range" id="moodSheet" min="0" max="100" value="${S.mood}"> Big 🎆</div></div>
         <div><label class="tog"><input type="checkbox" id="groupTog" ${S.group ? "checked" : ""}> Group a production's performances into one card</label></div>
-        <div><b>Calendar feed.</b> Everything in one subscribable calendar. In Google Calendar: <i>Other calendars → + → From URL</i>, paste:<br><input type="url" readonly value="${esc(feed)}" onclick="this.select()"></div>
+        <div><b>Calendar feed.</b> Everything in one subscribable calendar. In Google Calendar: <i>Other calendars → + → From URL</i>, paste:<br><input type="url" readonly value="${esc(feed)}" data-select></div>
         <div><b>Install.</b> On your phone: browser menu → <i>Add to Home screen</i>. It opens like an app.</div>
         <div><b>Taste.</b> Stars, opens, ticket taps and ✕ teach the ranking (<i>Best for you</i>, Surprise me, calendar picks). Nothing leaves this browser. <button class="linkish" id="copyTaste">Copy a summary for the staff</button> · <button class="linkish" id="resetTaste">reset taste</button></div>
         <div><b>Data.</b> Stars and filters live only in this browser. <button class="linkish" id="clearAll">Forget everything</button></div>
