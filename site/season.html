@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-LiiZhx9Hl/w7ZLPQ5v6OChHehg3Xd2hYpJ8hlbM03rg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<!-- the script below is allowed by its hash: edit it, and re-hash it here (security pass 2026-12-15) -->
 <title>Season at a glance — Fun-o-tronic 4000</title>
 <link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,6 +48,7 @@
   <a class="back" href="./">← Back to the listings</a>
 </main>
 <script>
+document.addEventListener("error", ev => { const t = ev.target; if (t && t.tagName === "IMG" && t.dataset.ph != null) { const d = document.createElement("div"); d.className = "ph"; d.textContent = t.dataset.ph; t.replaceWith(d); } }, true);
 (async () => {
   const TZ = "America/New_York";
   const fmt = (d, o) => new Intl.DateTimeFormat("en-US", { timeZone: TZ, ...o }).format(new Date(d));
@@ -73,7 +76,7 @@
       const e = g[0], last = g[g.length - 1];
       const d = document.createElement("article"); d.className = "poster"; d.style.setProperty("--cc", `var(--c-${e.category})`);
       const sameMonth = fmt(e.start, { month: "short" }) === fmt(last.start, { month: "short" });
-      d.innerHTML = `${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph>${esc(e.title.slice(0, 1))}</div>'">` : `<div class="ph">${esc(e.title.slice(0, 1))}</div>`}
+      d.innerHTML = `${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(e.title.slice(0, 1))}">` : `<div class="ph">${esc(e.title.slice(0, 1))}</div>`}
         <div class="pb"><h3>${esc(e.title)}</h3>
         <div class="dates"><b>${fmt(e.start, { month: "short", day: "numeric" })} – ${fmt(last.start, { month: sameMonth ? undefined : "short", day: "numeric" })}</b> · ${g.length} performances${e.venue !== org ? ` · ${esc(e.venue)}` : ""}${e.price_min != null ? ` · from $${Math.round(e.price_min)}` : ""}</div>
         ${e.summary ? `<p class="sum">${esc(e.summary)}</p>` : ""}
