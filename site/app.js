@@ -41,7 +41,7 @@
     hidden: new Set(LS("hidden", [])), hiddenVenues: new Set(LS("hiddenVenues", [])),
     follows: LS("follows", []), taste: LS("taste", { cat: {}, venue: {}, tag: {}, source: {}, n: 0 }),
     votes: LS("votes", {}), lastVisit: LS("lastVisit", null), mode: "browse", // browse | stars | new | shortlist
-    shortlist: null, shortlistFrom: "", mine: LS("mine", null), busy: [], hideBusy: LS("hideBusy", true), mineIgnore: LS("mineIgnore", ["antarctica"]), nflMode: LS("nflMode", "all"), nfl: [],
+    shortlist: null, shortlistFrom: "", mine: LS("mine", null), busy: [], mineIgnore: LS("mineIgnore", ["antarctica"]), nflMode: LS("nflMode", "all"), nfl: [],
   };
   Object.assign(S, LS("filters", {}));
   if (Array.isArray(S.cats)) S.cats = new Set(S.cats);
@@ -57,8 +57,6 @@
   const dayKey = d => fmt(d, { year: "numeric", month: "2-digit", day: "2-digit" }).replace(/(\d+)\/(\d+)\/(\d+)/, "$3-$1-$2");
   const todayKey = () => dayKey(new Date());
   function addDays(key, n) { const [y, m, d] = key.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); }
-  // Days you've said "show them anyway" for (visitors in, still want to go out). Past days drop off.
-  S.openDays = new Set(LS("openDays", []).filter(d => d >= todayKey()));
   function dow(key) { const [y, m, d] = key.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); }
   function range() {
     const t = todayKey();
@@ -179,11 +177,19 @@
     const st = e._t, en = e.end ? new Date(e.end).getTime() : st + 2 * 36e5;
     return S.busy.find(b => !b.allDay && b._s < en && b._e > st && !S.going.has(e.id)) || null;
   }
-  function cantAttend(e) {
-    if (!S.hideBusy || S.going.has(e.id) || S.openDays.has(e._day)) return false;  // you said go anyway
-    if (S.goingDays && S.goingDays.has(e._day)) return true;               // the day is spoken for
-    if (S.busy.some(b => b.allDay && b.start.slice(0, 10) <= e._day && b.end.slice(0, 10) > e._day)) return true;  // away all day
-    return !!busyAt(e);                                                      // overlaps an appointment
+  // The calendar never hides a listing (Captain's word 2026-12-20: visitors in, he still wants to see what's on).
+  // It warns instead: the entry (or booking) this listing runs into, as a short label and a full sentence.
+  function clash(e) {
+    if (S.going.has(e.id)) return null;
+    const bz = busyAt(e);
+    if (bz) return { short: "YOU'RE BUSY", text: `You're busy then: ${bz.title || "an appointment"}, ${timeStr({ start: bz.start })}–${timeStr({ start: bz.end })}` };
+    const all = S.busy.filter(b => b.allDay && b.start.slice(0, 10) <= e._day && b.end.slice(0, 10) > e._day);
+    if (all.length) return { short: "ON YOUR CALENDAR", text: `On your calendar that day: ${[...new Set(all.map(b => b.title || "an all-day entry"))].join(", ")}` };
+    if (S.goingDays && S.goingDays.has(e._day)) {
+      const g = S.events.filter(x => S.going.has(x.id) && x._day === e._day);
+      if (g.length) return { short: "ALREADY GOING OUT", text: `You're already going out that day: ${g.map(x => x.title + (x.all_day ? "" : " at " + timeStr(x))).join(", ")}` };
+    }
+    return null;
   }
   function refreshGoingDays() { S.goingDays = new Set(S.events.filter(e => S.going.has(e.id)).map(e => e._day)); }
   // 🏈 the NFL caution: games (all, or Patriots only) that overlap a listing — a reminder, never a block
@@ -199,20 +205,12 @@
     const first = games[0], last = games[games.length - 1];
     return games.length === 1 ? `${first.title} ${first.tba ? "(time TBA)" : timeStr({ start: first.start })}` : `${games.length} games, ${timeStr({ start: first.start })}–${timeStr({ start: last.end })}`;
   }
-  // ------------------------------------- go anyway: override calendar blocks ---
-  function blockedDay(day) {  // does your calendar (or a booking) hold this day back?
-    if (!S.hideBusy) return false;
-    return busyOn(day).length > 0 || !!(S.goingDays && S.goingDays.has(day));
-  }
-  function whyBlocked(day) {
+  // ------------------------------------------- calendar warnings (never a block) ---
+  function clashDay(day) { return busyOn(day).length > 0 || !!(S.goingDays && S.goingDays.has(day)); }
+  function whyClash(day) {
     const t = [...new Set(busyOn(day).map(b => b.title).filter(Boolean))];
     const g = S.events.filter(e => S.going.has(e.id) && e._day === day).map(e => "going to " + e.title);
     return [...t, ...g].join(", ");
-  }
-  function setOpen(days, on) {
-    for (const d of days) { if (on) S.openDays.add(d); else S.openDays.delete(d); }
-    save("openDays", [...S.openDays]); S.shown = 60; render();
-    toast(on ? `Showing ${days.length === 1 ? dayLabel(days[0])[0] : days.length + " days"} anyway. Your calendar stays as it is` : "Calendar blocks back on");
   }
   function rangeDays() {  // the days in the current date window, capped so "everything" stays cheap
     if (S.mode !== "browse" || S.when === "all") return [];
@@ -220,21 +218,14 @@
     for (let d = a; d <= b && out.length < 31; d = addDays(d, 1)) out.push(d);
     return out;
   }
-  function goAnywayBar() {
-    if (!S.hideBusy || !(S.busy.length || (S.goingDays && S.goingDays.size))) return null;
-    const days = rangeDays(), blocked = days.filter(d => blockedDay(d) && !S.openDays.has(d)), opened = days.filter(d => S.openDays.has(d) && blockedDay(d));
-    if (!blocked.length && !opened.length) return null;
+  function clashBar() {
+    if (!(S.busy.length || (S.goingDays && S.goingDays.size))) return null;
+    const days = rangeDays().filter(clashDay);
+    if (!days.length) return null;
     const name = ds => ds.length <= 3 ? ds.map(d => dayLabel(d)[0]).join(", ").replace(/, ([^,]*)$/, " & $1") : ds.length + " days";
-    const why = [...new Set(blocked.map(whyBlocked).filter(Boolean))].join("; ");
-    const bar = document.createElement("div"); bar.className = "listbar goanyway";
-    bar.innerHTML = (blocked.length
-        ? `<span>📅 Your calendar is holding back <b>${esc(name(blocked))}</b>${why ? `<span class="fine"> (${esc(why.length > 90 ? why.slice(0, 88) + "…" : why)})</span>` : ""}</span>
-           <button class="btn" data-go="open">🎉 Show ${blocked.length === 1 ? "it" : "them"} anyway</button>`
-        : "") +
-      (opened.length
-        ? `<span>${blocked.length ? "" : "🎉 "}Showing <b>${esc(name(opened))}</b> despite your calendar</span> <button class="linkish" data-go="close">hide again</button>`
-        : "");
-    $$("[data-go]", bar).forEach(b => b.onclick = () => b.dataset.go === "open" ? setOpen(blocked, true) : setOpen(opened, false));
+    const why = [...new Set(days.map(whyClash).filter(Boolean))].join("; ");
+    const bar = document.createElement("div"); bar.className = "listbar clashbar";
+    bar.innerHTML = `<span>⚠ <b>Your calendar has something on ${esc(name(days))}</b>${why ? `<span class="fine"> (${esc(why.length > 90 ? why.slice(0, 88) + "…" : why)})</span>` : ""}. Nothing is hidden; listings that clash carry a warning.</span>`;
     return bar;
   }
   function busyOn(day) { return S.busy.filter(b => b._day === day || (b.allDay && b.start.slice(0, 10) <= day && b.end.slice(0, 10) > day)); }
@@ -313,12 +304,11 @@
   function matches(e, ignoreWhen = false) {
     if (S.mode === "shortlist") return S.shortlist && S.shortlist.has(e.id);
     if (S.hidden.has(e.id) || S.hiddenVenues.has(e.venue_id)) return false;
-    if (S.mode === "stars") return (S.stars.has(e.id) || S.going.has(e.id)) && e._t > Date.now() - 6 * 36e5;  // saved things stay visible even on busy days
+    if (S.mode === "stars") return (S.stars.has(e.id) || S.going.has(e.id)) && e._t > Date.now() - 6 * 36e5;
     if (S.seenRuns.has(runKey(e)) && !S.going.has(e.id)) return false;
     // today: anything begun, ended, or starting within 45 minutes drops off (Captain's word 2026-11-18) —
     // too late to get there. All-day listings stay; My events keeps everything.
     if (e._day === todayKey() && !e.all_day && e._t - Date.now() < 45 * 6e4) return false;
-    if (cantAttend(e)) return false;
     if (S.mode === "new" && !(S.newIds.has(e.id) || S.followIds.has(e.id))) return false;
     if (!ignoreWhen && S.mode === "browse") { const [a, b] = range(); if (e._day < a || e._day > b) return false; }
     if (S.going.has(e.id) && S.mode === "browse") return true;  // your booking is never filtered out by chips, area or venue
@@ -389,9 +379,7 @@
     $(".sum", n).textContent = e.summary || "";
     if (perfs.length > 1) { const last = perfs[perfs.length - 1]; $(".run", n).textContent = `Runs through ${fmt(new Date(last.start), { month: "short", day: "numeric" })} · ${perfs.length} performances`; }
     if (S.going.has(e.id)) n.classList.add("going");
-    else if (S.openDays.has(e._day)) { /* opened up despite the calendar: full strength, the flag still shows */ }
-    else if (busyAt(e)) n.classList.add("busy");
-    else if (S.going.size && [...S.going].some(id => { const g = S.events.find(x => x.id === id); return g && g._day === e._day && !g.all_day && !e.all_day && Math.abs(g._t - e._t) < 4 * 36e5; })) n.classList.add("busy");
+    else { const cl = clash(e); if (cl) { n.classList.add("clash"); const w = $(".clashline", n); w.textContent = "⚠ " + cl.text; w.hidden = false; } }
     const st = $(".star", n); st.textContent = S.stars.has(e.id) ? "★" : "☆"; st.classList.toggle("on", S.stars.has(e.id));
     st.onclick = ev => { ev.stopPropagation(); toggleStar(e); st.textContent = S.stars.has(e.id) ? "★" : "☆"; st.classList.toggle("on", S.stars.has(e.id)); };
     $(".nope", n).onclick = ev => { ev.stopPropagation(); nope(e, perfs); };
@@ -401,7 +389,7 @@
   function flags(e) {
     const f = [];
     if (S.going.has(e.id)) f.push(`<span class="flag going">✓ GOING</span>`);
-    const bz = busyAt(e); if (bz) f.push(`<span class="flag busy" title="${esc(bz.title)}">⏰ YOU'RE BUSY</span>`);
+    const cl = clash(e); if (cl) f.push(`<span class="flag busy" title="${esc(cl.text)}">⚠ ${cl.short}</span>`);
     const nf = nflAt(e); if (nf.length) f.push(`<span class="flag nfl" title="${esc(nf.map(g => g.title + " " + timeStr({ start: g.start })).join(" · "))}">🏈 ${nf.some(g => g.patriots) ? "PATRIOTS" : "NFL"}</span>`);
     if (e.is_free) f.push(`<span class="flag free">FREE</span>`);
     if (S.newIds && S.newIds.has(e.id)) f.push(`<span class="flag new">NEW</span>`);
@@ -431,7 +419,6 @@
     { key: "ticketsOnly", off: false, says: () => "without a ticket link" },
     { key: "maxPrice", off: null, says: () => `over $${S.maxPrice}` },
     { key: "cats", off: new Set(), says: () => "in other categories", on: v => v.size > 0 },
-    { key: "hideBusy", off: false, says: () => "on days or at times your calendar says you can't go", saveAs: "hideBusy" },
   ];
   function hiddenNote(shown) {
     if (S.mode !== "browse") return null;
@@ -457,7 +444,7 @@
   function renderList(list) {
     const root = $("#listView"); root.innerHTML = "";
     if (S.mode === "stars") { renderMyEvents(root, list); return; }
-    const ga = goAnywayBar(); if (ga) root.appendChild(ga);
+    const ga = clashBar(); if (ga) root.appendChild(ga);
     if (!list.length) {
       root.insertAdjacentHTML("beforeend", `<div class="empty"><h3>${S.mode === "stars" ? "Nothing saved yet" : S.mode === "new" ? "Nothing new, nothing followed" : "Nothing here"}</h3><p>${S.mode === "stars" ? "Tap ☆ on anything that looks like fun." : S.mode === "new" ? "Follow a venue, artist or word under ⋯ and it will show up here." : "Try a wider date range, fewer categories, or clear the search."}</p>${S.mode === "browse" ? `<button class="more" id="widen">Show the next 30 days instead</button>` : ""}</div>`);
       const w = $("#widen"); if (w) w.onclick = () => setWhen("month");
@@ -549,7 +536,7 @@
     $("#calTitle").textContent = fmt(new Date(Date.UTC(y, m - 1, 1, 17)), { month: "long", year: "numeric" });
     const byDay = {};
     for (const e of list) (byDay[e._day] ||= []).push(e);
-    const cb = $("#calBar"); cb.innerHTML = ""; const ga = goAnywayBar(); if (ga) cb.appendChild(ga);
+    const cb = $("#calBar"); cb.innerHTML = ""; const ga = clashBar(); if (ga) cb.appendChild(ga);
     const grid = $("#calGrid"); grid.innerHTML = "";
     for (const d of ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"]) { const x = document.createElement("div"); x.className = "dow"; x.textContent = d; grid.appendChild(x); }
     const first = `${S.calMonth}-01`; const pad = dow(first);
@@ -577,7 +564,7 @@
         }
       }
       const goingHere = evs.filter(e => S.going.has(e.id));
-      if (goingHere.length) { top = S.hideBusy && !S.openDays.has(key) ? [] : top.filter(g => !S.going.has(g[0].id)).slice(0, 6 - goingHere.length); top.unshift(...goingHere.map(e => [e])); }
+      if (goingHere.length) { top = top.filter(g => !S.going.has(g[0].id)).slice(0, 6 - goingHere.length); top.unshift(...goingHere.map(e => [e])); }
       const shown = top.reduce((n, g) => n + g.length, 0);
       const nflToday = nflOn(key);
       c.innerHTML = `<span class="n">${d}${goingDay ? ` <i class="goingdot" title="You're going">✓</i>` : ""}${nflToday.length ? ` <i class="nfldot" title="${esc(nflToday.map(g => g.title + " " + (g.tba ? "TBA" : timeStr({ start: g.start }))).join(" · "))}">🏈${nflToday.some(g => g.patriots) ? "" : ""}</i>` : ""}${WX && WX.days[key] && wide ? ` <small class="wxd">${WX.days[key].icon}${WX.days[key].hi ?? ""}°</small>` : ""}</span>` +
@@ -588,7 +575,7 @@
       const [ra, rb] = S.when !== "all" && S.mode === "browse" ? range() : [null, null];
       if (ra && key >= ra && key <= rb) c.classList.add("inwin");
       if (key < t || (ra && (key < ra || key > rb))) c.style.opacity = .4;
-      c.onclick = ev => { const a = ev.target.closest("a.ev"); if (a) { ev.stopPropagation(); openSheet(S.events.find(e => e.id === a.dataset.id)); return; } S.calSel = key; renderCal(list); if (evs.length || blockedDay(key)) openDaySheet(key, evs); };
+      c.onclick = ev => { const a = ev.target.closest("a.ev"); if (a) { ev.stopPropagation(); openSheet(S.events.find(e => e.id === a.dataset.id)); return; } S.calSel = key; renderCal(list); if (evs.length || clashDay(key)) openDaySheet(key, evs); };
       grid.appendChild(c);
     }
     const dayRoot = $("#calDay"); dayRoot.innerHTML = "";
@@ -607,9 +594,8 @@
     const going = sortedDay.filter(e => S.going.has(e.id));
     openSheet(null, `<h2>${esc(a)} <small style="font-weight:400;color:var(--ink2)">${esc(b)}</small></h2>
       <p class="fine">${evs.length} event${evs.length === 1 ? "" : "s"} · best first${going.length ? ` · <b style="color:var(--ok)">you're going to ${esc(going[0].title)}${going.length > 1 ? " and " + (going.length - 1) + " more" : ""}</b>` : ""}</p>
-      ${blockedDay(key) ? `<p class="listbar goanyway">${S.openDays.has(key) ? `🎉 Showing this day despite your calendar (${esc(whyBlocked(key))}) <button class="linkish" id="dayGo">hide again</button>` : `📅 Your calendar holds this day back (${esc(whyBlocked(key))}) <button class="btn" id="dayGo">🎉 Show it anyway</button>`}</p>` : ""}
+      ${clashDay(key) ? `<p class="listbar clashbar">⚠ <b>On your calendar this day:</b> ${esc(whyClash(key))}. Nothing is hidden.</p>` : ""}
       <div class="list-sm" id="daySheetList"></div>`);
-    const dg = $("#dayGo"); if (dg) dg.onclick = () => { setOpen([key], !S.openDays.has(key)); closeSheet(); };
     const root = $("#daySheetList");
     for (const e of sortedDay) root.appendChild(card(e));
   }
@@ -683,6 +669,7 @@
           ${e.price_text || e.price_min != null || e.is_free ? `<span>🎟 <b>${esc(priceStr(e))}</b>${e.price_text && priceStr(e) !== e.price_text ? ` <small>(${esc(e.price_text)})</small>` : ""}</span>` : ""}
           ${e.on_sale ? `<span>🕗 Tickets on sale ${fmt(new Date(e.on_sale), { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}</span>` : ""}
           ${note ? `<span>🚗 ${esc(note)}</span>` : ""}
+          ${clash(e) ? `<span class="clash-line">⚠ ${esc(clash(e).text)}. A warning, not a block.</span>` : ""}
           ${nflAt(e).length ? `<span class="nfl-line">🏈 <b>Football at the same time:</b> ${esc(nflAt(e).map(g => `${g.title.replace("@", "at")} ${g.tba ? "(time TBA)" : timeStr({ start: g.start })}${g.tv ? " on " + g.tv : ""}`).join(" · "))}. A reminder, not a verdict.</span>` : ""}
         </div>
         <div class="actions">
@@ -862,10 +849,9 @@
           <input type="text" id="followIn" placeholder="e.g. trinity, odeum, dave matthews, jazz" value="${esc(S.follows.join(", "))}"><button class="btn" id="followSave" style="margin-top:6px">Save follows</button></div>
         <div><b>Hidden.</b> ${S.hidden.size} event${S.hidden.size === 1 ? "" : "s"}${hv.length ? `, venues: ${esc(hv.join(", "))}` : ""}. <button class="linkish" id="unhide">Unhide everything</button></div>
         <div><b>Seen.</b> ${S.seenRuns.size} run${S.seenRuns.size === 1 ? "" : "s"} retired (a show you marked Going and attended, or tapped "Seen it"). <button class="linkish" id="unseen">Bring them back</button></div>
-        <div><b>Your calendar (private).</b> Import the file the staff emailed you: booked shows become Going, other appointments show as busy. It is stored only in this browser and never published.<br>
+        <div><b>Your calendar (private).</b> Import the file the staff emailed you: booked shows become Going, other appointments show as a warning on anything they clash with. Nothing is ever hidden because of your calendar. It is stored only in this browser and never published.<br>
           <input type="file" id="mineFile" accept="application/json,.json" style="margin-top:6px">
           ${S.mine ? `<div class="fine">✓ on · ${S.mine.going.length} shows marked, ${S.busy.length} busy windows, built ${fmt(new Date(S.mine.generated), { month: "short", day: "numeric" })} · <button class="linkish" id="mineClear">remove</button></div>` : ""}</div>
-        <div><label class="tog"><input type="checkbox" id="hideBusyTog" ${S.hideBusy ? "checked" : ""}> Hide what I can't attend (busy windows, days I'm away, days I'm already going somewhere)</label></div>
         <div><b>🏈 Football caution.</b> Flags listings that overlap an NFL game (kickoff to final), on cards, in the sheet and on game days in the calendar. A reminder, never a block.<br>
           <select id="nflMode"><option value="all" ${S.nflMode === "all" ? "selected" : ""}>Every game (fantasy season)</option><option value="patriots" ${S.nflMode === "patriots" ? "selected" : ""}>Patriots games only</option><option value="off" ${S.nflMode === "off" ? "selected" : ""}>Off</option></select></div>
         <div><b>Ignore calendar entries containing</b> (reminders, chores — comma-separated):<br><input type="text" id="mineIgnore" value="${esc((S.mineIgnore || []).join(", "))}" placeholder="e.g. antarctica, garden, boiler"><button class="btn" id="mineIgnoreSave" style="margin-top:6px">Save</button></div>
@@ -885,7 +871,6 @@
     $("#unseen").onclick = () => { S.seenRuns.clear(); persist(); closeSheet(); render(); toast("Seen runs restored"); };
     $("#unhide").onclick = () => { S.hidden.clear(); S.hiddenVenues.clear(); persist(); buildVenueSel(); closeSheet(); render(); toast("Everything unhidden"); };
     $("#groupTog").onchange = e => { S.group = e.target.checked; persist(); render(); };
-    $("#hideBusyTog").onchange = e => { S.hideBusy = e.target.checked; save("hideBusy", S.hideBusy); render(); };
     $("#nflMode").onchange = e => { S.nflMode = e.target.value; save("nflMode", S.nflMode); render(); };
     $("#mineIgnoreSave").onclick = async () => { S.mineIgnore = $("#mineIgnore").value.split(",").map(x => x.trim()).filter(Boolean); save("mineIgnore", S.mineIgnore); closeSheet(); await loadMine(); render(); toast(`Ignoring ${S.mineIgnore.length} pattern${S.mineIgnore.length === 1 ? "" : "s"}`); };
     $("#moodSheet").oninput = e => { S.mood = Number(e.target.value); $("#mood").value = S.mood; persist(); };
