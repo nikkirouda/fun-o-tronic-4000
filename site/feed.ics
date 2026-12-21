@@ -4,400 +4,15 @@ PRODID:-//Fun-o-tronic 4000//EN
 X-WR-CALNAME:Fun-o-tronic 4000 — RI events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:A Christmas Carol
-DTSTART;TZID="UTC-05:00":20261220T120000
-UID:pm-trinity-ae0ecd94e59c@funotronic
-DESCRIPTION:Ongoing Holiday Sale: Give your 2026 a grand finale. Use promo
-  code HAM for $10 off Prime and Main tickets to the performance on Dec. 31
-  at 6 pm .\nhttps://trinityrep.my.salesforce-sites.com/ticket/#/instances/
- a0FQr00000NRD5ZMAX
-LOCATION:Dowling Theater\, Providence
-URL:https://www.trinityrep.com/shows/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All Eyes On You: A Celebration of The All Seeing Eye
-DTSTART;TZID="UTC-05:00":20261220T120000
-DTEND;TZID="UTC-05:00":20261220T190000
-UID:sqs-longlive-465835a969f5@funotronic
-DESCRIPTION:A day to celebrate one of the beers that started it all\, the 
- one that put us on the map\, the brew that makes everyone who tries it an 
- instant fan: The All Seeing Eye. This classic New England style hazy IPAs 
- features the alchemical hop blend of Citra + Simcoe and Kohatu hops. It is
-  the ultimate citrusy IPA with flavors of pineapple\, mango and fresh sque
- ezed OJ. These flavors shine in different way\nhttps://www.longlivebeerwor
- ks.com/pop-ups/2026/12/20/all-eyes-on-you-a-celebration-of-the-all-seeing-
- eye
-LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/2026/12/20/all-eyes-on-you-a
- -celebration-of-the-all-seeing-eye
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blue Man Group – A New Holiday Surprise
-DTSTART;TZID="UTC-05:00":20261220T120000
-DTEND;TZID="UTC-05:00":20261223T190000
-UID:ch-boch-99bcb11094f4@funotronic
-DESCRIPTION:BLUE MAN GROUP returns to Boston this December with its first-
- ever holiday production! The brand-new show features classic holiday music
-  performed on Blue Man Group's iconic custom instruments\, while following
-  the Blue Men as they discover…\nhttps://www.ticketmaster.com/venue/8248
- ?attractionId=1033805&brand=WANGTHEATRE
-LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
-URL:https://www.bochcenter.org/events/detail/bmg
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:South County BBQ Pop-Up
-DTSTART;TZID="UTC-05:00":20261220T120000
-DTEND;TZID="UTC-05:00":20261220T170000
-UID:sqs-longlive-202b4fc9628d@funotronic
-DESCRIPTION:South County Barbeque is a Rhode Island based\, mobile food se
- rvice and catering company that features traditional wood fired meats\, sa
- vory sides\, and unique smoked creations.\nhttps://www.longlivebeerworks.c
- om/pop-ups/2024/3/7/south-county-bbq-pop-up-gtyjn-w9tka-e76jk-w4rpj-a94k7
-LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/2024/3/7/south-county-bbq-po
- p-up-gtyjn-w9tka-e76jk-w4rpj-a94k7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Anthony Williams' Urban Nutcracker
-DTSTART;TZID="UTC-05:00":20261220T130000
-DTEND;TZID="UTC-05:00":20261220T173000
-UID:ch-boch-ebfba11914f1@funotronic
-DESCRIPTION:Anthony Williams’ URBAN NUTCRACKER \, the modern Boston-cent
- ric holiday classic\, returns to the Shubert Theatre for the 2026 holiday 
- season!\nhttps://www.ticketmaster.com/venue/8763?attractionId=804491
-LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
-URL:https://www.bochcenter.org/events/detail/urbannutcracker
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boston Bruins vs Philadelphia Flyers
-DTSTART;TZID="UTC-05:00":20261220T130000
-UID:pro-bruins-78c013012639@funotronic
-DESCRIPTION:Boston Bruins host the Philadelphia Flyers at TD Garden.\nresa
- le from $90\nhttps://www.nhl.com/bruins/tickets
-LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
-URL:https://www.nhl.com/bruins/tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bryant Men's Basketball vs University of Delaware
-DTSTART;TZID="UTC-05:00":20261220T130000
-UID:college-sports-424cbae6176b@funotronic
-DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12507&amp\;sp
- ort_id=7
-LOCATION:Chace Athletic Center\, Smithfield
-URL:https://bryantbulldogs.com/calendar.aspx?game_id=12507&amp;sport_id=7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hell's Kitchen
-DTSTART;TZID="UTC-05:00":20261220T130000
-UID:carbonhouse-00541c42d25d@funotronic
-DESCRIPTION:Welcome to HELL’S KITCHEN\, the hit musical from 17-time Gra
- mmy® Award winning Alicia Keys — inspired by her life\, her music\, and
-  her community.Your journey begins with Ali\, a 17-year-old girl full of f
- ire\, searching for freedom\, passion…\nhttps://ppac.evenue.net/event/P2
- 6/HELL07
-LOCATION:Providence Performing Arts Center\, 220 Weybosset St
-URL:https://www.ppacri.org/events/detail/hells-kitchen
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Providence College Women's Basketball vs Villanova - Sunday Funday
-  In Friartown
-DTSTART;TZID="UTC-05:00":20261220T130000
-UID:college-sports-a8ad27dd2be2@funotronic
-DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=12865&amp\;spor
- t_id=11
-LOCATION:Alumni Hall\, Providence
-URL:https://admin.friars.com/calendar.aspx?game_id=12865&amp;sport_id=11
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sip & Sculpt Class w/ Pottery with a Purpose (Ticketed)
-DTSTART;TZID="UTC-05:00":20261220T130000
-DTEND;TZID="UTC-05:00":20261220T150000
-UID:sqs-longlive-0ce59b3a950f@funotronic
-DESCRIPTION:Grab a drink and join us for this inclusive\, beginner-friendl
- y pottery workshop with Pottery with a Purpose! First\, their expert host 
- will cover all the basics\, and with step-by-step instructions\, you'll le
- arn to handbuild a pinch pot. Then\, you'll learn how to sculpt and decora
- te your pot into a variety of functional pottery pieces like a vase\, hang
- ing planters\, pot for an air plant\, candle holde\nhttps://www.longlivebe
- erworks.com/pop-ups/2025/6/pottery-class-txjlc-3xpak-rkhkl-fheld-6dkg8-t98
- 6p-kflzk-kxfgy-np2sf
-LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/2025/6/pottery-class-txjlc-3
- xpak-rkhkl-fheld-6dkg8-t986p-kflzk-kxfgy-np2sf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Nutcracker
-DTSTART;TZID="UTC-05:00":20261220T130000
-DTEND;TZID="UTC-05:00":20261227T130000
-UID:carbonhouse-cc36faee9c96@funotronic
-DESCRIPTION:THIS EVENT TAKES PLACE AT THE VETS LOCATED AT 1 AVENUE OF THE 
- ARTS\, PROVIDENCE RI.A cherished holiday tradition returns\, bringing spar
- kle\, magic\, and Rhode Island charm to the holiday season.\nhttps://theve
- ts.evenue.net/events/NT26
-LOCATION:Providence Performing Arts Center\, 220 Weybosset St
-URL:https://www.ppacri.org/events/detail/the-nutcracker-4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:URI Women's Basketball vs CCSU
-DTSTART;TZID="UTC-05:00":20261220T130000
-UID:college-sports-26db8823381c@funotronic
-DESCRIPTION:https://gorhody.com/calendar.aspx?game_id=12152&amp\;sport_id=
- 10
-LOCATION:Thomas M. Ryan Center\, Kingston
-URL:https://gorhody.com/calendar.aspx?game_id=12152&amp;sport_id=10
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Violin River Holiday Show
-DTSTART;TZID="UTC-05:00":20261220T130000
-DTEND;TZID="UTC-05:00":20261220T170000
-UID:alchemy-7b3eda912503@funotronic
-DESCRIPTION:Live Music 1-4m Violin River performs the music of The Gratefu
- l Dead EARLY SHOW 1-4PM NO COVER ALL AGES\nLive Music 1-4m Violin River pe
- rforms the music of The Grateful Dead EARLY SHOW \nhttps://alchemyri.net/p
- rovidence-downtown-alchemy-events
-LOCATION:Alchemy\, 71 Richmond St
-URL:https://alchemyri.net/providence-downtown-alchemy-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Christmas Carol
-DTSTART;TZID="UTC-05:00":20261220T140000
-UID:stadium-17f627118631@funotronic
-DESCRIPTION:Celebrate the holiday season with the redemption story of Eben
- ezer Scrooge\, a bitter man who is…\n$29\nhttps://www.stadiumtheatre.com
- /shows-tickets
-LOCATION:Stadium Theatre\, 28 Monument Sq
-URL:https://www.stadiumtheatre.com/events/christmas-carol
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Charles Dickens' "A Christmas Carol"
-DTSTART;TZID="UTC-05:00":20261220T140000
-UID:ch-boch-79bbb6dbe3b5@funotronic
-DESCRIPTION:USE CODE BOCHXMAS TO SAVE 10% ON TICKETS! Experience the magic
-  of Victorian England and rediscover the heart and soul of the holiday sea
- son!\nhttps://purchase.emersontheatres.org/EventAvailability?EventId=30401
- &_gl=1*zqayiv*_ga*Njk1NjgxMTM0LjE3ODA1OTg2MDI.*_ga_TQ3ZR0V095*czE3ODU4NjU2
- OTUkbzE1JGcxJHQxNzg1ODY1NzAxJGo1NCRsMCRoMA..*_gcl_au*MTA3NzYwMTg1NC4xNzgwN
- Tk4NjAyLi0uLS4xNzg1ODY1NzAyLjIxNTUyOTczNS4xNzg1ODY1NzAyLjE3ODU4NjU3MDI.
-LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
-URL:https://www.bochcenter.org/events/detail/charles-dickens-a-christmas-c
- arol
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:It's a Wonderful Life: A Live Radio Play
-DTSTART;TZID="UTC-05:00":20261220T140000
-UID:pm-gamm-4f73c5f3f5bc@funotronic
-DESCRIPTION:BACK BY POPULAR DEMAND! Step inside a 1940s radio studio and w
- atch this American classic come to life. With vintage commercials\, live s
- ound effects\, and a little theatrical magic.\nhttps://gammtheatre.my.sale
- sforce-sites.com/ticket/#/instances/a0Fcw00000s0UlNEAU
-LOCATION:The Gamm Theatre\, 1245 Jefferson Blvd
-URL:https://www.gammtheatre.org/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Planetarium Show at the Museum of Natural History
-DTSTART;TZID="UTC-05:00":20261220T140000
-DTEND;TZID="UTC-05:00":20261220T143000
-UID:tribe-pvdcity-a43afe7f9feb@funotronic
-DESCRIPTION:Located in the Museum of Natural History in Roger Williams Par
- k \, the Planetarium is a dome theater with a Zeiss projector that casts i
- mages of stars\, planets and constellations to simulate the night sky.\nht
- tps://www.providenceri.gov/event/planetarium-show-at-the-museum-of-natural
- -history/2026-12-20/
-LOCATION:Museum of Natural History and Planetarium\, 1000 Elmwood Ave\, Pr
- ovidence\, RI 02907\, USA\, 1000 Elmwood Ave Providence 02907
-URL:https://www.providenceri.gov/event/planetarium-show-at-the-museum-of-n
- atural-history/2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket In New York
-DTSTART;TZID="UTC-05:00":20261220T162000
-UID:avon-78f7f36f6ce0@funotronic
-DESCRIPTION:FRIDAY–WEDNESDAY THURSDAY AT 2:20 & 4:20 Harry Lehman (John 
- Turturro) is an aging pickpocket who plies his trade with ever-diminishing
-  returns in a drastically changed New York. Wallets stuffed with cash have
-  been replaced by easily canceled credit cards\, and Harry struggles to ma
- ke ends meet as he\n$14 adult / $12.50 senior & child\nhttps://www.avoncin
- ema.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:West End Caroling
-DTSTART;TZID="UTC-05:00":20261220T173000
-DTEND;TZID="UTC-05:00":20261220T181500
-UID:sqs-moniker-1d37e76a37eb@funotronic
-DESCRIPTION:https://www.monikerbrewery.com/providenceevents/west-end-carol
- ing
-LOCATION:Moniker Brewery\, 432 West Fountain St
-URL:https://www.monikerbrewery.com/providenceevents/west-end-caroling
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Christmas Carol
-DTSTART;TZID="UTC-05:00":20261220T180000
-UID:pm-trinity-4042c7673a39@funotronic
-DESCRIPTION:Ongoing Holiday Sale: Give your 2026 a grand finale. Use promo
-  code HAM for $10 off Prime and Main tickets to the performance on Dec. 31
-  at 6 pm .\nhttps://trinityrep.my.salesforce-sites.com/ticket/#/instances/
- a0FQr00000NRAZ8MAP
-LOCATION:Dowling Theater\, Providence
-URL:https://www.trinityrep.com/shows/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Closing at 6pm on Sunday 12/20!
-DTSTART;TZID="UTC-05:00":20261220T180000
-DTEND;TZID="UTC-05:00":20261220T200000
-UID:ics-riffraff-aaf17c4eab01@funotronic
-DESCRIPTION:Latest event details: https://riffraffevents.eventcalendarapp.
- com/u/39909/485058 --- We'll be closing a little early for a staff holiday
-  party!\nhttps://riffraffpvd.com/events/
-LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
-URL:https://riffraffpvd.com/events/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dr. Jones + Space Cowboy Newt + Lillie Gazer + Dry Eyes
-DTSTART;TZID="UTC-05:00":20261220T180000
-DTEND;TZID="UTC-05:00":20261220T223000
-UID:sqs-as220-006b9b65fd81@funotronic
-DESCRIPTION:Get tickets\nhttps://as220.org/calendar/dr-jones-space-cowboy-
- newt-lillie-gazer-dry-eyes
-LOCATION:AS220 Black Box\, 95 Empire Street
-URL:https://as220.org/calendar/dr-jones-space-cowboy-newt-lillie-gazer-dry
- -eyes
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket In New York
-DTSTART;TZID="UTC-05:00":20261220T182000
-UID:avon-f85f23817bb0@funotronic
-DESCRIPTION:FRIDAY–WEDNESDAY THURSDAY AT 2:20 & 4:20 Harry Lehman (John 
- Turturro) is an aging pickpocket who plies his trade with ever-diminishing
-  returns in a drastically changed New York. Wallets stuffed with cash have
-  been replaced by easily canceled credit cards\, and Harry struggles to ma
- ke ends meet as he\n$14 adult / $12.50 senior & child\nhttps://www.avoncin
- ema.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hell's Kitchen
-DTSTART;TZID="UTC-05:00":20261220T183000
-UID:carbonhouse-35ed6e2e0f52@funotronic
-DESCRIPTION:Welcome to HELL’S KITCHEN\, the hit musical from 17-time Gra
- mmy® Award winning Alicia Keys — inspired by her life\, her music\, and
-  her community.Your journey begins with Ali\, a 17-year-old girl full of f
- ire\, searching for freedom\, passion…\nhttps://ppac.evenue.net/event/P2
- 6/HELL08
-LOCATION:Providence Performing Arts Center\, 220 Weybosset St
-URL:https://www.ppacri.org/events/detail/hells-kitchen
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Nutcracker
-DTSTART;TZID="UTC-05:00":20261220T183000
-UID:carbonhouse-43455b66c5f0@funotronic
-DESCRIPTION:THIS EVENT TAKES PLACE AT THE VETS LOCATED AT 1 AVENUE OF THE 
- ARTS\, PROVIDENCE RI.A cherished holiday tradition returns\, bringing spar
- kle\, magic\, and Rhode Island charm to the holiday season.\nhttps://theve
- ts.evenue.net/events/NT26
-LOCATION:Providence Performing Arts Center\, 220 Weybosset St
-URL:https://www.ppacri.org/events/detail/the-nutcracker-4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Very Ozzy Christmas
-DTSTART;TZID="UTC-05:00":20261220T190000
-DTEND;TZID="UTC-05:00":20261220T220000
-UID:ics-uptown-4c94255b0647@funotronic
-DESCRIPTION:Doors: 6:00 PM About Good Trees River Band Good Trees River Ba
- nd blends heavy psychedelic rock\, Southern rock influences\, and freewhee
- ling improvisation into a sound rooted in their Massachusetts beginnings.
- \nhttps://www.uptownpvd.com/events/a-very-ozzy-christmas
-LOCATION:Uptown Theater\, 270 Broadway
-URL:https://www.uptownpvd.com/events/a-very-ozzy-christmas
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas with the Celts
-DTSTART;TZID="UTC-05:00":20261220T190000
-UID:odeum-06ec503b2774@funotronic
-DESCRIPTION:Christmas with the Celts perform a wonderful combination of ti
- meless ancient Irish Christmas Carols and lively Irish dance with modern c
- ontemporary songs\n$71 - $81\nhttps://ci.ovationtix.com/35158/production/1
- 286066
-LOCATION:Greenwich Odeum\, 59 Main St
-URL:https://www.greenwichodeum.com/events/christmas-with-the-celts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:It's a Wonderful Life: A Live Radio Play
-DTSTART;TZID="UTC-05:00":20261220T190000
-UID:pm-gamm-a69981c68bec@funotronic
-DESCRIPTION:BACK BY POPULAR DEMAND! Step inside a 1940s radio studio and w
- atch this American classic come to life. With vintage commercials\, live s
- ound effects\, and a little theatrical magic.\nhttps://gammtheatre.my.sale
- sforce-sites.com/ticket/#/instances/a0Fcw00000s0UqDEAU
-LOCATION:The Gamm Theatre\, 1245 Jefferson Blvd
-URL:https://www.gammtheatre.org/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Noche Dance Social
-DTSTART;TZID="UTC-05:00":20261220T190000
-DTEND;TZID="UTC-05:00":20261221T010000
-UID:alchemy-923d7aa74413@funotronic
-DESCRIPTION:Monthly on every third Sunday We can't wait for this one! La N
- oche Dance Social - La Noche Dance Social is BACK and everyone's invited.
- \nMonthly on every third Sunday We can't wait for this one! La Noche Dance
-  Social \nhttps://alchemyri.net/providence-downtown-alchemy-events
-LOCATION:Alchemy\, 71 Richmond St
-URL:https://alchemyri.net/providence-downtown-alchemy-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NIKE Wicked Good Challenge
-DTSTART;TZID="UTC-05:00":20261220T190000
-UID:ch-ricc-daedcaf3f18d@funotronic
-DESCRIPTION:Weekend #1: December 12-13\, 2026 (Girls and Boys) Tournament 
- Hours: 7:45 AM - 10:30 PM Weekend #2: December 19-20\, 2026 (Girls and Boy
- s Tournament Hours: 7:45 AM - 6:00 PM\nhttps://www.riconvention.com/events
- /detail/nike-wicked-good-challenge
-LOCATION:Rhode Island Convention Center\, 1 Sabin St
-URL:https://www.riconvention.com/events/detail/nike-wicked-good-challenge
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boston Celtics vs Detroit Pistons
-DTSTART;TZID="UTC-05:00":20261220T200000
-UID:pro-celtics-57fdf5e99127@funotronic
-DESCRIPTION:Boston Celtics host the Detroit Pistons at TD Garden.\nresale 
- from $72\nhttps://www.nba.com/celtics/tickets
-LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
-URL:https://www.nba.com/celtics/tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ebenezer
+SUMMARY:Winter Break
 DTSTART;VALUE=DATE:20261221
-UID:jpt-1b5f43494205@funotronic
-DESCRIPTION:A thrilling ghost story set in Dickens' London\, following one
-  man's supernatural journey to face his past\, present and future as he fi
- ghts for a second chance at redemption. Showtimes on the theater's page.\n
- https://janepickens.com/shows/ebenezer
-LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
-URL:https://janepickens.com/shows/ebenezer
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Play Rocky
-DTSTART;VALUE=DATE:20261221
-UID:jpt-fa7c03e8b847@funotronic
-DESCRIPTION:Actor Sylvester Stallone writes the screenplay for "Rocky\," b
- etting everything on himself to play the lead character against seemingly 
- impossible odds. The result is the ultimate underdog story behind Showtime
- s on the theater's page.\nhttps://janepickens.com/shows/i-play-rocky
-LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
-URL:https://janepickens.com/shows/i-play-rocky
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:White Christmas
-DTSTART;VALUE=DATE:20261221
-UID:jpt-925aa48232cd@funotronic
-DESCRIPTION:A successful song-and-dance team become romantically involved 
- with a sister act and team up to save the failing Vermont inn of their for
- mer commanding general. Showtimes on the theater's page.\nhttps://janepick
- ens.com/shows/white-christmas
-LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
-URL:https://janepickens.com/shows/white-christmas
+UID:tribe-athenaeum-e3df33a36f12@funotronic
+DESCRIPTION:Happiest of holidays! We’ll be back in January with exciting
+  announcements about our winter/spring calendar of events. Until then\, we
+  wish you and yours a joyful and bright winter season\, as festive as the 
+ Fezziwigs!\nhttps://providenceathenaeum.org/calendar/happy-holidays-2/
+LOCATION:Providence Athenaeum\, 251 Benefit St
+URL:https://providenceathenaeum.org/calendar/happy-holidays-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
@@ -1127,6 +742,19 @@ URL:https://www.monikerbrewery.com/providenceevents/trivia-tuesday-moniker
  -zbtr3-h299m-6fmb5-87b88-k43nb-b7neb-dde79
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blue Man Group – A New Holiday Surprise
+DTSTART;TZID="UTC-05:00":20261222T190000
+DTEND;TZID="UTC-05:00":20261223T190000
+UID:ch-boch-e7a3938b14ae@funotronic
+DESCRIPTION:BLUE MAN GROUP returns to Boston this December with its first-
+ ever holiday production! The brand-new show features classic holiday music
+  performed on Blue Man Group's iconic custom instruments\, while following
+  the Blue Men as they discover…\nhttps://www.ticketmaster.com/venue/8248
+ ?attractionId=1033805&brand=WANGTHEATRE
+LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
+URL:https://www.bochcenter.org/events/detail/bmg
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:It's a Wonderful Life: A Live Radio Play
 DTSTART;TZID="UTC-05:00":20261222T190000
 UID:pm-gamm-b42b72b6caab@funotronic
@@ -1387,6 +1015,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Nutcracker
 DTSTART;TZID="UTC-05:00":20261223T183000
+DTEND;TZID="UTC-05:00":20261227T130000
 UID:carbonhouse-85059e04f070@funotronic
 DESCRIPTION:THIS EVENT TAKES PLACE AT THE VETS LOCATED AT 1 AVENUE OF THE 
  ARTS\, PROVIDENCE RI.A cherished holiday tradition returns\, bringing spar
@@ -1448,7 +1077,7 @@ SUMMARY:Boston Celtics vs Portland Trail Blazers
 DTSTART;TZID="UTC-05:00":20261223T193000
 UID:pro-celtics-818c0383c3e0@funotronic
 DESCRIPTION:Boston Celtics host the Portland Trail Blazers at TD Garden.\n
- resale from $119\nhttps://www.nba.com/celtics/tickets
+ resale from $112\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -1682,7 +1311,7 @@ SUMMARY:Boston Celtics vs Miami Heat
 DTSTART;TZID="UTC-05:00":20261225T143000
 UID:pro-celtics-40d517be025b@funotronic
 DESCRIPTION:Boston Celtics host the Miami Heat at TD Garden.\nresale from 
- $168\nhttps://www.nba.com/celtics/tickets
+ $157\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -1800,6 +1429,18 @@ LOCATION:Rochambeau Library – Children’s Area 1\, 708 Hope Street Prov
 URL:https://clpvd.org/event/winter-creative-play/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Visceral
+DTSTART;TZID="UTC-05:00":20261226T100000
+DTEND;TZID="UTC-05:00":20261226T170000
+UID:risd-engage-087214924c06@funotronic
+DESCRIPTION:Please join us for the opening reception of Visceral \, a stud
+ ent-curated exhibition opening on Thursday\, December 3rd from 6-8 pm at G
+ elman Gallery. Exhibition on view December 4-January 31 .\nhttps://involve
+ d.risd.edu/event/12603180
+LOCATION:RISD — Gelman Gallery\, Providence
+URL:https://involved.risd.edu/event/12603180
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bachata & Merengue
 DTSTART;TZID="UTC-05:00":20261226T110000
 DTEND;TZID="UTC-05:00":20261226T120000
@@ -1874,7 +1515,7 @@ SUMMARY:Boston Bruins vs New York Islanders
 DTSTART;TZID="UTC-05:00":20261226T190000
 UID:pro-bruins-506f8afe38c9@funotronic
 DESCRIPTION:Boston Bruins host the New York Islanders at TD Garden.\nresal
- e from $69\nhttps://www.nhl.com/bruins/tickets
+ e from $70\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -2367,7 +2008,7 @@ SUMMARY:Boston Celtics vs Cleveland Cavaliers
 DTSTART;TZID="UTC-05:00":20261228T200000
 UID:pro-celtics-6ab532802a12@funotronic
 DESCRIPTION:Boston Celtics host the Cleveland Cavaliers at TD Garden.\nres
- ale from $187\nhttps://www.nba.com/celtics/tickets
+ ale from $180\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -2975,7 +2616,7 @@ SUMMARY:Boston Bruins vs Edmonton Oilers
 DTSTART;TZID="UTC-05:00":20261230T193000
 UID:pro-bruins-48159793e454@funotronic
 DESCRIPTION:Boston Bruins host the Edmonton Oilers at TD Garden.\nresale f
- rom $220\nhttps://www.nhl.com/bruins/tickets
+ rom $217\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -3495,7 +3136,7 @@ SUMMARY:New England Patriots vs Denver Broncos
 DTSTART;TZID="UTC-05:00":20270103T000000
 UID:pro-patriots-2eec18372817@funotronic
 DESCRIPTION:New England Patriots host the Denver Broncos at Gillette Stadi
- um.\nresale from $123\nhttps://www.patriots.com/tickets/
+ um.\nresale from $118\nhttps://www.patriots.com/tickets/
 LOCATION:Gillette Stadium\, 1 Patriot Pl\, Foxborough\, MA
 URL:https://www.patriots.com/tickets/
 END:VEVENT
@@ -3882,7 +3523,7 @@ SUMMARY:Boston Bruins vs Buffalo Sabres
 DTSTART;TZID="UTC-05:00":20270105T193000
 UID:pro-bruins-fbe5130c4944@funotronic
 DESCRIPTION:Boston Bruins host the Buffalo Sabres at TD Garden.\nresale fr
- om $82\nhttps://www.nhl.com/bruins/tickets
+ om $70\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -4798,7 +4439,7 @@ SUMMARY:New England Patriots vs Miami Dolphins
 DTSTART;TZID="UTC-05:00":20270110T000000
 UID:pro-patriots-87fca24fadbf@funotronic
 DESCRIPTION:New England Patriots host the Miami Dolphins at Gillette Stadi
- um.\nresale from $86\nhttps://www.patriots.com/tickets/
+ um.\nresale from $79\nhttps://www.patriots.com/tickets/
 LOCATION:Gillette Stadium\, 1 Patriot Pl\, Foxborough\, MA
 URL:https://www.patriots.com/tickets/
 END:VEVENT
@@ -4860,14 +4501,15 @@ URL:https://www.longlivebeerworks.com/pop-ups/2027/1/10/hit-the-slopes-dra
  g-show-w-haus-of-pro-ticketed
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Women's Gymnastics vs SUNY Cortland
+SUMMARY:Brown University Women’s Gymnastics vs SUNY Cortland
 DTSTART;TZID="UTC-05:00":20270110T140000
-UID:college-sports-50c839ec9dcb@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21506&amp\;
- sport_id=27
+DTEND;TZID="UTC-05:00":20270110T170000
+UID:brown-events-9806f56e081a@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344242-brown-universi
+ ty-womens-gymnastics-vs-suny
 LOCATION:Pizzitola Sports Center\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21506&amp;sport_id=
- 27
+URL:https://events.brown.edu/athletics/event/344242-brown-university-women
+ s-gymnastics-vs-suny
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planetarium Show at the RWP Museum of Natural History
@@ -4885,24 +4527,26 @@ URL:https://www.providenceri.gov/event/planetarium-show-at-the-rwp-museum-
  of-natural-history/2027-01-10/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Women's Gymnastics vs Rhode Island College
+SUMMARY:Brown University Women’s Gymnastics vs Rhode Island College
 DTSTART;TZID="UTC-05:00":20270110T140100
-UID:college-sports-2d031adca7dd@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21504&amp\;
- sport_id=27
+DTEND;TZID="UTC-05:00":20270110T170100
+UID:brown-events-72124d85385f@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344241-brown-universi
+ ty-womens-gymnastics-vs-rhode-island
 LOCATION:Pizzitola Sports Center\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21504&amp;sport_id=
- 27
+URL:https://events.brown.edu/athletics/event/344241-brown-university-women
+ s-gymnastics-vs-rhode-island
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Women's Gymnastics vs Springfield
+SUMMARY:Brown University Women’s Gymnastics vs Springfield
 DTSTART;TZID="UTC-05:00":20270110T140200
-UID:college-sports-0f4f5d788c21@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21505&amp\;
- sport_id=27
+DTEND;TZID="UTC-05:00":20270110T170200
+UID:brown-events-1f5d689957f2@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344240-brown-universi
+ ty-womens-gymnastics-vs-springfield
 LOCATION:Pizzitola Sports Center\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21505&amp;sport_id=
- 27
+URL:https://events.brown.edu/athletics/event/344240-brown-university-women
+ s-gymnastics-vs-springfield
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bluey's Big Play
@@ -4955,21 +4599,6 @@ LOCATION:Alchemy\, 71 Richmond St
 URL:https://alchemyri.net/providence-downtown-alchemy-events
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20270111T090000
-DTEND;TZID="UTC-05:00":20270111T170000
-UID:brown-events-ea4410d109dc@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341459-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341459-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mindfulness Meditation
 DTSTART;TZID="UTC-05:00":20270111T094500
 DTEND;TZID="UTC-05:00":20270111T104500
@@ -4980,19 +4609,6 @@ DESCRIPTION:Join us for our weekly Mindfulness Meditation program every Mo
 LOCATION:Rochambeau Library – Community Room\, 708 Hope Street Providenc
  e 02906
 URL:https://clpvd.org/event/mindfulness-meditation-2/2027-01-11/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
- stance and the Legacies of Revolutionary America
-DTSTART;TZID="UTC-05:00":20270111T100000
-DTEND;TZID="UTC-05:00":20270111T150000
-UID:brown-events-79ec7281211d@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/cssj/event/345334-exhibition-on
- -view-liberty-for-whom-indigenous
-LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
- terman St.\, Providence\, RI 02906\, Gallery\, Brown University
-URL:https://events.brown.edu/cssj/event/345334-exhibition-on-view-liberty-
- for-whom-indigenous
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Makerspace Open Studio for Adults
@@ -5008,17 +4624,6 @@ LOCATION:Olneyville Library – Makerspace\, 17 Hyat Street Providence 029
  09
 URL:https://clpvd.org/event/makerspace-open-studio-for-adults-2/2027-01-11
  /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Elephant in the Nursery: Methodological Approaches in Pediatri
- c Sleep Disorders Research\, presented by Dr. Judith Owens
-DTSTART;TZID="UTC-05:00":20270111T120000
-UID:brown-events-d2e2b6030d8a@funotronic
-DESCRIPTION:https://events.brown.edu/general/event/343731-the-elephant-in-
- the-nursery-methodological
-LOCATION:Zoom\, Providence
-URL:https://events.brown.edu/general/event/343731-the-elephant-in-the-nurs
- ery-methodological
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TECH 911!
@@ -5112,7 +4717,7 @@ SUMMARY:Boston Celtics vs Houston Rockets
 DTSTART;TZID="UTC-05:00":20270111T193000
 UID:pro-celtics-8e02ae8e78f9@funotronic
 DESCRIPTION:Boston Celtics host the Houston Rockets at TD Garden.\nresale 
- from $100\nhttps://www.nba.com/celtics/tickets
+ from $99\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -5234,7 +4839,7 @@ SUMMARY:Boston Bruins vs Carolina Hurricanes
 DTSTART;TZID="UTC-05:00":20270112T190000
 UID:pro-bruins-de2ffe7594b8@funotronic
 DESCRIPTION:Boston Bruins host the Carolina Hurricanes at TD Garden.\nresa
- le from $78\nhttps://www.nhl.com/bruins/tickets
+ le from $69\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -5423,7 +5028,7 @@ SUMMARY:Boston Celtics vs New York Knicks
 DTSTART;TZID="UTC-05:00":20270113T190000
 UID:pro-celtics-0fdd6cfc4911@funotronic
 DESCRIPTION:Boston Celtics host the New York Knicks at TD Garden.\nresale 
- from $176\nhttps://www.nba.com/celtics/tickets
+ from $162\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -5894,6 +5499,18 @@ LOCATION:The VETS\, 1 Avenue of the Arts
 URL:https://www.thevetsri.com/events/detail/all-things-equal
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All Things Equal: The Life & Trials of Ruth Bader Ginsburg
+DTSTART;TZID="UTC-05:00":20270115T200000
+UID:carbonhouse-ca5e254cb76f@funotronic
+DESCRIPTION:THIS EVENT TAKES PLACE AT THE VETS LOCATED AT 1 AVENUE OF THE 
+ ARTS\, PROVIDENCE RI.Written by Tony Award Winning playwright RUPERT HOLME
+ SStarring Michelle Azar as Ruth Bader GinsburgDirected by Laley LippardSup
+ reme Court Justice “RBG”…\nhttps://thevets.evenue.net/events/EQUA
+LOCATION:Providence Performing Arts Center\, 220 Weybosset St
+URL:https://www.ppacri.org/events/detail/all-things-equal-the-life-trials-
+ of-ruth-bader-ginsburg
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Elvis Tribute by Leo Days
 DTSTART;TZID="UTC-05:00":20270115T200000
 UID:stadium-aea266fb4750@funotronic
@@ -6196,7 +5813,7 @@ SUMMARY:Boston Celtics vs Brooklyn Nets
 DTSTART;TZID="UTC-05:00":20270116T190000
 UID:pro-celtics-5f72f48d22c4@funotronic
 DESCRIPTION:Boston Celtics host the Brooklyn Nets at TD Garden.\nresale fr
- om $142\nhttps://www.nba.com/celtics/tickets
+ om $144\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -6615,7 +6232,7 @@ SUMMARY:Boston Bruins vs Tampa Bay Lightning
 DTSTART;TZID="UTC-05:00":20270118T133000
 UID:pro-bruins-1e8eafaccd40@funotronic
 DESCRIPTION:Boston Bruins host the Tampa Bay Lightning at TD Garden.\nresa
- le from $128\nhttps://www.nhl.com/bruins/tickets
+ le from $121\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -7057,7 +6674,7 @@ SUMMARY:Boston Celtics vs Indiana Pacers
 DTSTART;TZID="UTC-05:00":20270120T193000
 UID:pro-celtics-55fbca06db88@funotronic
 DESCRIPTION:Boston Celtics host the Indiana Pacers at TD Garden.\nresale f
- rom $73\nhttps://www.nba.com/celtics/tickets
+ rom $74\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -7379,7 +6996,7 @@ SUMMARY:Boston Celtics vs Philadelphia 76ers
 DTSTART;TZID="UTC-05:00":20270121T193000
 UID:pro-celtics-b7c1553d5324@funotronic
 DESCRIPTION:Boston Celtics host the Philadelphia 76ers at TD Garden.\nresa
- le from $332\nhttps://www.nba.com/celtics/tickets
+ le from $307\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -7816,7 +7433,7 @@ SUMMARY:Boston Celtics vs Charlotte Hornets
 DTSTART;TZID="UTC-05:00":20270123T190000
 UID:pro-celtics-e8bdfe93d152@funotronic
 DESCRIPTION:Boston Celtics host the Charlotte Hornets at TD Garden.\nresal
- e from $130\nhttps://www.nba.com/celtics/tickets
+ e from $124\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -8017,21 +7634,6 @@ LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-8h2lw
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Cultural Resources of the Blackstone Valley P
- anel Discussion
-DTSTART;TZID="UTC-05:00":20270124T133000
-DTEND;TZID="UTC-05:00":20270124T153000
-UID:tribe-rihs-0de113e8f626@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, January 24th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-va
- lley-talks-cultural-resources-of-the-blackstone-valley-panel-discussion/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-cultural-resources-of-t
- he-blackstone-valley-panel-discussion/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Women’s Ice Hockey vs Yale - Youth Day
@@ -8494,7 +8096,7 @@ SUMMARY:Boston Bruins vs Columbus Blue Jackets
 DTSTART;TZID="UTC-05:00":20270126T190000
 UID:pro-bruins-1db368ec7f9b@funotronic
 DESCRIPTION:Boston Bruins host the Columbus Blue Jackets at TD Garden.\nre
- sale from $64\nhttps://www.nhl.com/bruins/tickets
+ sale from $69\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -8805,7 +8407,7 @@ SUMMARY:Boston Celtics vs LA Clippers
 DTSTART;TZID="UTC-05:00":20270127T193000
 UID:pro-celtics-1b4c95214c67@funotronic
 DESCRIPTION:Boston Celtics host the LA Clippers at TD Garden.\nresale from
-  $65\nhttps://www.nba.com/celtics/tickets
+  $69\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -9351,7 +8953,7 @@ SUMMARY:Boston Celtics vs Phoenix Suns
 DTSTART;TZID="UTC-05:00":20270129T193000
 UID:pro-celtics-2cd840efa6fc@funotronic
 DESCRIPTION:Boston Celtics host the Phoenix Suns at TD Garden.\nresale fro
- m $104\nhttps://www.nba.com/celtics/tickets
+ m $107\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -9998,6 +9600,21 @@ URL:https://events.brown.edu/the-college/event/345431-stones-unturned-brow
  nrisd-dual-degree-exhibition
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
+DTSTART;TZID="UTC-05:00":20270201T090000
+DTEND;TZID="UTC-05:00":20270201T170000
+UID:brown-events-585325a54e30@funotronic
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition.\nFree\nhtt
+ ps://events.brown.edu/library/event/341474-a-pictorial-dragon-the-art-of-f
+ ernando-birri
+LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
+ niversity
+URL:https://events.brown.edu/library/event/341474-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mindfulness Meditation
 DTSTART;TZID="UTC-05:00":20270201T094500
 DTEND;TZID="UTC-05:00":20270201T104500
@@ -10038,6 +9655,16 @@ LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
 URL:https://clpvd.org/event/tech-911/2027-02-01/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SustainableED Virtual Seminar: Patricia Fabian
+DTSTART;TZID="UTC-05:00":20270201T130000
+UID:brown-events-9e8eba468a9e@funotronic
+DESCRIPTION:https://events.brown.edu/general/event/340357-sustainableed-vi
+ rtual-seminar-patricia-fabian
+LOCATION:Zoom\, Providence
+URL:https://events.brown.edu/general/event/340357-sustainableed-virtual-se
+ minar-patricia-fabian
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TECH TIME @ THE LIBRARY
 DTSTART;TZID="UTC-05:00":20270201T130000
 DTEND;TZID="UTC-05:00":20270201T140000
@@ -10071,6 +9698,19 @@ DESCRIPTION:Come check out the weekly Olneyville Manga Club where teens ca
  clpvd.org/event/olneyville-manga-club/2027-02-01/
 LOCATION:Olneyville Library\, 17 Hyat Street Providence 02909
 URL:https://clpvd.org/event/olneyville-manga-club/2027-02-01/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dean’s Fireside Chat — The Changing Role of Media in Modern Po
+ litics and Society: A Conversation with Jim VandeHei
+DTSTART;TZID="UTC-05:00":20270201T160000
+DTEND;TZID="UTC-05:00":20270201T173000
+UID:brown-events-ed31a5f40a3c@funotronic
+DESCRIPTION:https://events.brown.edu/watson/event/345304-deans-fireside-ch
+ at-the-changing-role-of-media-in
+LOCATION:Stephen Robert ’62 Hall\, 280 Brook Street\, True North Classro
+ om (101)\, Brown University
+URL:https://events.brown.edu/watson/event/345304-deans-fireside-chat-the-c
+ hanging-role-of-media-in
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Family Open Playtime!
@@ -10115,21 +9755,6 @@ LOCATION:Granoff Center for the Creative Arts\, Fishman Studio\, level 4S
  \, Brown University
 URL:https://events.brown.edu/the-college/event/345431-stones-unturned-brow
  nrisd-dual-degree-exhibition
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20270202T090000
-DTEND;TZID="UTC-05:00":20270202T170000
-UID:brown-events-b9cb25e9c689@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341475-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341475-a-pictorial-dragon-the-a
- rt-of-fernando-birri
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Music and Movement
@@ -10251,7 +9876,7 @@ SUMMARY:Boston Celtics vs Los Angeles Lakers
 DTSTART;TZID="UTC-05:00":20270202T200000
 UID:pro-celtics-475be845008c@funotronic
 DESCRIPTION:Boston Celtics host the Los Angeles Lakers at TD Garden.\nresa
- le from $148\nhttps://www.nba.com/celtics/tickets
+ le from $138\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -10903,9 +10528,9 @@ URL:https://events.brown.edu/athletics/event/344517-brown-university-mens-
  tennis-vs-quinnipiac
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Providence College Men's Lacrosse vs Holy Cross
+SUMMARY:Providence College Men's Lacrosse vs Holy Cross - Home Opener
 DTSTART;TZID="UTC-05:00":20270206T120000
-UID:college-sports-47bf0dfe8c30@funotronic
+UID:college-sports-327080248c9e@funotronic
 DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=12988&amp\;spor
  t_id=6
 LOCATION:Chapey Field at Anderson Stadium\, Providence
@@ -11048,6 +10673,16 @@ LOCATION:Uptown Theater\, 270 Broadway
 URL:https://www.uptownpvd.com/events/the-broken-hearts
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Whitesnake & Def Leppard Tribute - White Leppard
+DTSTART;TZID="UTC-05:00":20270206T200000
+UID:stadium-f227e390a1a4@funotronic
+DESCRIPTION:White Leppard brings together the incredible sounds of Whitesn
+ ake and Def Leppard to create a…\n$29\nhttps://www.stadiumtheatre.com/sh
+ ows-tickets
+LOCATION:Stadium Theatre\, 28 Monument Sq
+URL:https://www.stadiumtheatre.com/events/whitesnake-def-leppard-tribute
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wildflowers: Kurt Elling with Fred Hersch
 DTSTART;TZID="UTC-05:00":20270206T200000
 DTEND;TZID="UTC-05:00":20270206T220000
@@ -11157,21 +10792,6 @@ LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-j5665
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Ecology of the Blackstone River Panel Discuss
- ion
-DTSTART;TZID="UTC-05:00":20270207T133000
-DTEND;TZID="UTC-05:00":20270207T153000
-UID:tribe-rihs-f47552cd8cb5@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, February 7th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-va
- lley-talks-ecology-of-the-blackstone-river-panel-discussion/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-ecology-of-the-blacksto
- ne-river-panel-discussion/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Women’s Gymnastics vs Bridgeport
@@ -11393,15 +11013,16 @@ URL:https://events.brown.edu/global-antiquity/event/336070-cram-jennifer-b
  arry-harvard-divinity-school
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philosophy Lecture: Timothy Williamson\, University of Oxford
+SUMMARY:Philosophy Lecture: The End of Dialogue\, Timothy Williamson\, Uni
+ versity of Oxford
 DTSTART;TZID="UTC-05:00":20270209T153000
 DTEND;TZID="UTC-05:00":20270209T173000
-UID:brown-events-3881e985c3c2@funotronic
+UID:brown-events-6243cb2a1fcf@funotronic
 DESCRIPTION:https://events.brown.edu/philosophy/event/343792-philosophy-le
- cture-timothy-williamson-university
+ cture-the-end-of-dialogue-timothy-willia
 LOCATION:Andrews House\, 110\, Brown University
-URL:https://events.brown.edu/philosophy/event/343792-philosophy-lecture-ti
- mothy-williamson-university
+URL:https://events.brown.edu/philosophy/event/343792-philosophy-lecture-th
+ e-end-of-dialogue-timothy-willia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trivia Tuesday @Moniker!
@@ -11444,7 +11065,7 @@ SUMMARY:Boston Celtics vs Denver Nuggets
 DTSTART;TZID="UTC-05:00":20270209T193000
 UID:pro-celtics-b550c48d4146@funotronic
 DESCRIPTION:Boston Celtics host the Denver Nuggets at TD Garden.\nresale f
- rom $76\nhttps://www.nba.com/celtics/tickets
+ rom $79\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -11601,7 +11222,7 @@ SUMMARY:Boston Celtics vs Golden State Warriors
 DTSTART;TZID="UTC-05:00":20270210T193000
 UID:pro-celtics-8466e70b2dd9@funotronic
 DESCRIPTION:Boston Celtics host the Golden State Warriors at TD Garden.\nr
- esale from $140\nhttps://www.nba.com/celtics/tickets
+ esale from $128\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -11792,15 +11413,16 @@ URL:https://events.brown.edu/climate-solutions-lab/event/338985-isabella-b
  ellezza-ayse-kaya-network-capital-in-comple
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Philosophy Colloquium: Timothy Williamson\, University of Oxford
+SUMMARY:Philosophy Colloquium: “The Roles of Imagination in Decision-Mak
+ ing” Timothy Williamson\, University of Oxford
 DTSTART;TZID="UTC-05:00":20270212T153000
 DTEND;TZID="UTC-05:00":20270212T173000
-UID:brown-events-51873ffa6a7a@funotronic
+UID:brown-events-855ac8c3297c@funotronic
 DESCRIPTION:https://events.brown.edu/philosophy/event/343793-philosophy-co
- lloquium-timothy-williamson
+ lloquium-the-roles-of-imagination-in-dec
 LOCATION:Andrews House\, 110\, Brown University
 URL:https://events.brown.edu/philosophy/event/343793-philosophy-colloquium
- -timothy-williamson
+ -the-roles-of-imagination-in-dec
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pokey Fridays
@@ -11908,7 +11530,7 @@ SUMMARY:Boston Celtics vs Minnesota Timberwolves
 DTSTART;TZID="UTC-05:00":20270212T200000
 UID:pro-celtics-f936afb10f4f@funotronic
 DESCRIPTION:Boston Celtics host the Minnesota Timberwolves at TD Garden.\n
- resale from $158\nhttps://www.nba.com/celtics/tickets
+ resale from $149\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -12234,7 +11856,7 @@ SUMMARY:Boston Celtics vs Toronto Raptors
 DTSTART;TZID="UTC-05:00":20270214T130000
 UID:pro-celtics-7622f5e10469@funotronic
 DESCRIPTION:Boston Celtics host the Toronto Raptors at TD Garden.\nresale 
- from $141\nhttps://www.nba.com/celtics/tickets
+ from $134\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -13327,22 +12949,6 @@ URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-gmd6s
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Sentinellist Movement in Woonsocket (1924
- –1929) with Paul Bourget
-DTSTART;TZID="UTC-05:00":20270221T133000
-DTEND;TZID="UTC-05:00":20270221T153000
-UID:tribe-rihs-e7dae1ade3e1@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, February 21st at 1:30pm…\nhttps://www.rihs.org/event/hybrid-
- valley-talks-the-sentinellist-movement-in-woonsocket-1924-1929-with-paul-b
- ourget/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-the-sentinellist-moveme
- nt-in-woonsocket-1924-1929-with-paul-bourget/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brown University Women’s Gymnastics vs New Hampshire
 DTSTART;TZID="UTC-05:00":20270221T140000
 DTEND;TZID="UTC-05:00":20270221T170000
@@ -13460,6 +13066,21 @@ LOCATION:JetBlue Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
+DTSTART;TZID="UTC-05:00":20270223T090000
+DTEND;TZID="UTC-05:00":20270223T170000
+UID:brown-events-a6074878d102@funotronic
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition.\nFree\nhtt
+ ps://events.brown.edu/library/event/341490-a-pictorial-dragon-the-art-of-f
+ ernando-birri
+LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
+ niversity
+URL:https://events.brown.edu/library/event/341490-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bryant Baseball vs Merrimack College
 DTSTART;TZID="UTC-05:00":20270223T140000
 UID:college-sports-0fb655dfa1a0@funotronic
@@ -13467,6 +13088,29 @@ DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12683&amp\;sp
  ort_id=1
 LOCATION:Conaty Park\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12683&amp;sport_id=1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Elizabeth Munves Sherman Lecture | Debbie Weinstein
+DTSTART;TZID="UTC-05:00":20270223T160000
+DTEND;TZID="UTC-05:00":20270223T173000
+UID:brown-events-aef8a3e81c45@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/pembroke/event/344298-the-eliza
+ beth-munves-sherman-lecture-debbie
+LOCATION:Pembroke Hall\, 305\, Brown University
+URL:https://events.brown.edu/pembroke/event/344298-the-elizabeth-munves-sh
+ erman-lecture-debbie
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Think Global\, Act Local | Paul J. Galkin Global Health Grand Roun
+ ds
+DTSTART;TZID="UTC-05:00":20270223T170000
+DTEND;TZID="UTC-05:00":20270223T190000
+UID:brown-events-1dfb6cfc83d4@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/live/events/341262-think-global
+ -act-local-paul-j-galkin-global
+LOCATION:The Warren Alpert Medical School\, 280\, Brown University
+URL:https://events.brown.edu/live/events/341262-think-global-act-local-pau
+ l-j-galkin-global
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trivia Tuesday @Moniker!
@@ -13546,21 +13190,6 @@ LOCATION:Bryant\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12898&amp;sport_id=10
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20270224T090000
-DTEND;TZID="UTC-05:00":20270224T170000
-UID:brown-events-39521990e827@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341491-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341491-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wee-One Wednesdays
 DTSTART;TZID="UTC-05:00":20270224T090000
 DTEND;TZID="UTC-05:00":20270224T100000
@@ -13589,27 +13218,14 @@ URL:https://thehanovertheatre.org/event/the-magic-school-bus-student-matin
  ee/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Men’s Swimming & Diving vs Ivy Championships
+SUMMARY:Brown Men's Swimming & Diving vs Ivy Championships
 DTSTART;TZID="UTC-05:00":20270224T110000
-DTEND;TZID="UTC-05:00":20270224T140000
-UID:brown-events-69c3200d6e5f@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/336833-brown-universi
- ty-mens-swimming-diving-vs-ivy
+UID:college-sports-77ff59e6855e@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21287&amp\;
+ sport_id=17
 LOCATION:Katherine Moran Coleman Aquatics Center\, Providence
-URL:https://events.brown.edu/athletics/event/336833-brown-university-mens-
- swimming-diving-vs-ivy
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Climate Week: Climate Journalist Panel
-DTSTART;TZID="UTC-05:00":20270224T120000
-DTEND;TZID="UTC-05:00":20270224T130000
-UID:brown-events-c3cc66784d42@funotronic
-DESCRIPTION:https://events.brown.edu/climate-solutions-lab/event/345208-cl
- imate-week-climate-journalist-panel
-LOCATION:Watson School of International and Public Affairs\, 111 Thayer St
- reet\, Joukowsky (RM 155)\, Brown University
-URL:https://events.brown.edu/climate-solutions-lab/event/345208-climate-we
- ek-climate-journalist-panel
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21287&amp;sport_id=
+ 17
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mother Russia
@@ -13621,27 +13237,6 @@ DESCRIPTION:By Lauren Yee Directed by Tatyana-Marie Carlo Ongoing Holiday
  alesforce-sites.com/ticket/#/instances/a0FQr00000NYvwIMAT
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JJJJJerome Ellis Artist Talk
-DTSTART;TZID="UTC-05:00":20270224T180000
-DTEND;TZID="UTC-05:00":20270224T190000
-UID:brown-events-dab7d027156f@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/visual-art/event/345226-jjjjjer
- ome-ellis-artist-talk
-LOCATION:List Art Building\, 120\, Brown University
-URL:https://events.brown.edu/visual-art/event/345226-jjjjjerome-ellis-arti
- st-talk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nasrin Olla (University of Virginia)
-DTSTART;TZID="UTC-05:00":20270224T180000
-UID:brown-events-b2a9202b8e49@funotronic
-DESCRIPTION:https://events.brown.edu/english/event/333689-nasrin-olla-univ
- ersity-of-virginia
-LOCATION:70 Brown Street\, Barker Room\, 315\, Brown University
-URL:https://events.brown.edu/english/event/333689-nasrin-olla-university-o
- f-virginia
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Providence Bruins vs Springfield Thunderbirds
@@ -14004,7 +13599,7 @@ SUMMARY:Boston Celtics vs Cleveland Cavaliers
 DTSTART;TZID="UTC-05:00":20270226T193000
 UID:pro-celtics-6650ff63ba7f@funotronic
 DESCRIPTION:Boston Celtics host the Cleveland Cavaliers at TD Garden.\nres
- ale from $113\nhttps://www.nba.com/celtics/tickets
+ ale from $107\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -14064,6 +13659,18 @@ DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12899&amp\;sp
  ort_id=10
 LOCATION:Bryant\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12899&amp;sport_id=10
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Danny Kortchmar and The Back Burners & Friends Live BSF Benefit Co
+ ncert
+DTSTART;VALUE=DATE:20270227
+UID:jpt-cb48da9326a9@funotronic
+DESCRIPTION:An electric live concert featuring Danny Kortchmar & The Backb
+ urners\, Willie Nile\, Little Miss and The Boom\, Mark Cutler & Emerson To
+ rrey from the Schemers & other great musicians all to benefit Newpo Showti
+ mes on the theater's page.\nhttps://janepickens.com/shows/d
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/d
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Red Sox vs Atlanta Braves
@@ -15109,7 +14716,7 @@ SUMMARY:Boston Celtics vs Philadelphia 76ers
 DTSTART;TZID="UTC-05:00":20270307T130000
 UID:pro-celtics-de2685b31791@funotronic
 DESCRIPTION:Boston Celtics host the Philadelphia 76ers at TD Garden.\nresa
- le from $323\nhttps://www.nba.com/celtics/tickets
+ le from $334\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -15136,22 +14743,6 @@ LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-yjl82
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Contested Currents: Rivers and the Remaking o
- f New England with author Zachary Bennett
-DTSTART;TZID="UTC-05:00":20270307T133000
-DTEND;TZID="UTC-05:00":20270307T153000
-UID:tribe-rihs-3480341053db@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, March 7th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-valle
- y-talks-contested-currents-rivers-and-the-remaking-of-new-england-with-aut
- hor-zachary-bennett/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-contested-currents-rive
- rs-and-the-remaking-of-new-england-with-author-zachary-bennett/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Men’s Tennis vs New Jersey Institute of Technol
@@ -15534,7 +15125,7 @@ SUMMARY:Boston Celtics vs Memphis Grizzlies
 DTSTART;TZID="UTC-05:00":20270311T193000
 UID:pro-celtics-f1e1e2d8d470@funotronic
 DESCRIPTION:Boston Celtics host the Memphis Grizzlies at TD Garden.\nresal
- e from $77\nhttps://www.nba.com/celtics/tickets
+ e from $79\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -15671,7 +15262,7 @@ SUMMARY:Boston Celtics vs Oklahoma City Thunder
 DTSTART;TZID="UTC-05:00":20270312T193000
 UID:pro-celtics-2c5c4a02bf24@funotronic
 DESCRIPTION:Boston Celtics host the Oklahoma City Thunder at TD Garden.\nr
- esale from $111\nhttps://www.nba.com/celtics/tickets
+ esale from $115\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -16200,7 +15791,7 @@ SUMMARY:Boston Celtics vs Sacramento Kings
 DTSTART;TZID="UTC-04:00":20270316T193000
 UID:pro-celtics-d52efb3dd62b@funotronic
 DESCRIPTION:Boston Celtics host the Sacramento Kings at TD Garden.\nresale
-  from $67\nhttps://www.nba.com/celtics/tickets
+  from $66\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -16274,14 +15865,15 @@ LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Softball vs Boston University
+SUMMARY:Brown University Softball vs Boston University
 DTSTART;TZID="UTC-04:00":20270317T150000
-UID:college-sports-d6564cd244db@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21640&amp\;
- sport_id=21
+DTEND;TZID="UTC-04:00":20270317T170000
+UID:brown-events-5fbcb9d57930@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/345017-brown-universi
+ ty-softball-vs-boston-university
 LOCATION:Brown Softball Field\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21640&amp;sport_id=
- 21
+URL:https://events.brown.edu/athletics/event/345017-brown-university-softb
+ all-vs-boston-university
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Def Leppard and Goo Goo Dolls
@@ -16340,49 +15932,6 @@ URL:https://www.greenwichodeum.com/events/upstairs-at-the-odeum-jazz-03-17
  -27
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Travesti Theory Workshop - Trans*versing Knowledge: Travesti/Trans
-  Speculative Thought - Day 1
-DTSTART;TZID="UTC-04:00":20270318T090000
-DTEND;TZID="UTC-04:00":20270318T183000
-UID:brown-events-a71eb319a901@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/live/events/343992-travesti-the
- ory-workshop-transversing-knowledge-trave
-LOCATION:Brown University\, Providence
-URL:https://events.brown.edu/live/events/343992-travesti-theory-workshop-t
- ransversing-knowledge-trave
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Introduction to Cognos Analytics for New Users
-DTSTART;TZID="UTC-04:00":20270318T093000
-DTEND;TZID="UTC-04:00":20270318T120000
-UID:brown-events-33843c7adead@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/BI/event/343649-introduction-to
- -cognos-analytics-for-new-users
-LOCATION:Zoom\, Providence
-URL:https://events.brown.edu/BI/event/343649-introduction-to-cognos-analyt
- ics-for-new-users
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TBA
-DTSTART;TZID="UTC-04:00":20270318T120000
-DTEND;TZID="UTC-04:00":20270318T130000
-UID:brown-events-741a67735fea@funotronic
-DESCRIPTION:https://events.brown.edu/pstc/event/345100-tba
-LOCATION:Mencoff Hall\, 205\, Brown University
-URL:https://events.brown.edu/pstc/event/345100-tba
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:“Love’s Lyric Weapons”: Petrarch’s Encounter with Amor at 
- 700
-DTSTART;TZID="UTC-04:00":20270318T160000
-UID:brown-events-2b903ac00a49@funotronic
-DESCRIPTION:https://events.brown.edu/live/events/343873-loves-lyric-weapon
- s-petrarchs-encounter-with-amor
-LOCATION:Andrews House\, 110\, Brown University
-URL:https://events.brown.edu/live/events/343873-loves-lyric-weapons-petrar
- chs-encounter-with-amor
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Augustana with String Quartet
 DTSTART;TZID="UTC-04:00":20270318T190000
 DTEND;TZID="UTC-04:00":20270318T233000
@@ -16425,7 +15974,7 @@ SUMMARY:Boston Celtics vs Orlando Magic
 DTSTART;TZID="UTC-04:00":20270318T193000
 UID:pro-celtics-e5283f90f0cb@funotronic
 DESCRIPTION:Boston Celtics host the Orlando Magic at TD Garden.\nresale fr
- om $77\nhttps://www.nba.com/celtics/tickets
+ om $76\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -17077,22 +16626,6 @@ URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-d53d2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Blackstone Valley in Recent History and M
- emory with Allison Horrocks
-DTSTART;TZID="UTC-04:00":20270321T133000
-DTEND;TZID="UTC-04:00":20270321T153000
-UID:tribe-rihs-021e885b61b1@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, culminat
- ing Sunday\, March 21st at 1:30pm .\nhttps://www.rihs.org/event/hybrid-val
- ley-talks-the-blackstone-valley-in-recent-history-and-memory-with-allison-
- horrocks/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-the-blackstone-valley-i
- n-recent-history-and-memory-with-allison-horrocks/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bryant Softball vs Cornell University
 DTSTART;TZID="UTC-04:00":20270321T140000
 UID:college-sports-2f5317522a82@funotronic
@@ -17133,7 +16666,7 @@ SUMMARY:Boston Celtics vs New Orleans Pelicans
 DTSTART;TZID="UTC-04:00":20270321T150000
 UID:pro-celtics-cb2336ffebfd@funotronic
 DESCRIPTION:Boston Celtics host the New Orleans Pelicans at TD Garden.\nre
- sale from $119\nhttps://www.nba.com/celtics/tickets
+ sale from $107\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -17284,7 +16817,7 @@ SUMMARY:Boston Celtics vs San Antonio Spurs
 DTSTART;TZID="UTC-04:00":20270324T193000
 UID:pro-celtics-f52e6bfadaa5@funotronic
 DESCRIPTION:Boston Celtics host the San Antonio Spurs at TD Garden.\nresal
- e from $175\nhttps://www.nba.com/celtics/tickets
+ e from $159\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -17326,7 +16859,7 @@ DESCRIPTION:By Jason O’Connell and Brenda Withers Adapted from Cyrano de
   Bergerac by Edmond Rostand Directed by Meredith McDonough Ongoing Holiday
   Sale: Get $10 off Prime and Main tickets to all 2027 shows now through De
  c. 31 at midnight.\nhttps://trinityrep.my.salesforce-sites.com/ticket/#/in
- stances/a0FQr00000NiqorMAB
+ stances/a0FQr00000NirUnMAJ
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
@@ -17337,7 +16870,7 @@ UID:pm-trinity-0c50bf82cded@funotronic
 DESCRIPTION:By Lauren Yee Directed by Tatyana-Marie Carlo Ongoing Holiday 
  Sale: Get $10 off Prime and Main tickets to all 2027 shows now through Dec
  . 31 at midnight. Use code HAM to unlock savings.\nhttps://trinityrep.my.s
- alesforce-sites.com/ticket/#/instances/a0FQr00000Nj23eMAB
+ alesforce-sites.com/ticket/#/instances/a0FQr00000Nj2ObMAJ
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
@@ -17953,7 +17486,7 @@ DESCRIPTION:By William Shakespeare Directed by Ben Steinfeld Running in ro
  tating repertory with The Roommate February 12 – March 22\, 2026 A freew
  heeling blend of comedy and tragedy\, Shakespeare’s The Winter’s Tale 
  is a journey through jealousy…\nhttps://trinityrep.my.salesforce-sites.c
- om/ticket/#/instances/a0FQr00000EZfzWMAT
+ om/ticket/#/instances/a0FQr00000ETvhBMAT
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
@@ -18079,7 +17612,7 @@ SUMMARY:Boston Celtics vs Miami Heat
 DTSTART;TZID="UTC-04:00":20270402T193000
 UID:pro-celtics-cf65b035338e@funotronic
 DESCRIPTION:Boston Celtics host the Miami Heat at TD Garden.\nresale from 
- $109\nhttps://www.nba.com/celtics/tickets
+ $107\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -18166,9 +17699,9 @@ LOCATION:Gateway Center at Roger Williams Park\, 1197 Broad Street Provide
 URL:https://www.providenceri.gov/event/bachata-merengue/2027-04-03/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Providence College Men's Lacrosse vs Marquette
+SUMMARY:Providence College Men's Lacrosse vs Marquette - Youth Day
 DTSTART;TZID="UTC-04:00":20270403T120000
-UID:college-sports-ffd4e6dbaa7a@funotronic
+UID:college-sports-4b2c3a3655c3@funotronic
 DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=13068&amp\;spor
  t_id=6
 LOCATION:Chapey Field at Anderson Stadium\, Providence
@@ -18625,6 +18158,25 @@ LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/shafi-houssain-2027
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Flynn Speaker Series • Undergraduate Seminar with Author Katie K
+ itamura
+DTSTART;TZID="UTC-04:00":20270408T100000
+DTEND;TZID="UTC-04:00":20270408T113000
+UID:brown-events-56f76c792255@funotronic
+DESCRIPTION:https://events.brown.edu/cogut/event/kitamura-seminar
+LOCATION:Cogut Institute\, Andrews House\, TBA\, Brown University
+URL:https://events.brown.edu/cogut/event/kitamura-seminar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PAA Poster Session
+DTSTART;TZID="UTC-04:00":20270408T120000
+DTEND;TZID="UTC-04:00":20270408T130000
+UID:brown-events-c3adaf914473@funotronic
+DESCRIPTION:https://events.brown.edu/pstc/event/345103-paa-poster-session
+LOCATION:Mencoff Hall\, 205\, Brown University
+URL:https://events.brown.edu/pstc/event/345103-paa-poster-session
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jane Elliott Against the World
 DTSTART;TZID="UTC-04:00":20270408T180000
 UID:ch-shubertnh-4f23555b6f09@funotronic
@@ -18679,26 +18231,14 @@ LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
 URL:https://www.bochcenter.org/events/detail/yasuharutakanashi
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rereading with Barbara Johnson
-DTSTART;TZID="UTC-04:00":20270409T130000
-DTEND;TZID="UTC-04:00":20270409T170000
-UID:brown-events-90abd442175d@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/pembroke/event/336493-rereading
- -with-barbara-johnson
-LOCATION:Pembroke Hall\, 305\, Brown University
-URL:https://events.brown.edu/pembroke/event/336493-rereading-with-barbara-
- johnson
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Brown University Baseball vs Dartmouth
+SUMMARY:Brown Baseball vs Dartmouth
 DTSTART;TZID="UTC-04:00":20270409T150000
-DTEND;TZID="UTC-04:00":20270409T180000
-UID:brown-events-1c9a267daa90@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344319-brown-universi
- ty-baseball-vs-dartmouth
+UID:college-sports-52e252964dc2@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21610&amp\;
+ sport_id=1
 LOCATION:Attanasio Family Field at Murray Stadium\, Providence
-URL:https://events.brown.edu/athletics/event/344319-brown-university-baseb
- all-vs-dartmouth
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21610&amp;sport_id=
+ 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Baseball vs University of Massachusetts Lowell
@@ -18708,17 +18248,6 @@ DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12708&amp\;sp
  ort_id=1
 LOCATION:Conaty Park\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12708&amp;sport_id=1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bell Lecture: Amia Srinivasan\, University of Oxford
-DTSTART;TZID="UTC-04:00":20270409T153000
-DTEND;TZID="UTC-04:00":20270409T173000
-UID:brown-events-ad7a87d02405@funotronic
-DESCRIPTION:https://events.brown.edu/philosophy/event/343789-bell-lecture-
- amia-srinivasan-university-of-oxford
-LOCATION:Brown University\, Providence
-URL:https://events.brown.edu/philosophy/event/343789-bell-lecture-amia-sri
- nivasan-university-of-oxford
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Softball vs University of Maryland Baltimore County
@@ -19093,6 +18622,20 @@ LOCATION:The VETS\, 1 Avenue of the Arts
 URL:https://www.riphil.org/events
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Badfish – A Tribute to Sublime: Watch Your Mouth 2027 Tour
+DTSTART;TZID="UTC-04:00":20270410T200000
+UID:rhp-strand-e6c33bc1f8de@funotronic
+DESCRIPTION:with special guests: The Quasi Kings Saturday\, April 10\, 202
+ 7 Doors 7 pm | Show 8 pm All Ages GA Floor Tickets: $25 Advance | $30 Day 
+ of - GA FLOOR tickets are standing room only on the ground floor: first-co
+ me\, first-served THIS IS A…\n$25 Advance | $30 Day of\nhttps://thestran
+ dri.com/event/badfish-a-tribute-to-sublime-watch-your-mouth-2027-tour/the-
+ strand/
+LOCATION:The Strand Ballroom & Theatre\, 79 Washington St
+URL:https://thestrandri.com/event/badfish-a-tribute-to-sublime-watch-your-
+ mouth-2027-tour/the-strand/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Emo Night Karaoke
 DTSTART;TZID="UTC-04:00":20270410T200000
 DTEND;TZID="UTC-04:00":20270410T235900
@@ -19238,7 +18781,7 @@ SUMMARY:Boston Celtics vs Milwaukee Bucks
 DTSTART;TZID="UTC-04:00":20270411T180000
 UID:pro-celtics-76f9d7c09225@funotronic
 DESCRIPTION:Boston Celtics host the Milwaukee Bucks at TD Garden.\nresale 
- from $83\nhttps://www.nba.com/celtics/tickets
+ from $87\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -19617,9 +19160,10 @@ LOCATION:Greenwich Odeum\, 59 Main St
 URL:https://www.greenwichodeum.com/events/laurie-berkner
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Providence College Men's Lacrosse vs Villanova
+SUMMARY:Providence College Men's Lacrosse vs Villanova - Senior Day & Alum
+ ni Day
 DTSTART;TZID="UTC-04:00":20270417T120000
-UID:college-sports-fb83dde7e1dc@funotronic
+UID:college-sports-80a8f0550272@funotronic
 DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=13070&amp\;spor
  t_id=6
 LOCATION:Chapey Field at Anderson Stadium\, Providence
@@ -20726,14 +20270,27 @@ LOCATION:Fenway Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Baseball vs Yale
+SUMMARY:Brown University Baseball vs Yale
 DTSTART;TZID="UTC-04:00":20270430T150000
-UID:college-sports-eb9092f7d70e@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21621&amp\;
- sport_id=1
+DTEND;TZID="UTC-04:00":20270430T180000
+UID:brown-events-1621879ab701@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344308-brown-universi
+ ty-baseball-vs-yale
 LOCATION:Attanasio Family Field at Murray Stadium\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21621&amp;sport_id=
- 1
+URL:https://events.brown.edu/athletics/event/344308-brown-university-baseb
+ all-vs-yale
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Philosophers on Diversity Lecture: Elizabeth Barnes\, University o
+ f Virginia
+DTSTART;TZID="UTC-04:00":20270430T153000
+DTEND;TZID="UTC-04:00":20270430T173000
+UID:brown-events-d5d5cf55feb1@funotronic
+DESCRIPTION:https://events.brown.edu/philosophy/event/343790-philosophers-
+ on-diversity-lecture-elizabeth-barnes
+LOCATION:Brown University\, Providence
+URL:https://events.brown.edu/philosophy/event/343790-philosophers-on-diver
+ sity-lecture-elizabeth-barnes
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Softball vs Binghamton University
@@ -20781,9 +20338,10 @@ LOCATION:Gateway Center at Roger Williams Park\, 1197 Broad Street Provide
 URL:https://www.providenceri.gov/event/taichi-beginner-level/2027-04-30/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Providence College Men's Lacrosse vs St. John's
+SUMMARY:Providence College Men's Lacrosse vs St. John's - Student Apprecia
+ tion Night
 DTSTART;TZID="UTC-04:00":20270430T190000
-UID:college-sports-4d0a4b9086a9@funotronic
+UID:college-sports-e5b87409f008@funotronic
 DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=13073&amp\;spor
  t_id=6
 LOCATION:Chapey Field at Anderson Stadium\, Providence
@@ -20884,26 +20442,24 @@ LOCATION:Gateway Center at Roger Williams Park\, 1197 Broad Street Provide
 URL:https://www.providenceri.gov/event/bachata-merengue/2027-05-01/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Softball vs Yale University
+SUMMARY:Brown Softball vs Yale University
 DTSTART;TZID="UTC-04:00":20270501T123000
-DTEND;TZID="UTC-04:00":20270501T143000
-UID:brown-events-895db8fbd5d0@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344992-brown-universi
- ty-softball-vs-yale-university
+UID:college-sports-655999ea626a@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21680&amp\;
+ sport_id=21
 LOCATION:Brown Softball Field\, Providence
-URL:https://events.brown.edu/athletics/event/344992-brown-university-softb
- all-vs-yale-university
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21680&amp;sport_id=
+ 21
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Baseball vs Yale
+SUMMARY:Brown Baseball vs Yale
 DTSTART;TZID="UTC-04:00":20270501T130000
-DTEND;TZID="UTC-04:00":20270501T160000
-UID:brown-events-7fc4ef413b98@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344307-brown-universi
- ty-baseball-vs-yale
+UID:college-sports-84b9b64b599b@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21622&amp\;
+ sport_id=1
 LOCATION:Attanasio Family Field at Murray Stadium\, Providence
-URL:https://events.brown.edu/athletics/event/344307-brown-university-baseb
- all-vs-yale
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21622&amp;sport_id=
+ 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Softball vs Binghamton University
@@ -20959,15 +20515,14 @@ URL:https://www.providenceri.gov/event/planetarium-show-at-the-rwp-museum-
  of-natural-history/2027-05-01/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Softball vs Yale University
+SUMMARY:Brown Softball vs Yale University
 DTSTART;TZID="UTC-04:00":20270501T150000
-DTEND;TZID="UTC-04:00":20270501T170000
-UID:brown-events-19107c3c6bf5@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344991-brown-universi
- ty-softball-vs-yale-university
+UID:college-sports-23094ba77baf@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21681&amp\;
+ sport_id=21
 LOCATION:Brown Softball Field\, Providence
-URL:https://events.brown.edu/athletics/event/344991-brown-university-softb
- all-vs-yale-university
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21681&amp;sport_id=
+ 21
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sonia Flew
@@ -21842,7 +21397,8 @@ DTEND;TZID="UTC-04:00":20270516T190000
 UID:ch-boch-c256e5d17ffd@funotronic
 DESCRIPTION:With over 10 million followers across social media\, Josh John
  son was recently called “the funniest guy on the internet” by WIRED.\n
- https://www.bochcenter.org/events/detail/joshjohnson
+ https://www.ticketmaster.com/venue/8248?attractionId=1980153&brand=WANGTHE
+ ATRE
 LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
 URL:https://www.bochcenter.org/events/detail/joshjohnson
 END:VEVENT
@@ -22620,7 +22176,7 @@ UID:ch-boch-871bcf23777c@funotronic
 DESCRIPTION:Get ready to swallow a jagged pill of truth because the "Clown
   in a Gown" is back and meaner than ever. Bianca Del Rio returns to the gl
  obal stage with her seventh solo stand-up tour\, "It Gets Bitter" .\nhttps
- ://www.bochcenter.org/events/detail/biancadelrio
+ ://www.ticketmaster.com/event/01006542BBC1B1B1
 LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
 URL:https://www.bochcenter.org/events/detail/biancadelrio
 END:VEVENT
@@ -24578,5 +24134,16 @@ DESCRIPTION:Pocos artistas han contribuido a definir el sonido y la evoluc
  osantarosa
 LOCATION:Boch Center\, 270 Tremont St\, Boston\, MA
 URL:https://www.bochcenter.org/events/detail/gilbertosantarosa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taskmaster
+DTSTART;TZID="UTC-05:00":20280102T200000
+UID:ch-tdgarden-1d5d87c953da@funotronic
+DESCRIPTION:Join Greg Davies\, the Taskmaster himself\, and his assistant 
+ Alex Horne for “the hottest comedy show on the planet” (The Sunday Tim
+ es)\, as they take to arenas across the US & Canada in 2028\, including Bo
+ ston and TD Garden.\nhttps://www.tdgarden.com/events/detail/taskmaster
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
+URL:https://www.tdgarden.com/events/detail/taskmaster
 END:VEVENT
 END:VCALENDAR

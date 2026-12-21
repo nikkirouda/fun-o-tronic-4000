@@ -4139,6 +4139,11 @@
 "on_sale": null,
 "ticket": false
 },
+"brown-events-6243cb2a1fcf": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": false
+},
 "brown-events-62445980aa3d": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -5291,6 +5296,11 @@
 },
 "brown-events-854b892cca70": {
 "first_seen": "2026-12-05T07:05-05:00",
+"on_sale": null,
+"ticket": false
+},
+"brown-events-855ac8c3297c": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -9184,6 +9194,11 @@
 "on_sale": null,
 "ticket": true
 },
+"carbonhouse-ca5e254cb76f": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": true
+},
 "carbonhouse-cab02ccdbb6f": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -9914,6 +9929,11 @@
 "on_sale": null,
 "ticket": true
 },
+"ch-boch-e7a3938b14ae": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": true
+},
 "ch-boch-ebfba11914f1": {
 "first_seen": "2026-12-20T09:35-05:00",
 "on_sale": null,
@@ -10351,6 +10371,11 @@
 },
 "ch-tdgarden-1b4cff6b5762": {
 "first_seen": "2026-11-07T12:16-05:00",
+"on_sale": null,
+"ticket": false
+},
+"ch-tdgarden-1d5d87c953da": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -11104,6 +11129,11 @@
 "on_sale": null,
 "ticket": false
 },
+"college-sports-23094ba77baf": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": false
+},
 "college-sports-23f9aa73dd13": {
 "first_seen": "2026-11-30T18:14-05:00",
 "on_sale": null,
@@ -11166,6 +11196,11 @@
 },
 "college-sports-3130883777e9": {
 "first_seen": "2026-11-30T18:14-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-327080248c9e": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -11314,6 +11349,11 @@
 "on_sale": null,
 "ticket": false
 },
+"college-sports-4b2c3a3655c3": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": false
+},
 "college-sports-4b6801049b17": {
 "first_seen": "2026-12-07T18:42-05:00",
 "on_sale": null,
@@ -11386,6 +11426,11 @@
 },
 "college-sports-51ce899bf289": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-52e252964dc2": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -11486,6 +11531,11 @@
 },
 "college-sports-639043dc68a1": {
 "first_seen": "2026-11-30T18:14-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-655999ea626a": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -11659,6 +11709,11 @@
 "on_sale": null,
 "ticket": false
 },
+"college-sports-80a8f0550272": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": false
+},
 "college-sports-8242d38f7061": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -11666,6 +11721,11 @@
 },
 "college-sports-83c305985082": {
 "first_seen": "2026-12-20T09:35-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-84b9b64b599b": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -12156,6 +12216,11 @@
 },
 "college-sports-e52c143497a0": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"college-sports-e5b87409f008": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -14141,6 +14206,11 @@
 },
 "jpt-c88e024ad75d": {
 "first_seen": "2026-11-07T16:51-05:00",
+"on_sale": null,
+"ticket": true
+},
+"jpt-cb48da9326a9": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": true
 },
@@ -18314,6 +18384,11 @@
 "on_sale": null,
 "ticket": true
 },
+"rhp-strand-e6c33bc1f8de": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": true
+},
 "rhp-strand-e7cd19ef020f": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -18436,6 +18511,11 @@
 },
 "risd-engage-038402b99239": {
 "first_seen": "2026-12-14T19:24-05:00",
+"on_sale": null,
+"ticket": false
+},
+"risd-engage-087214924c06": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
@@ -20529,6 +20609,11 @@
 "on_sale": null,
 "ticket": true
 },
+"stadium-f227e390a1a4": {
+"first_seen": "2026-12-21T14:43-05:00",
+"on_sale": null,
+"ticket": true
+},
 "stadium-fbf81a12d1cd": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": null,
@@ -20586,6 +20671,11 @@
 },
 "tribe-athenaeum-d84c5d537117": {
 "first_seen": "2026-11-07T09:17-05:00",
+"on_sale": null,
+"ticket": false
+},
+"tribe-athenaeum-e3df33a36f12": {
+"first_seen": "2026-12-21T14:43-05:00",
 "on_sale": null,
 "ticket": false
 },
