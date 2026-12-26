@@ -109,8 +109,19 @@
     $("#led").className = "led" + (h > 8 * 24 ? " bad" : h > 4 * 24 ? " warn" : "");  // listings refresh Mon & Thu
     $("#srcCount").textContent = meta ? Object.keys(meta.sources).length : 0;
     buildCatChips(); buildVenueSel();
-    const since = S.lastVisit ? (S.lastVisit > new Date(Date.now() - 14 * 864e5).toISOString() ? S.lastVisit : new Date(Date.now() - 14 * 864e5).toISOString()) : "9999";
-    S.newIds = new Set(S.events.filter(e => e.first_seen && e.first_seen > since).map(e => e.id));
+    // "New" = first seen since the visit before this batch of listings arrived. The marker moves only when a
+    // fresh batch is loaded, so the new ones stay lit until the next refresh, not just for one opening.
+    // Times are compared as instants: first_seen carries an Eastern offset, lastVisit is UTC.
+    const ms = t => new Date(t).getTime();
+    let mark = LS("newMark", null);
+    if (ev.events.length && (!mark || mark.gen !== ev.generated)) {
+      const prev = S.lastVisit;
+      // first run of this rule: show the batch now on the page once, even if it was opened before
+      mark = { gen: ev.generated, since: prev && !mark && ms(prev) >= ms(ev.generated) ? new Date(ms(ev.generated) - 6e4).toISOString() : prev };
+      save("newMark", mark);
+    }
+    const since = mark && mark.since ? Math.max(ms(mark.since), Date.now() - 14 * 864e5) : Infinity;
+    S.newIds = new Set(S.events.filter(e => e.first_seen && ms(e.first_seen) > since).map(e => e.id));
     for (const e of S.events) if (S.going.has(e.id) && (e.end ? new Date(e.end).getTime() : e._t + 3 * 36e5) < Date.now()) S.seenRuns.add(runKey(e));
     persist();
     S.followIds = new Set(S.events.filter(isFollowed).map(e => e.id));
