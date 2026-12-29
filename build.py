@@ -361,8 +361,10 @@ def main() -> int:
         if rec is None:
             seen[e["id"]] = {"first_seen": now.isoformat(timespec="minutes"), "ticket": bool(e.get("ticket_url")),
                              "on_sale": e.get("on_sale")}
+            if (e.get("extra") or {}).get("standing"):  # a weekly night is new once, the day it was added, not every week
+                seen[e["id"]]["first_seen"] = f"{e['extra']['added']}T00:00-05:00"
             e["first_seen"] = seen[e["id"]]["first_seen"]
-            if prev_events:  # don't flood on the very first build
+            if prev_events and (not (e.get("extra") or {}).get("standing") or e["first_seen"][:10] == now.date().isoformat()):  # don't flood on the very first build
                 new_items.append({"kind": "new", "at": e["first_seen"], "id": e["id"], "title": e["title"],
                                   "start": e["start"], "venue": e.get("venue", ""), "category": e["category"]})
         else:

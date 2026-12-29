@@ -1,0 +1,21 @@
+{
+  "_about": "Standing weekly nights (trivia, open mics and the like) at places whose calendars the app cannot read. Kept by hand. Every entry is copied from the venue's own page and carries the date it was last checked; never guess a day, a time or a price. An entry stops producing dates 90 days after `checked`, so one nobody has re-checked fades out by itself. Fields: key, title, venue, address, city, weekday (Mon..Sun), start and end (24h, Eastern), category, tags, url (the venue's page), checked and added (YYYY-MM-DD), optional until (last date), skip (dates off), price_text, is_free, lat, lon, note.",
+  "items": [
+    {
+      "key": "gansett-trivia",
+      "title": "Monday Night Trivia",
+      "venue": "Narragansett Brewery",
+      "address": "271 Tockwotton St",
+      "city": "Providence",
+      "weekday": "Mon",
+      "start": "19:00",
+      "end": "21:00",
+      "category": "food",
+      "tags": ["trivia", "weekly"],
+      "url": "https://www.narragansettbeer.com/pages/calendar",
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "note": "The taproom's calendar lists it every Monday, 7 to 9 PM, \"Great Prizes!\"."
+    }
+  ]
+}

@@ -18,6 +18,8 @@ SITES = [
      "address": "40 Sprague St", "lat": 41.8147, "lon": -71.4313, "category": "food"},
     {"key": "buttonwoods", "base": "https://www.buttonwoodsbrewery.com", "pages": ["/new-events"], "venue": "Buttonwoods Brewery", "city": "Providence",
      "address": "50 Sims Ave", "lat": 41.8205, "lon": -71.4330, "category": "food"},
+    {"key": "myrtle", "base": "https://www.givemyrtle.com", "pages": ["/upcoming-events"], "venue": "Myrtle", "city": "East Providence",
+     "address": "134 Waterman Ave", "category": None},
     {"key": "moniker", "base": "https://www.monikerbrewery.com", "pages": ["/providenceevents"], "venue": "Moniker Brewery", "city": "Providence",
      "address": "432 West Fountain St", "lat": 41.8188, "lon": -71.4238, "category": "food"},
     {"key": "rollerderby", "base": "https://www.providencerollerderby.com", "pages": ["/events"], "venue": "Providence Roller Derby", "city": "Providence",
@@ -39,6 +41,8 @@ def fetch() -> list[dict]:
                 continue
             n = 0
             for it in data.get("upcoming", []):
+                if re.match(r"\s*closed\b", it.get("title", ""), re.I):  # "Closed for Private Event" is not a night out
+                    continue
                 body = it.get("body", "") or ""
                 text = clean(body)
                 m = TICKET_RX.search(body)
