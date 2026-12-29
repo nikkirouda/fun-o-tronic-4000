@@ -113,6 +113,32 @@ def is_religious(e: dict) -> bool:
     return False
 
 
+# Things the Captain will never want (his word 2026-12-29): knitting and its cousins, children's after-school
+# and reading programs, and A Christmas Carol. Titles only, so a mention in a blurb drops nothing.
+# Grown-up book clubs, films and bands with "kid" in the name stay.
+NEVER_RX = re.compile(
+    r"\b(knit(?:s|ters?|ting)?|crochet(?:ing|ers?)?|needlework|yarn(?:s|ia)?|fib(?:er|re) ?crafts?|"
+    r"(?:a )?christmas carol\b(?! sing)|"
+    r"after[- ]?school|story ?(?:time|hour)s?|homework (?:help|club)|(?:summer|kids'?|children['\u2019]?s) reading|"
+    r"read(?:ing)? to (?:a |the )?(?:dogs?|cats?)|reading (?:buddies|program)|read more, learn more|wee-one)\b", re.I)
+KIDS_PROGRAM_RX = re.compile(r"\b(kids?|children(?:['\u2019]?s)?|toddlers?|teens?|tweens?|youth|baby|babies|playgroup|playtime)\b", re.I)
+# The library tags each programme with its audience; anything tagged for the young and not also for adults goes.
+YOUNG_TAGS = {"kids", "school age", "teens", "toddlers", "pre-school", "babies/infants"}
+ADULT_TAGS = {"adult", "adults"}
+
+
+def is_unwanted(e: dict) -> bool:
+    title, tags = e.get("title", ""), set(e.get("tags", []))
+    if NEVER_RX.search(title):
+        return True
+    if e.get("source") == "tribe:clpvd":
+        if tags & ADULT_TAGS:
+            return False
+        return bool(tags & YOUNG_TAGS or e.get("kids") or KIDS_PROGRAM_RX.search(title)
+                    or re.search(r"\bafter[- ]?school\b", e.get("description", ""), re.I))
+    return e.get("source") == "ics:riffraff" and bool(re.search(r"\bkids?\b|\bstory ?time\b", title, re.I))
+
+
 def dedupe(events: list[dict]) -> list[dict]:
     """Same show, same start (±90 min), same venue (or same normalized title) → keep the richest."""
     by_key: dict[tuple, dict] = {}
@@ -332,6 +358,10 @@ def main() -> int:
     kept = [e for e in kept if not is_religious(e)]
     kept = [e for e in kept if not is_canceled(e)]
     log.info("dropped %d religious listings", before - len(kept))
+    before = len(kept)
+    unwanted_ids = {e["id"] for e in kept if is_unwanted(e)}
+    kept = [e for e in kept if e["id"] not in unwanted_ids]
+    log.info("dropped %d never-wanted listings", before - len(kept))
     events = dedupe(kept)
     import math
     def miles(lat, lon):
@@ -389,7 +419,7 @@ def main() -> int:
                                   "evidence": w.get("evidence", ""), "url": w.get("url")})
     except Exception as ex:  # noqa: BLE001
         log.debug("watch changes: %s", ex)
-    changes["items"] = [c for c in changes["items"] if c["at"] >= keep_after] + new_items
+    changes["items"] = [c for c in changes["items"] if c["at"] >= keep_after and c["id"] not in unwanted_ids and not NEVER_RX.search(c.get("title", ""))] + new_items
     changes["generated"] = now.isoformat(timespec="minutes")
     (DATA / "changes.json").write_text(json.dumps(changes, ensure_ascii=False))
 
