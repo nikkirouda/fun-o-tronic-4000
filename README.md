@@ -44,6 +44,10 @@ Platform-specific modules already cover: LiveWhale (Brown), Carbonhouse (PPAC/VE
 PatronManager (Trinity, Gamm), Spektrix (RI Phil), Squarespace collections, Rockhouse/Etix RSS
 (Strand, Met, Park), Sanity (Odeum), Sidearm ICS (college sports), HockeyTech (P-Bruins),
 CampusLabs Engage (RISD), Shopify (PIG), accesso ShoWare (Narrows), Webflow (Machines with Magnets).
+Bars: SpotHopper event pages (Red Door, Royal Bobcat) and The Parlour's own list, weekly nights included.
+`standing.json` is a hand-kept list of standing weekly nights (trivia, open mics) at places whose calendars
+cannot be read; each entry is copied from the venue's own page with the date it was checked, and stops
+producing dates 90 days after that check.
 "Worth the drive" venues (TD Garden, Boch Center, Shubert New Haven, Hanover Worcester) are flagged `far` and hidden unless asked for.
 
 Scraping is polite: identified User-Agent, retries with backoff, and feeds (ICS/JSON/RSS) preferred
