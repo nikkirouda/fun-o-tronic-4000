@@ -12779,6 +12779,11 @@
 "on_sale": "2026-07-11T10:00-04:00",
 "ticket": true
 },
+"comedy-connection-056f46cae309": {
+"first_seen": "2026-12-29T11:20-05:00",
+"on_sale": "2027-01-01T10:00-05:00",
+"ticket": true
+},
 "comedy-connection-07d5d40ede59": {
 "first_seen": "2026-12-20T09:35-05:00",
 "on_sale": "2026-12-18T00:00-05:00",
@@ -12939,6 +12944,11 @@
 "on_sale": "2026-11-06T10:00-05:00",
 "ticket": true
 },
+"comedy-connection-30e9d993df6c": {
+"first_seen": "2026-12-29T11:20-05:00",
+"on_sale": "2027-01-01T10:00-05:00",
+"ticket": true
+},
 "comedy-connection-34d18908c0c1": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": "2026-07-21T00:00-04:00",
@@ -12997,6 +13007,11 @@
 "comedy-connection-4ebd69dbf9da": {
 "first_seen": "2026-11-30T18:14-05:00",
 "on_sale": "2026-12-04T10:00-05:00",
+"ticket": true
+},
+"comedy-connection-51abb292d09c": {
+"first_seen": "2026-12-29T11:20-05:00",
+"on_sale": "2027-01-01T10:00-05:00",
 "ticket": true
 },
 "comedy-connection-52d5dbd69a31": {
@@ -13262,6 +13277,11 @@
 "comedy-connection-a31bb8bf7f06": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": "2026-09-02T00:00-04:00",
+"ticket": true
+},
+"comedy-connection-a4362c08295a": {
+"first_seen": "2026-12-29T11:20-05:00",
+"on_sale": "2027-01-01T10:00-05:00",
 "ticket": true
 },
 "comedy-connection-a91791459350": {
@@ -13602,6 +13622,11 @@
 "comedy-connection-f5c04f4ba289": {
 "first_seen": "2026-11-07T09:17-05:00",
 "on_sale": "2026-09-26T10:00-04:00",
+"ticket": true
+},
+"comedy-connection-f5cfec9539a7": {
+"first_seen": "2026-12-29T11:20-05:00",
+"on_sale": "2027-01-01T10:00-05:00",
 "ticket": true
 },
 "comedy-connection-f5f2b87a7cbe": {
@@ -21658,6 +21683,41 @@
 "first_seen": "2026-12-04T02:05-05:00",
 "on_sale": null,
 "ticket": true
+},
+"standing-gansett-acoustic-2a51c4eb88c7": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-572be7e7a5ce": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-747d720d3226": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-8dab9f1cf7f5": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-d29b6b627b29": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-e30096b48765": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
+},
+"standing-gansett-acoustic-ec77931c599f": {
+"first_seen": "2026-12-29T00:00-05:00",
+"on_sale": null,
+"ticket": false
 },
 "standing-gansett-trivia-0756c4cef450": {
 "first_seen": "2026-12-29T00:00-05:00",

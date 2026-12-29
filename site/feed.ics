@@ -2461,6 +2461,17 @@ LOCATION:Mt. Pleasant Library – Children’s Area 1\, 315 Academy Avenue
 URL:https://clpvd.org/event/pokemon-club/2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270107T170000
+DTEND;TZID="UTC-05:00":20270107T200000
+UID:standing-gansett-acoustic-8dab9f1cf7f5@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bryant Women's Basketball vs University at Albany
 DTSTART;TZID="UTC-05:00":20270107T180000
 UID:college-sports-c5c05ae4ec7c@funotronic
@@ -4347,6 +4358,17 @@ DESCRIPTION:Join us for a special stuffed-animal storytime\, then leave th
 LOCATION:Mt. Pleasant Library – Children’s Area 1\, 315 Academy Avenue
   Providence 02908
 URL:https://clpvd.org/event/stuffie-sleepover/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270114T170000
+DTEND;TZID="UTC-05:00":20270114T200000
+UID:standing-gansett-acoustic-747d720d3226@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Men's Basketball vs UMBC
@@ -6333,6 +6355,17 @@ LOCATION:Mt. Pleasant Library – Children’s Area 1\, 315 Academy Avenue
 URL:https://clpvd.org/event/pokemon-club/2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270121T170000
+DTEND;TZID="UTC-05:00":20270121T200000
+UID:standing-gansett-acoustic-e30096b48765@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CLAY FAIRY HOUSES
 DTSTART;TZID="UTC-05:00":20270121T170000
 DTEND;TZID="UTC-05:00":20270121T183000
@@ -6424,8 +6457,8 @@ UID:comedy-connection-d6936aa47763@funotronic
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
  inspiration from his diverse heritage\, crafting a unique blend of humor t
- hat resonates universally.\nhttps://www.ricomedyconnection.com/events/mart
- in-amini-2026
+ hat resonates universally.\n$33.99\nhttps://www.ricomedyconnection.com/eve
+ nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
@@ -6445,7 +6478,7 @@ SUMMARY:Boston Celtics vs Philadelphia 76ers
 DTSTART;TZID="UTC-05:00":20270121T193000
 UID:pro-celtics-b7c1553d5324@funotronic
 DESCRIPTION:Boston Celtics host the Philadelphia 76ers at TD Garden.\nresa
- le from $306\nhttps://www.nba.com/celtics/tickets
+ le from $305\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -6637,8 +6670,8 @@ UID:comedy-connection-9488ed69ff47@funotronic
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
  inspiration from his diverse heritage\, crafting a unique blend of humor t
- hat resonates universally.\nhttps://www.ricomedyconnection.com/events/mart
- in-amini-2026
+ hat resonates universally.\n$33.99\nhttps://www.ricomedyconnection.com/eve
+ nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
@@ -6754,8 +6787,8 @@ UID:comedy-connection-7c6d6fa8509e@funotronic
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
  inspiration from his diverse heritage\, crafting a unique blend of humor t
- hat resonates universally.\nhttps://www.ricomedyconnection.com/events/mart
- in-amini-2026
+ hat resonates universally.\n$33.99\nhttps://www.ricomedyconnection.com/eve
+ nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
@@ -6976,7 +7009,7 @@ SUMMARY:Boston Celtics vs Charlotte Hornets
 DTSTART;TZID="UTC-05:00":20270123T190000
 UID:pro-celtics-e8bdfe93d152@funotronic
 DESCRIPTION:Boston Celtics host the Charlotte Hornets at TD Garden.\nresal
- e from $139\nhttps://www.nba.com/celtics/tickets
+ e from $138\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -7010,8 +7043,8 @@ UID:comedy-connection-1300e6bb9789@funotronic
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
  inspiration from his diverse heritage\, crafting a unique blend of humor t
- hat resonates universally.\nhttps://www.ricomedyconnection.com/events/mart
- in-amini-2026
+ hat resonates universally.\n$33.99\nhttps://www.ricomedyconnection.com/eve
+ nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
@@ -7140,8 +7173,8 @@ UID:comedy-connection-6d650b5274e4@funotronic
 DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nia and born and raised in Silver Spring\, Maryland. Martin draws comedic 
  inspiration from his diverse heritage\, crafting a unique blend of humor t
- hat resonates universally.\nhttps://www.ricomedyconnection.com/events/mart
- in-amini-2026
+ hat resonates universally.\n$33.99\nhttps://www.ricomedyconnection.com/eve
+ nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
@@ -7321,8 +7354,8 @@ UID:comedy-connection-56849cfc756f@funotronic
 DESCRIPTION:A Seattle native now suffering in Southern California\, Dustin
   Nickerson is an in demand comic on the rise. In 2020\, he released his de
  but comedy special Overwhelmed which is currently one of the highest rated
-  specials on Amazon Prime…\nhttps://www.ricomedyconnection.com/events/du
- stin-nickerson-2027
+  specials on Amazon Prime…\n$28.99\nhttps://www.ricomedyconnection.com/e
+ vents/dustin-nickerson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/dustin-nickerson-2027
 END:VEVENT
@@ -8505,6 +8538,17 @@ LOCATION:Olneyville Library – Children’s Area\, 1 Olneyville Square Pr
 URL:https://clpvd.org/event/make-it-and-take-it-crafternoons-2/2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270128T170000
+DTEND;TZID="UTC-05:00":20270128T200000
+UID:standing-gansett-acoustic-ec77931c599f@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Opening Reception for “Stones Unturned” - Brown|RISD Dual Degr
  ee Exhibition
 DTSTART;TZID="UTC-05:00":20270128T173000
@@ -8563,8 +8607,8 @@ UID:comedy-connection-4af154198e53@funotronic
 DESCRIPTION:Chris Franjola is a writer/comedian who can currently be heard
   hosting his highly successful podcast\, Cover To Cover With Chris Franjol
  a (over 1500 5 star iTunes reviews & Top 50 iTunes Comedy podcasts) also h
- e’s a frequent contributor on…\nhttps://www.ricomedyconnection.com/eve
- nts/chris-franjola-2027
+ e’s a frequent contributor on…\n$28.99\nhttps://www.ricomedyconnection
+ .com/events/chris-franjola-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/chris-franjola-2027
 END:VEVENT
@@ -10202,6 +10246,17 @@ LOCATION:Mencoff Hall\, 205\, Brown University
 URL:https://events.brown.edu/pstc/event/343693-tba
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270204T170000
+DTEND;TZID="UTC-05:00":20270204T200000
+UID:standing-gansett-acoustic-572be7e7a5ce@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:RI Medieval Circle Lecture • Timothy Pauketat (University of Ill
  inois\, Urbana-Champaign)\, “Beyond Medieval America: Rethinking Cahokia
  \, Chaco\, and Climate Change”
@@ -11373,6 +11428,17 @@ URL:https://events.brown.edu/physics/event/344569-the-tony-pat-houghton-co
  ndensed-matter-seminar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270211T170000
+DTEND;TZID="UTC-05:00":20270211T200000
+UID:standing-gansett-acoustic-2a51c4eb88c7@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Early Modern World • Eric MacPhail\, “‘To Show the Middle Fi
  nger’: Infamous Praise in Renaissance Satire”
 DTSTART;TZID="UTC-05:00":20270211T173000
@@ -11453,10 +11519,10 @@ DTSTART;TZID="UTC-05:00":20270211T200000
 DTEND;TZID="UTC-05:00":20270211T220000
 UID:narrows-4e88c9c5adc3@funotronic
 DESCRIPTION:Thursday\, February 11\, 2027 $33 Advance | $36 Day of Show [a
- ll-in pricing\, no additional fees] Doors 7pm | Show 8pm If you're a roman
- tic\, an artist\, or an otherwise sentient being looking for a reason to b
- elieve\, consider Clams Casino your…\nhttps://narrowscenter.showare.com/
- eventperformances.asp?evt=616
+ ll-in pricing\, no additional fees] Doors 7pm | Show 8pm Opener: Jake This
+ tle If you're a romantic\, an artist\, or an otherwise sentient being look
+ ing for a reason to believe…\nhttps://narrowscenter.showare.com/eventper
+ formances.asp?evt=616
 LOCATION:Narrows Center for the Arts\, 16 Anawan St\, Fall River\, MA
 URL:https://narrowscenter.showare.com/eventperformances.asp?evt=616
 END:VEVENT
@@ -12554,6 +12620,17 @@ UID:brown-events-1967848be48a@funotronic
 DESCRIPTION:Free\nhttps://events.brown.edu/cogut/event/weizman-lecture
 LOCATION:Andrews House\, White Family Salon (Room 110)\, Brown University
 URL:https://events.brown.edu/cogut/event/weizman-lecture
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270218T170000
+DTEND;TZID="UTC-05:00":20270218T200000
+UID:standing-gansett-acoustic-d29b6b627b29@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Women's Basketball vs University of Maine
@@ -15137,8 +15214,8 @@ DTEND;TZID="UTC-05:00":20270307T203000
 UID:comedy-connection-8db0264aeac7@funotronic
 DESCRIPTION:Liz Miele is a stand up comedian who has appeared on Comedy Ce
  ntral\, FOX\, AXS TV\, Hulu\, NPR’s Wait Wait Don’t Tell Me and CBS’
- s After Midnight.\nhttps://www.ricomedyconnection.com/events/liz-miele-202
- 7
+ s After Midnight.\n$28.99\nhttps://www.ricomedyconnection.com/events/liz-m
+ iele-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/liz-miele-2027
 END:VEVENT
@@ -15560,8 +15637,8 @@ UID:comedy-connection-8eb3b8cb658a@funotronic
 DESCRIPTION:Sahib Singh is a New York City based comic who hails from Balt
  imore. Starting his career in the Maryland/DC area\, he quickly rose throu
  gh the local stand-up scene\, and in 2019\, he won the Magooby’s New Com
- edian of the Year competition.\nhttps://www.ricomedyconnection.com/events/
- sahib-singh-2027
+ edian of the Year competition.\n$30.99\nhttps://www.ricomedyconnection.com
+ /events/sahib-singh-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/sahib-singh-2027
 END:VEVENT
@@ -15650,8 +15727,8 @@ UID:comedy-connection-b1e8a6fe91e5@funotronic
 DESCRIPTION:Sahib Singh is a New York City based comic who hails from Balt
  imore. Starting his career in the Maryland/DC area\, he quickly rose throu
  gh the local stand-up scene\, and in 2019\, he won the Magooby’s New Com
- edian of the Year competition.\nhttps://www.ricomedyconnection.com/events/
- sahib-singh-2027
+ edian of the Year competition.\n$30.99\nhttps://www.ricomedyconnection.com
+ /events/sahib-singh-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/sahib-singh-2027
 END:VEVENT
@@ -15837,8 +15914,8 @@ UID:comedy-connection-8c4a396798fd@funotronic
 DESCRIPTION:Sahib Singh is a New York City based comic who hails from Balt
  imore. Starting his career in the Maryland/DC area\, he quickly rose throu
  gh the local stand-up scene\, and in 2019\, he won the Magooby’s New Com
- edian of the Year competition.\nhttps://www.ricomedyconnection.com/events/
- sahib-singh-2027
+ edian of the Year competition.\n$30.99\nhttps://www.ricomedyconnection.com
+ /events/sahib-singh-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/sahib-singh-2027
 END:VEVENT
@@ -15905,8 +15982,8 @@ UID:comedy-connection-14c969826198@funotronic
 DESCRIPTION:Sahib Singh is a New York City based comic who hails from Balt
  imore. Starting his career in the Maryland/DC area\, he quickly rose throu
  gh the local stand-up scene\, and in 2019\, he won the Magooby’s New Com
- edian of the Year competition.\nhttps://www.ricomedyconnection.com/events/
- sahib-singh-2027
+ edian of the Year competition.\n$30.99\nhttps://www.ricomedyconnection.com
+ /events/sahib-singh-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/sahib-singh-2027
 END:VEVENT
@@ -16349,8 +16426,8 @@ UID:comedy-connection-d65cf9719ca1@funotronic
 DESCRIPTION:Bonnie McFarlane Lil’ Rhody Laugh Riot | March 18 Razor-shar
  p\, fearless\, and brutally honest... Bonnie McFarlane brings her stand-up
   to Comedy Connection in Rhode Island on March 18 as part of the Lil’ Rh
- ody Laugh Riot.\nhttps://www.ricomedyconnection.com/events/bonnie-mcfarlan
- e-2027
+ ody Laugh Riot.\n$29.99\nhttps://www.ricomedyconnection.com/events/bonnie-
+ mcfarlane-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/bonnie-mcfarlane-2027
 END:VEVENT
@@ -21972,6 +22049,19 @@ LOCATION:Polar Park\, 100 Madison St\, Worcester\, MA
 URL:https://www.milb.com/worcester/tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Craig Robinson
+DTSTART;TZID="UTC-04:00":20270513T190000
+DTEND;TZID="UTC-04:00":20270513T203000
+UID:comedy-connection-f5cfec9539a7@funotronic
+DESCRIPTION:Actor\, singer\, musician and comedian Craig Robinson. Executi
+ ve Producer and star of Peacock’s Killing It\, Robinson is best known fo
+ r his portrayal of ‘Darryl Philbin’ in The Office and has starred in f
+ ilms including Knocked Up\, This is the…\n$55.99\nhttps://www.ricomedyco
+ nnection.com/events/craig-robinson-2027
+LOCATION:Comedy Connection\, 39 Warren Ave
+URL:https://www.ricomedyconnection.com/events/craig-robinson-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sonia Flew
 DTSTART;TZID="UTC-04:00":20270513T190000
 UID:pm-gamm-9b18afa9bed0@funotronic
@@ -22058,6 +22148,19 @@ LOCATION:Shubert Theatre\, 247 College St\, New Haven\, CT
 URL:https://www.shubert.com/events/detail/bb-and-me
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Craig Robinson
+DTSTART;TZID="UTC-04:00":20270514T190000
+DTEND;TZID="UTC-04:00":20270514T203000
+UID:comedy-connection-51abb292d09c@funotronic
+DESCRIPTION:Actor\, singer\, musician and comedian Craig Robinson. Executi
+ ve Producer and star of Peacock’s Killing It\, Robinson is best known fo
+ r his portrayal of ‘Darryl Philbin’ in The Office and has starred in f
+ ilms including Knocked Up\, This is the…\n$55.99\nhttps://www.ricomedyco
+ nnection.com/events/craig-robinson-2027
+LOCATION:Comedy Connection\, 39 Warren Ave
+URL:https://www.ricomedyconnection.com/events/craig-robinson-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Josh Johnson's Comedy Band Camp
 DTSTART;TZID="UTC-04:00":20270514T190000
 DTEND;TZID="UTC-04:00":20270516T190000
@@ -22105,6 +22208,19 @@ DESCRIPTION:May 14th 2027\, 7:30 pm May 15th 2027\, 2:00 pm May 15th 2027
 LOCATION:The Hanover Theatre — Main Stage\, 2 Southbridge St Worcester 0
  1608
 URL:https://thehanovertheatre.org/event/the-wiz2627/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Craig Robinson
+DTSTART;TZID="UTC-04:00":20270514T213000
+DTEND;TZID="UTC-04:00":20270514T230000
+UID:comedy-connection-30e9d993df6c@funotronic
+DESCRIPTION:Actor\, singer\, musician and comedian Craig Robinson. Executi
+ ve Producer and star of Peacock’s Killing It\, Robinson is best known fo
+ r his portrayal of ‘Darryl Philbin’ in The Office and has starred in f
+ ilms including Knocked Up\, This is the…\n$55.99\nhttps://www.ricomedyco
+ nnection.com/events/craig-robinson-2027
+LOCATION:Comedy Connection\, 39 Warren Ave
+URL:https://www.ricomedyconnection.com/events/craig-robinson-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Red Sox vs Los Angeles Dodgers
@@ -22160,6 +22276,19 @@ LOCATION:Polar Park\, 100 Madison St\, Worcester\, MA
 URL:https://www.milb.com/worcester/tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Craig Robinson
+DTSTART;TZID="UTC-04:00":20270515T190000
+DTEND;TZID="UTC-04:00":20270515T203000
+UID:comedy-connection-056f46cae309@funotronic
+DESCRIPTION:Actor\, singer\, musician and comedian Craig Robinson. Executi
+ ve Producer and star of Peacock’s Killing It\, Robinson is best known fo
+ r his portrayal of ‘Darryl Philbin’ in The Office and has starred in f
+ ilms including Knocked Up\, This is the…\n$55.99\nhttps://www.ricomedyco
+ nnection.com/events/craig-robinson-2027
+LOCATION:Comedy Connection\, 39 Warren Ave
+URL:https://www.ricomedyconnection.com/events/craig-robinson-2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jeff Arcuri: The Road Trip Tour
 DTSTART;TZID="UTC-04:00":20270515T190000
 DTEND;TZID="UTC-04:00":20270515T213000
@@ -22205,6 +22334,19 @@ DESCRIPTION:Grab your Piña Colada and set sail on a nostalgic odyssey thr
  1299326
 LOCATION:Greenwich Odeum\, 59 Main St
 URL:https://www.greenwichodeum.com/events/thurston-howell
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Craig Robinson
+DTSTART;TZID="UTC-04:00":20270515T213000
+DTEND;TZID="UTC-04:00":20270515T230000
+UID:comedy-connection-a4362c08295a@funotronic
+DESCRIPTION:Actor\, singer\, musician and comedian Craig Robinson. Executi
+ ve Producer and star of Peacock’s Killing It\, Robinson is best known fo
+ r his portrayal of ‘Darryl Philbin’ in The Office and has starred in f
+ ilms including Knocked Up\, This is the…\n$55.99\nhttps://www.ricomedyco
+ nnection.com/events/craig-robinson-2027
+LOCATION:Comedy Connection\, 39 Warren Ave
+URL:https://www.ricomedyconnection.com/events/craig-robinson-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Red Sox vs Los Angeles Dodgers
@@ -23694,8 +23836,8 @@ DTEND;TZID="UTC-04:00":20270625T203000
 UID:comedy-connection-b8a9450b0698@funotronic
 DESCRIPTION:Kam Patterson is a comedian and actor from Orlando\, Florida\,
   who was recently announced to be one of the newest cast members of Saturd
- ay Night Live Season 51.\nhttps://www.ricomedyconnection.com/events/kam-pa
- tterson-2027
+ ay Night Live Season 51.\n$39.99\nhttps://www.ricomedyconnection.com/event
+ s/kam-patterson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/kam-patterson-2027
 END:VEVENT
@@ -23706,8 +23848,8 @@ DTEND;TZID="UTC-04:00":20270625T230000
 UID:comedy-connection-42a91e606a52@funotronic
 DESCRIPTION:Kam Patterson is a comedian and actor from Orlando\, Florida\,
   who was recently announced to be one of the newest cast members of Saturd
- ay Night Live Season 51.\nhttps://www.ricomedyconnection.com/events/kam-pa
- tterson-2027
+ ay Night Live Season 51.\n$39.99\nhttps://www.ricomedyconnection.com/event
+ s/kam-patterson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/kam-patterson-2027
 END:VEVENT
@@ -23727,8 +23869,8 @@ DTEND;TZID="UTC-04:00":20270626T203000
 UID:comedy-connection-8e2aa0247aa2@funotronic
 DESCRIPTION:Kam Patterson is a comedian and actor from Orlando\, Florida\,
   who was recently announced to be one of the newest cast members of Saturd
- ay Night Live Season 51.\nhttps://www.ricomedyconnection.com/events/kam-pa
- tterson-2027
+ ay Night Live Season 51.\n$39.99\nhttps://www.ricomedyconnection.com/event
+ s/kam-patterson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/kam-patterson-2027
 END:VEVENT
@@ -23739,8 +23881,8 @@ DTEND;TZID="UTC-04:00":20270626T230000
 UID:comedy-connection-921c6bd4169a@funotronic
 DESCRIPTION:Kam Patterson is a comedian and actor from Orlando\, Florida\,
   who was recently announced to be one of the newest cast members of Saturd
- ay Night Live Season 51.\nhttps://www.ricomedyconnection.com/events/kam-pa
- tterson-2027
+ ay Night Live Season 51.\n$39.99\nhttps://www.ricomedyconnection.com/event
+ s/kam-patterson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/kam-patterson-2027
 END:VEVENT
@@ -23760,8 +23902,8 @@ DTEND;TZID="UTC-04:00":20270627T203000
 UID:comedy-connection-b3424cecdcf2@funotronic
 DESCRIPTION:Kam Patterson is a comedian and actor from Orlando\, Florida\,
   who was recently announced to be one of the newest cast members of Saturd
- ay Night Live Season 51.\nhttps://www.ricomedyconnection.com/events/kam-pa
- tterson-2027
+ ay Night Live Season 51.\n$39.99\nhttps://www.ricomedyconnection.com/event
+ s/kam-patterson-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/kam-patterson-2027
 END:VEVENT
