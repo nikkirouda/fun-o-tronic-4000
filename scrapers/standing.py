@@ -24,10 +24,12 @@ def _at(d: date, hhmm: str) -> datetime:
 
 
 def occurrences(it: dict, today: date) -> list[date]:
-    """Dates this entry falls on, from today through the nearer of eight weeks out, `until`, and checked + 90 days."""
+    """Dates this entry falls on, from today (or `from`) through the nearer of eight weeks out, `until`, and checked + 90 days."""
     last = min(today + timedelta(weeks=WEEKS_AHEAD), date.fromisoformat(it["checked"]) + timedelta(days=STALE_DAYS))
     if it.get("until"):
         last = min(last, date.fromisoformat(it["until"]))
+    if it.get("from"):
+        today = max(today, date.fromisoformat(it["from"]))
     d = today + timedelta(days=(DAYS.index(it["weekday"].lower()[:3]) - today.weekday()) % 7)
     skip = set(it.get("skip", []))
     out = []
