@@ -4,396 +4,6 @@ PRODID:-//Fun-o-tronic 4000//EN
 X-WR-CALNAME:Fun-o-tronic 4000 — RI events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20261229T090000
-DTEND;TZID="UTC-05:00":20261229T170000
-UID:brown-events-9ebb3dde8a0c@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341450-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341450-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Makerspace Open Studio for Adults
-DTSTART;TZID="UTC-05:00":20261229T100000
-DTEND;TZID="UTC-05:00":20261229T120000
-UID:tribe-clpvd-8bd933d25876@funotronic
-DESCRIPTION:Do you have your own creative project in mind? We have makersp
- ace equipment that might be useful! We offer access to Silhouette and Cric
- ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
-  laser cutter\, button maker…\nhttps://clpvd.org/event/makerspace-open-s
- tudio-for-adults-14-2-3-2-2/2026-12-29/
-LOCATION:Knight Memorial Library – MakerSpace\, 275 Elmwood Avenue Provi
- dence 02907
-URL:https://clpvd.org/event/makerspace-open-studio-for-adults-14-2-3-2-2/2
- 026-12-29/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bryant Men's Basketball vs Harvard University
-DTSTART;TZID="UTC-05:00":20261229T140000
-UID:college-sports-5dbcf36c2f83@funotronic
-DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12508&amp\;sp
- ort_id=7
-LOCATION:Chace Athletic Center\, Smithfield
-URL:https://bryantbulldogs.com/calendar.aspx?game_id=12508&amp;sport_id=7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Planetarium Show at the Museum of Natural History
-DTSTART;TZID="UTC-05:00":20261229T140000
-DTEND;TZID="UTC-05:00":20261229T143000
-UID:tribe-pvdcity-99221da9d4be@funotronic
-DESCRIPTION:Located in the Museum of Natural History in Roger Williams Par
- k \, the Planetarium is a dome theater with a Zeiss projector that casts i
- mages of stars\, planets and constellations to simulate the night sky.\nht
- tps://www.providenceri.gov/event/planetarium-show-at-the-museum-of-natural
- -history-3/2026-12-29/
-LOCATION:Museum of Natural History and Planetarium\, 1000 Elmwood Ave\, Pr
- ovidence\, RI 02907\, USA\, 1000 Elmwood Ave Providence 02907
-URL:https://www.providenceri.gov/event/planetarium-show-at-the-museum-of-n
- atural-history-3/2026-12-29/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sketch & Watercolor Social
-DTSTART;TZID="UTC-05:00":20261229T160000
-DTEND;TZID="UTC-05:00":20261229T173000
-UID:tribe-clpvd-af29a1dafba5@funotronic
-DESCRIPTION:Each Tuesday afternoon adults are invited to meet in the Patri
- cia Raub Wing to practice techniques of sketching and using watercolor pai
- nts.\nhttps://clpvd.org/event/painting-round-table/2026-12-29/
-LOCATION:Wanskuck Library – Adult Area\, 233 Veazie Street Providence 02
- 904
-URL:https://clpvd.org/event/painting-round-table/2026-12-29/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket In New York
-DTSTART;TZID="UTC-05:00":20261229T162000
-UID:avon-ff5b34a28f52@funotronic
-DESCRIPTION:Harry Lehman (John Turturro) is an aging pickpocket who plies 
- his trade with ever-diminishing returns in a drastically changed New York.
-  Wallets stuffed with cash have been replaced by easily canceled credit ca
- rds\, and Harry struggles to make ends meet as he cares for his disabled w
- ife\, Rosie. When\n$14 adult / $12.50 senior & child\nhttps://www.avoncine
- ma.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year’s Vision Boards
-DTSTART;TZID="UTC-05:00":20261229T174500
-DTEND;TZID="UTC-05:00":20261229T193000
-UID:tribe-clpvd-974921ab842b@funotronic
-DESCRIPTION:The New Year is fast approaching! We’ll be making New Year
- ’s vision boards\, which are large collages that help you reflect on wha
- t you want this new year to bring.\nhttps://clpvd.org/event/new-years-visi
- on-boards/
-LOCATION:South Providence Library\, 441 Prairie Avenue Providence 02905
-URL:https://clpvd.org/event/new-years-vision-boards/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Brown University Men’s Basketball vs Maine- Postgame layups & Au
- tographs
-DTSTART;TZID="UTC-05:00":20261229T180000
-DTEND;TZID="UTC-05:00":20261229T200000
-UID:brown-events-e026abc7bf98@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/335829-brown-universi
- ty-mens-basketball-vs-maine
-LOCATION:Pizzitola Sports Center\, Providence
-URL:https://events.brown.edu/athletics/event/335829-brown-university-mens-
- basketball-vs-maine
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID="UTC-05:00":20261229T182000
-UID:avon-cac2b8a0a513@funotronic
-DESCRIPTION:A New York City club promoter sees his whirlwind lifestyle upe
- nded by the arrival of the 10-year-old son he never knew he had. A triumph
- ant debut from Jordan Firstman\, CLUB KID emerges as an endlessly surprisi
- ng\, charming and emotional knockout that perfectly strikes the universali
- ty of family – whe\n$14 adult / $12.50 senior & child\nhttps://www.avonc
- inema.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open Mic with Beth Barron
-DTSTART;TZID="UTC-05:00":20261229T183000
-DTEND;TZID="UTC-05:00":20261229T230000
-UID:sqs-myrtle-25c94bb5d1e3@funotronic
-DESCRIPTION:Open Mic with Beth Barron sign up list goes out at 6:30pm shar
- p\nhttps://www.givemyrtle.com/upcoming-events/open-mic-with-beth-barron
-LOCATION:Myrtle\, 134 Waterman Avenue
-URL:https://www.givemyrtle.com/upcoming-events/open-mic-with-beth-barron
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Trivia Tuesday @Moniker!
-DTSTART;TZID="UTC-05:00":20261229T183000
-DTEND;TZID="UTC-05:00":20261229T203000
-UID:sqs-moniker-f64c834c5582@funotronic
-DESCRIPTION:Join us for Trivia every Tuesday in the taproom at 6:30pm!\nht
- tps://www.monikerbrewery.com/providenceevents/trivia-tuesday-moniker-1-pks
- ts-47h8h-69cex-y8mk6-65j2f-leh3h-bpkzp-m3hec-r7szl-act4c-regpy-lrp96-zbtr3
- -h299m-6fmb5-87b88-k43nb-b7neb-m39rx
-LOCATION:Moniker Brewery\, 432 West Fountain St
-URL:https://www.monikerbrewery.com/providenceevents/trivia-tuesday-moniker
- -1-pksts-47h8h-69cex-y8mk6-65j2f-leh3h-bpkzp-m3hec-r7szl-act4c-regpy-lrp96
- -zbtr3-h299m-6fmb5-87b88-k43nb-b7neb-m39rx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Muddmouth\, Don't Mention It\, Will Killmoore\, Fool's Clergy\, Dy
- name
-DTSTART;TZID="UTC-05:00":20261229T190000
-DTEND;TZID="UTC-05:00":20261229T233000
-UID:alchemy-9732f604bae3@funotronic
-DESCRIPTION:The Hammer Collective Presents: Muddmouth / Don't Mention It /
-  Will Killmoore / Fool's Clergy / Dyname Live at Alchemy 171 Chestnut St. 
- Providence\, RI 7 pm doors - $5 adv.\nThe Hammer Collective Presents: Mudd
- mouth / Don't Mention It / Will Killmoore / \nhttps://app.opendate.io/e/mu
- ddmouth-don-t-mention-it-will-killmoore-fool-s-clergy-dyname-december-29-2
- 026-815710
-LOCATION:Alchemy\, 71 Richmond St
-URL:https://alchemyri.net/providence-downtown-alchemy-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Parlour Award Winning Open Mic W/ Host Corinne Southern Every 
- Tues Doors 6pm Sign-up 6:30
-DTSTART;TZID="UTC-05:00":20261229T190000
-UID:parlour-9fc30ba3887e@funotronic
-DESCRIPTION:Every Tuesday at The Parlour.\nNo cover\nhttps://theparlourri.
- com/events/the-parlour-award-winning-open-mic-w-host-corinne-southern/
-LOCATION:The Parlour\, 1119 North Main St
-URL:https://theparlourri.com/events/the-parlour-award-winning-open-mic-w-h
- ost-corinne-southern/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Year-in-Review Trivia
-DTSTART;TZID="UTC-05:00":20261229T190000
-UID:ch-shubertnh-abc6c4e310d6@funotronic
-DESCRIPTION:Test your knowledge at Year-in-Review Trivia ! Trivia is alway
- s free to play\, with prizes for top teams. Grab your friends and join us 
- for a fun night of friendly competition!\nhttps://my.shubert.com/12483/124
- 84
-LOCATION:Shubert Theatre\, 247 College St\, New Haven\, CT
-URL:https://www.shubert.com/events/detail/year-in-review-trivia
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sci-Fi / Fantasy Book Club: The Witch’s Heart
-DTSTART;TZID="UTC-05:00":20261229T193000
-UID:brown-events-77b575bb5f26@funotronic
-DESCRIPTION:https://events.brown.edu/general/event/345271-sci-fi-fantasy-b
- ook-club-the-witchs-heart
-LOCATION:N/A\, Providence
-URL:https://events.brown.edu/general/event/345271-sci-fi-fantasy-book-club
- -the-witchs-heart
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART;VALUE=DATE:20261230
-UID:jpt-8cb4837cf430@funotronic
-DESCRIPTION:When an unassuming housewife is unexpectedly cast in a communi
- ty theater production\, she loses herself in the role under the spell of a
-  strong-willed director. Showtimes on the theater's page.\nhttps://janepic
- kens.com/shows/debut
-LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
-URL:https://janepickens.com/shows/debut
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20261230T090000
-DTEND;TZID="UTC-05:00":20261230T170000
-UID:brown-events-05673a1931bd@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341451-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341451-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TECH TIME @ THE LIBRARY
-DTSTART;TZID="UTC-05:00":20261230T130000
-DTEND;TZID="UTC-05:00":20261230T140000
-UID:tribe-clpvd-8c0ca08fda45@funotronic
-DESCRIPTION:💻 Tech Help @ the Library Empowering Our Hispanic Community
-  Through Technology 📍 Washington Park Library 🗓 Mondays & Wednesdays
- \, 1:00 – 2:00 PM Join us for free technology assistance in Spanish & En
- glish!\nhttps://clpvd.org/event/tech-time-the-library-2-3/2026-12-30/
-LOCATION:Washington Park Library\, 1316 Broad Street Providence 02905
-URL:https://clpvd.org/event/tech-time-the-library-2-3/2026-12-30/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Family Movie Night
-DTSTART;TZID="UTC-05:00":20261230T160000
-DTEND;TZID="UTC-05:00":20261230T180000
-UID:tribe-clpvd-3f3400a8f512@funotronic
-DESCRIPTION:Showing: Guillermo del Toro’s Pinocchio\nhttps://clpvd.org/e
- vent/family-movie-night/
-LOCATION:Wanskuck Library – Community Room\, 233 Veazie Street Providenc
- e 02904
-URL:https://clpvd.org/event/family-movie-night/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nanu Burmese Fusion Pop-up
-DTSTART;TZID="UTC-05:00":20261230T160000
-DTEND;TZID="UTC-05:00":20261230T200000
-UID:sqs-longlive-21d6ee389d38@funotronic
-DESCRIPTION:Variety of Asian cuisines fresh from our food truck!\nhttps://
- www.longlivebeerworks.com/pop-ups/44tpesx4d6h6y7e-zw4f4-66fyb-ceeys-pn9j9-
- tfxww-45w5g-py9ha
-LOCATION:Long Live Beerworks\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/44tpesx4d6h6y7e-zw4f4-66fyb-
- ceeys-pn9j9-tfxww-45w5g-py9ha
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket In New York
-DTSTART;TZID="UTC-05:00":20261230T162000
-UID:avon-fa7d3bb00841@funotronic
-DESCRIPTION:Harry Lehman (John Turturro) is an aging pickpocket who plies 
- his trade with ever-diminishing returns in a drastically changed New York.
-  Wallets stuffed with cash have been replaced by easily canceled credit ca
- rds\, and Harry struggles to make ends meet as he cares for his disabled w
- ife\, Rosie. When\n$14 adult / $12.50 senior & child\nhttps://www.avoncine
- ma.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Merry and Bright - A KSID Holiday Spectacular
-DTSTART;TZID="UTC-05:00":20261230T180000
-UID:stadium-94d13433d48c@funotronic
-DESCRIPTION:Merry and Bright - A Holiday Spectacular presented by Kelly Sc
- hool of Irish Dance\n$25\nhttps://www.stadiumtheatre.com/shows-tickets
-LOCATION:Stadium Theatre\, 28 Monument Sq
-URL:https://www.stadiumtheatre.com/events/kelly-school-of-irish-dance
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Providence College vs St Johns
-DTSTART;TZID="UTC-05:00":20261230T180000
-UID:ch-amica-2e83f7a9d42c@funotronic
-DESCRIPTION:https://friars.evenue.net/events/MBSE
-LOCATION:Amica Mutual Pavilion\, 1 La Salle Square
-URL:https://www.amicamutualpavilion.com/events/detail/providence-college-v
- s-st-johns-1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:URI Women's Basketball vs Fordham
-DTSTART;TZID="UTC-05:00":20261230T180000
-UID:college-sports-40e134cbc9fb@funotronic
-DESCRIPTION:https://gorhody.com/calendar.aspx?game_id=12211&amp\;sport_id=
- 10
-LOCATION:Thomas M. Ryan Center\, Kingston
-URL:https://gorhody.com/calendar.aspx?game_id=12211&amp;sport_id=10
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID="UTC-05:00":20261230T182000
-UID:avon-6926121b463b@funotronic
-DESCRIPTION:A New York City club promoter sees his whirlwind lifestyle upe
- nded by the arrival of the 10-year-old son he never knew he had. A triumph
- ant debut from Jordan Firstman\, CLUB KID emerges as an endlessly surprisi
- ng\, charming and emotional knockout that perfectly strikes the universali
- ty of family – whe\n$14 adult / $12.50 senior & child\nhttps://www.avonc
- inema.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Peculiar Picture Show presents: Spirit Tasting
-DTSTART;TZID="UTC-05:00":20261230T183000
-DTEND;TZID="UTC-05:00":20261230T230000
-UID:sqs-as220-cd1b9b3b43cb@funotronic
-DESCRIPTION:Get tickets\nhttps://as220.org/calendar/peculiar-picture-show-
- presents-spirit-tasting
-LOCATION:AS220 Black Box\, 95 Empire Street
-URL:https://as220.org/calendar/peculiar-picture-show-presents-spirit-tasti
- ng
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bratz & Blankets
-DTSTART;TZID="UTC-05:00":20261230T190000
-DTEND;TZID="UTC-05:00":20261230T230000
-UID:sqs-myrtle-7124a052fd20@funotronic
-DESCRIPTION:A monthly femme-leaning movie & craft night\nhttps://www.givem
- yrtle.com/upcoming-events/bratz-blankets
-LOCATION:Myrtle\, 134 Waterman Avenue
-URL:https://www.givemyrtle.com/upcoming-events/bratz-blankets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Spectrum\, Plastyc Peachez\, Cody's Porch\, Feral
-DTSTART;TZID="UTC-05:00":20261230T190000
-DTEND;TZID="UTC-05:00":20261230T233000
-UID:alchemy-85f60cba9dfa@funotronic
-DESCRIPTION:The Hammer Collective Presents: The Spectrum / Plastyc Peachez
-  / Cody's Porch / Feral Live at Alchemy 171 Chestnut St. Providence\, RI 7
-  pm doors - $5 adv.\nThe Hammer Collective Presents: The Spectrum / Plasty
- c Peachez / Cody's Porch / \nhttps://app.opendate.io/e/the-spectrum-plasty
- c-peachez-cody-s-porch-feral-december-30-2026-815713
-LOCATION:Alchemy\, 71 Richmond St
-URL:https://alchemyri.net/providence-downtown-alchemy-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Trivia Wednesdays
-DTSTART;TZID="UTC-05:00":20261230T190000
-DTEND;TZID="UTC-05:00":20261230T210000
-UID:sqs-longlive-bf6faea35c0c@funotronic
-DESCRIPTION:Hosted by WRIK Entertainment\nhttps://www.longlivebeerworks.co
- m/pop-ups/2022/trivia-zaeg7-xwm66-rs3bd-t2mn5-2zygs-p56zf-ak9xs-ypb7x-ckf6
- b-bayhd-zsrxy-jfjzc-2p9xb-m5s83-mk6hd-mstne-m2lca-ngtfs-gx7gj-9y3h8-4jyx2-
- 655e4-wpkfy-9j2bp-bc2r4-942gd-cj2zd-lc5gm
-LOCATION:Long Live Beerworks\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/2022/trivia-zaeg7-xwm66-rs3b
- d-t2mn5-2zygs-p56zf-ak9xs-ypb7x-ckf6b-bayhd-zsrxy-jfjzc-2p9xb-m5s83-mk6hd-
- mstne-m2lca-ngtfs-gx7gj-9y3h8-4jyx2-655e4-wpkfy-9j2bp-bc2r4-942gd-cj2zd-lc
- 5gm
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boston Bruins vs Edmonton Oilers
-DTSTART;TZID="UTC-05:00":20261230T193000
-UID:pro-bruins-48159793e454@funotronic
-DESCRIPTION:Boston Bruins host the Edmonton Oilers at TD Garden.\nresale f
- rom $238\nhttps://www.nhl.com/bruins/tickets
-LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
-URL:https://www.nhl.com/bruins/tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blues Jam W/The Fillmores Band Every Weds 8pm No Cover
-DTSTART;TZID="UTC-05:00":20261230T200000
-UID:parlour-9cd7c8ab6565@funotronic
-DESCRIPTION:Every Wednesday at The Parlour.\nNo cover\nhttps://theparlourr
- i.com/events/blues-jam-w-the-greg-sharrod-band-every-weds-8pm-no-cover/
-LOCATION:The Parlour\, 1119 North Main St
-URL:https://theparlourri.com/events/blues-jam-w-the-greg-sharrod-band-ever
- y-weds-8pm-no-cover/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Last Comedy Show of 2026!
-DTSTART;TZID="UTC-05:00":20261230T200000
-DTEND;TZID="UTC-05:00":20261230T220000
-UID:spot-reddoor-6d9bf588795b@funotronic
-DESCRIPTION:Featuring: Jacob Nakshian\, Sonya Priest\, Alan Moreau\, Coope
- r Carleton\nhttps://reddoorpvd.com/providence-the-red-door-events
-LOCATION:The Red Door\, 49 Peck St
-URL:https://reddoorpvd.com/providence-the-red-door-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART;VALUE=DATE:20261231
-UID:jpt-3d0dc977e28c@funotronic
-DESCRIPTION:When an unassuming housewife is unexpectedly cast in a communi
- ty theater production\, she loses herself in the role under the spell of a
-  strong-willed director. Showtimes on the theater's page.\nhttps://janepic
- kens.com/shows/debut
-LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
-URL:https://janepickens.com/shows/debut
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Museum of Natural History and Planetarium Closed
 DTSTART;VALUE=DATE:20261231
 UID:tribe-pvdcity-d35a44e430da@funotronic
@@ -458,29 +68,6 @@ LOCATION:Knight Memorial Library – Conference Room\, 275 Elmwood Avenue
 URL:https://clpvd.org/event/hobby-nights-at-knight/2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New Years Eve Party!
-DTSTART;TZID="UTC-05:00":20261231T160000
-DTEND;TZID="UTC-05:00":20270101T020000
-UID:spot-reddoor-d74a2977346a@funotronic
-DESCRIPTION:with DJ Chuck Who\nhttps://reddoorpvd.com/providence-the-red-d
- oor-events
-LOCATION:The Red Door\, 49 Peck St
-URL:https://reddoorpvd.com/providence-the-red-door-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket In New York
-DTSTART;TZID="UTC-05:00":20261231T162000
-UID:avon-b0904eb30d49@funotronic
-DESCRIPTION:Harry Lehman (John Turturro) is an aging pickpocket who plies 
- his trade with ever-diminishing returns in a drastically changed New York.
-  Wallets stuffed with cash have been replaced by easily canceled credit ca
- rds\, and Harry struggles to make ends meet as he cares for his disabled w
- ife\, Rosie. When\n$14 adult / $12.50 senior & child\nhttps://www.avoncine
- ma.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brother & Moffat Pop-Up
 DTSTART;TZID="UTC-05:00":20261231T170000
 DTEND;TZID="UTC-05:00":20261231T210000
@@ -519,19 +106,6 @@ LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
 URL:https://riffraffpvd.com/events/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID="UTC-05:00":20261231T182000
-UID:avon-9f0add6800a9@funotronic
-DESCRIPTION:A New York City club promoter sees his whirlwind lifestyle upe
- nded by the arrival of the 10-year-old son he never knew he had. A triumph
- ant debut from Jordan Firstman\, CLUB KID emerges as an endlessly surprisi
- ng\, charming and emotional knockout that perfectly strikes the universali
- ty of family – whe\n$14 adult / $12.50 senior & child\nhttps://www.avonc
- inema.com/now-playing.php
-LOCATION:Avon Cinema\, 260 Thayer St
-URL:https://www.avoncinema.com/now-playing.php
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NYE 2027 Dusty And The Brakes/Ski Bunny/Cannibal Ramblers/The Fill
  mores
 DTSTART;TZID="UTC-05:00":20261231T190000
@@ -568,6 +142,16 @@ DESCRIPTION:Ring in the new year with Ryan Hamilton at Comedy Connection!
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/ryan-hamilton-nye-weekend-20
  27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Years Eve Party!
+DTSTART;TZID="UTC-05:00":20261231T220000
+DTEND;TZID="UTC-05:00":20270101T020000
+UID:spot-reddoor-e541d8e9ba99@funotronic
+DESCRIPTION:with DJ Chuck Who\nhttps://reddoorpvd.com/providence-the-red-d
+ oor-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Years Eve Reggae Dance Party!
@@ -762,6 +346,20 @@ LOCATION:Alchemy\, 71 Richmond St
 URL:https://alchemyri.net/providence-downtown-alchemy-events
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Mardon Famous “reggaeology” 1st Friday Of Every Month Riddim &
+  Soul
+DTSTART;TZID="UTC-05:00":20270101T210000
+UID:parlour-7f6e92af0b5b@funotronic
+DESCRIPTION:MARDON FAMOUS “REGGAEOLOGY” 1ST FRIDAY OF EVERY MONTH RIDD
+ IM & SOUL Friday Jan. 01\, 2027 @ 9PM FREE BEFORE MIDNIGHT $10.00 AFTER Fi
+ rst Friday of the month for #reggaeology inside Reggaeology Presents: #RHY
+ THM & #VYBZ #1stFRIDAYS…\nNo cover\nhttps://theparlourri.com/events/mard
+ on-famous-reggaeology-1st-friday-of-every-month-riddim-soul/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/mardon-famous-reggaeology-1st-friday-o
+ f-every-month-riddim-soul/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Debut
 DTSTART;VALUE=DATE:20270102
 UID:jpt-63e687bd341b@funotronic
@@ -855,6 +453,19 @@ LOCATION:Chace Athletic Center\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12525&amp;sport_id=7
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Evening Sky Jazz Infused Roots Music Early Show 5-7pm All Ages 2 S
+ ets
+DTSTART;TZID="UTC-05:00":20270102T160000
+UID:parlour-cb6220ee6170@funotronic
+DESCRIPTION:EVENING SKY JAZZ INFUSED ROOTS MUSIC EARLY SHOW 5-7PM ALL AGES
+  2 SETS Saturday Jan. 02\, 2027 @ 4PM DOORS SHOW @ 5PM $10.00 Evening Sky 
+ is a Jazz/Roots Quartet featuring Chris Brooks on Pedal Steel Guitar\, Joe
+  Potenza on Bass\, Gino Rosati…\nhttps://theparlourri.com/events/evening
+ -sky-jazz-infused-roots/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/evening-sky-jazz-infused-roots/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Brown University Men’s Ice Hockey vs Harvard
 DTSTART;TZID="UTC-05:00":20270102T170000
 DTEND;TZID="UTC-05:00":20270102T200000
@@ -914,6 +525,17 @@ LOCATION:Stadium Theatre\, 28 Monument Sq
 URL:https://www.stadiumtheatre.com/events/three-stooges
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:PIG: Saturday Night Show - 1/2
+DTSTART;TZID="UTC-05:00":20270102T193000
+UID:pig-5a923f9883af@funotronic
+DESCRIPTION:Improv Comedy Night featuring class showcases\, P.I.G House te
+ ams\, and indie teams. Show Line Up: 7:30pm: Level 2 Showcase\, Real Matur
+ e\, The Hubbub 9:30pm: TBD ♿ PIG has a guest elevator!\nhttps://improvpi
+ g.com/products/saturday-night-show-1-2
+LOCATION:Providence Improv Guild\, 95 Empire St
+URL:https://improvpig.com/products/saturday-night-show-1-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Professional Bull Riders
 DTSTART;TZID="UTC-05:00":20270102T194500
 DTEND;TZID="UTC-05:00":20270103T134500
@@ -962,6 +584,16 @@ DESCRIPTION:LEXTER’S DAB ALBUM RELEASE W/ SPECIAL GUEST THE STUPID ROBOT
 LOCATION:The Parlour\, 1119 North Main St
 URL:https://theparlourri.com/events/lexters-dab-album-release-w-special-gu
  est-the-stupid-robots/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nick Bishop
+DTSTART;TZID="UTC-05:00":20270102T220000
+DTEND;TZID="UTC-05:00":20270103T020000
+UID:spot-reddoor-99069c2bfe9f@funotronic
+DESCRIPTION:DJ - New Wave\nhttps://reddoorpvd.com/providence-the-red-door-
+ events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Debut
@@ -1058,7 +690,7 @@ SUMMARY:New England Patriots vs Denver Broncos
 DTSTART;TZID="UTC-05:00":20270103T202000
 UID:pro-patriots-1b3dd3b7c40d@funotronic
 DESCRIPTION:New England Patriots host the Denver Broncos at Gillette Stadi
- um.\nresale from $105\nhttps://www.patriots.com/tickets/
+ um.\nresale from $95\nhttps://www.patriots.com/tickets/
 LOCATION:Gillette Stadium\, 1 Patriot Pl\, Foxborough\, MA
 URL:https://www.patriots.com/tickets/
 END:VEVENT
@@ -1116,17 +748,17 @@ URL:https://clpvd.org/event/makerspace-open-studio-for-adults-2/2027-01-04
  /
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TECH 911!
-DTSTART;TZID="UTC-05:00":20270104T123000
-DTEND;TZID="UTC-05:00":20270104T143000
-UID:tribe-clpvd-475c93b6d8e5@funotronic
-DESCRIPTION:EVERY MONDAY 12:30pm – 2:30 pm One-on-one help with… email
- ing\, recovering email accounts\, scanning documents\, printing\, converti
- ng files\, creating online accounts\, completing applications\, and more.
- \nhttps://clpvd.org/event/tech-911/2027-01-04/
+SUMMARY:TECH 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270104T130000
+DTEND;TZID="UTC-05:00":20270104T140000
+UID:tribe-clpvd-f93ca21249e5@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -2/2027-01-04/
 LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
  dence 02904
-URL:https://clpvd.org/event/tech-911/2027-01-04/
+URL:https://clpvd.org/event/tech-911-2/2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TECH TIME @ THE LIBRARY
@@ -1155,6 +787,32 @@ URL:https://www.longlivebeerworks.com/pop-ups/2026/3/5/enjoy-a-5-shift-bee
  r-blkcx-jfye2-8k8zf-7edyz-kjgmr-c2hd8-4rhyt
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Monday Painting – Winter Watercolors
+DTSTART;TZID="UTC-05:00":20270104T160000
+DTEND;TZID="UTC-05:00":20270104T170000
+UID:tribe-clpvd-fa6bdd62d418@funotronic
+DESCRIPTION:Stop by on Mondays to learn a new beginner painting technique
+ \, hone your skills\, and/or get to know your neighbors! For teens & adult
+ s. All materials provided. FREE!\nhttps://clpvd.org/event/monday-painting-
+ winter-watercolors/2027-01-04/
+LOCATION:Smith Hill Library – Adult Area\, 31 Candace Street Providence 
+ 02908
+URL:https://clpvd.org/event/monday-painting-winter-watercolors/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270104T170000
+DTEND;TZID="UTC-05:00":20270104T193000
+UID:tribe-clpvd-54aaed886284@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults/2027-01-04/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults/2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Brown University Women’s Basketball vs Yale
 DTSTART;TZID="UTC-05:00":20270104T190000
 DTEND;TZID="UTC-05:00":20270104T210000
@@ -1177,6 +835,16 @@ DESCRIPTION:The Hammer Collective & Intrinsic Events Present: Dot Dot Curv
  ate.io/e/dot-dot-curve-lil-reign-drop-samii-sykes-january-04-2027-793861
 LOCATION:Alchemy\, 71 Richmond St
 URL:https://alchemyri.net/providence-downtown-alchemy-events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz Mixup: Rosati & Cabral
+DTSTART;TZID="UTC-05:00":20270104T190000
+DTEND;TZID="UTC-05:00":20270104T220000
+UID:spot-reddoor-ad15b6bfeb0c@funotronic
+DESCRIPTION:Monday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Night Trivia
@@ -1229,6 +897,21 @@ URL:https://events.brown.edu/cssj/event/345330-exhibition-on-view-liberty-
  for-whom-indigenous
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270105T100000
+DTEND;TZID="UTC-05:00":20270105T120000
+UID:tribe-clpvd-d3e187437266@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment that might be useful! We offer access to Silhouette and Cric
+ ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
+  laser cutter\, button maker…\nhttps://clpvd.org/event/makerspace-open-s
+ tudio-for-adults-14-2-3-2-2/2027-01-05/
+LOCATION:Knight Memorial Library – MakerSpace\, 275 Elmwood Avenue Provi
+ dence 02907
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-14-2-3-2-2/2
+ 027-01-05/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sun Style Tai Chi for Beginners
 DTSTART;TZID="UTC-05:00":20270105T110000
 DTEND;TZID="UTC-05:00":20270105T120000
@@ -1253,6 +936,20 @@ DESCRIPTION:https://events.brown.edu/athletics/event/336463-brown-universi
 LOCATION:Meehan Auditorium\, Providence
 URL:https://events.brown.edu/athletics/event/336463-brown-university-women
  s-ice-hockey-vs-boston
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270105T120000
+DTEND;TZID="UTC-05:00":20270105T130000
+UID:tribe-clpvd-bd54eb02d0b0@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment/2027-01-05/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment/2027-01-
+ 05/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sketch & Watercolor Social
@@ -1332,7 +1029,7 @@ SUMMARY:Boston Bruins vs Buffalo Sabres
 DTSTART;TZID="UTC-05:00":20270105T193000
 UID:pro-bruins-fbe5130c4944@funotronic
 DESCRIPTION:Boston Bruins host the Buffalo Sabres at TD Garden.\nresale fr
- om $87\nhttps://www.nhl.com/bruins/tickets
+ om $88\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -1384,6 +1081,20 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345331-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270106T100000
+DTEND;TZID="UTC-05:00":20270106T130000
+UID:tribe-clpvd-dce86e2394df@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-12-3-4/2027-01-06/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-12-3-4/2027-
+ 01-06/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NSGP Thesis Defense: Joshua Po Han Wu
@@ -1442,6 +1153,19 @@ DESCRIPTION:Come learn to play the chaotic mascot-betting racing game\, Ho
  k/
 LOCATION:Olneyville Library\, 17 Hyat Street Providence 02909
 URL:https://clpvd.org/event/game-night-hot-streak/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Vision Boards
+DTSTART;TZID="UTC-05:00":20270106T180000
+DTEND;TZID="UTC-05:00":20270106T190000
+UID:tribe-clpvd-0d4dcc1fe67a@funotronic
+DESCRIPTION:What are you manifesting for 2027? Join us to make a collage o
+ ut of magazines and other supplies\, showing your hopes and dreams for the
+  new year. For adults and teens. All materials provided. FREE.\nhttps://cl
+ pvd.org/event/new-years-vision-boards-2/
+LOCATION:Smith Hill Library – Adult Area\, 31 Candace Street Providence 
+ 02908
+URL:https://clpvd.org/event/new-years-vision-boards-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“BrainTEASErs - nerdy trivia meets drag & burlesque!”
@@ -1630,6 +1354,21 @@ LOCATION:Narragansett Brewery\, 271 Tockwotton St
 URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Brother & Moffat Pop-Up
+DTSTART;TZID="UTC-05:00":20270107T170000
+DTEND;TZID="UTC-05:00":20270107T210000
+UID:sqs-longlive-95b1659db5d4@funotronic
+DESCRIPTION:Our neighbors\, Brother & Moffatt\, will be serving their comf
+ ort food favorites via their storefront at 49 Westfield St. just around th
+ e corner from the Long Live taproom. Order via QR code at the taproom and 
+ they will deliver to you!\nhttps://www.longlivebeerworks.com/pop-ups/3rt6m
+ tyg4ehh2ma-ehtlj-ne6x9-ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc3
+ 2e-zlrkz-h2pd8-sfj85
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/3rt6mtyg4ehh2ma-ehtlj-ne6x9-
+ ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc32e-zlrkz-h2pd8-sfj85
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bryant Women's Basketball vs University at Albany
 DTSTART;TZID="UTC-05:00":20270107T180000
 UID:college-sports-c5c05ae4ec7c@funotronic
@@ -1637,6 +1376,20 @@ DESCRIPTION:https://bryantbulldogs.com/calendar.aspx?game_id=12511&amp\;sp
  ort_id=16
 LOCATION:Chace Athletic Center\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12511&amp;sport_id=16
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Game Night with Joe : Learn To Play Azul
+DTSTART;TZID="UTC-05:00":20270107T180000
+DTEND;TZID="UTC-05:00":20270107T193000
+UID:tribe-clpvd-05ff34ff9459@funotronic
+DESCRIPTION:Learn to play Azul\, where players draft tiles to embellish th
+ e walls of the Portuguese Royal Palace. You score points based on how you 
+ place you tiles\, and extra points are scored for specific patterns and co
+ mpleting sets.\nhttps://clpvd.org/event/game-night-with-joe-learn-to-play-
+ azul/
+LOCATION:Wanskuck Library – Adult Area\, 233 Veazie Street Providence 02
+ 904
+URL:https://clpvd.org/event/game-night-with-joe-learn-to-play-azul/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Screening Sydney Jean Satalino's REBELLE
@@ -1697,6 +1450,16 @@ LOCATION:Alchemy\, 71 Richmond St
 URL:https://alchemyri.net/providence-downtown-alchemy-events
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke at The Door
+DTSTART;TZID="UTC-05:00":20270107T210000
+DTEND;TZID="UTC-05:00":20270108T000000
+UID:spot-reddoor-bc288b93b739@funotronic
+DESCRIPTION:Sing Your Heart Out Karaoke with Mel\nhttps://reddoorpvd.com/p
+ rovidence-the-red-door-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hugo w/ Author & Illustrator Brian Selznick In Conversation
 DTSTART;VALUE=DATE:20270108
 UID:jpt-baaa9490171a@funotronic
@@ -1734,6 +1497,34 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345333-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270108T130000
+DTEND;TZID="UTC-05:00":20270108T170000
+UID:tribe-clpvd-9c44d65dcf54@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-11/2027-01-08/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-11/2027-01-0
+ 8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270108T140000
+DTEND;TZID="UTC-05:00":20270108T150000
+UID:tribe-clpvd-d8c4fe0d2080@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment-2/2027-01-08/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment-2/2027-0
+ 1-08/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Upcycle Sewing
@@ -1781,6 +1572,29 @@ DESCRIPTION:https://events.brown.edu/athletics/event/336462-brown-universi
 LOCATION:Meehan Auditorium\, Providence
 URL:https://events.brown.edu/athletics/event/336462-brown-university-women
  s-ice-hockey-vs-clarkson
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grace Darko
+DTSTART;TZID="UTC-05:00":20270108T180000
+DTEND;TZID="UTC-05:00":20270108T210000
+UID:spot-reddoor-bfad74cbb36e@funotronic
+DESCRIPTION:Friday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:THE PVD Shanty Sing 6PM ALL AGES UNTIL 8PM SHARKS COME CRUSING
+DTSTART;TZID="UTC-05:00":20270108T180000
+UID:parlour-b81dfa1251f0@funotronic
+DESCRIPTION:THE PVD Shanty Sing 6PM ALL AGES UNTIL 8PM SHARKS COME CRUSING
+  Friday Jan. 08\, 2027 @ 6:00 PM TIPS ACCEPTED FOR LOCAL CHARITIES THE PVD
+  Shanty Sing 6PM ALL AGES UNTIL 8PM SHARKS COME CRUSING @ 6:00 PM TIPS ACC
+ EPTED FOR LOCAL CHARITIES…\nhttps://theparlourri.com/events/every-2nd-fr
+ iday-pvd-shanty-sing-w-sharks-come-cruisin-5/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/every-2nd-friday-pvd-shanty-sing-w-sha
+ rks-come-cruisin-5/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anniversary Beer Dinner w/ La Gatta Salata (Ticketed)
@@ -1951,6 +1765,16 @@ DESCRIPTION:Shayne Smith is a Utah-born comedian\, writer\, podcaster\, an
  ing.\n$33.99\nhttps://www.ricomedyconnection.com/events/shayne-smith-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/shayne-smith-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sisky
+DTSTART;TZID="UTC-05:00":20270108T220000
+DTEND;TZID="UTC-05:00":20270109T020000
+UID:spot-reddoor-f50ff9439f93@funotronic
+DESCRIPTION:DJ - Techno\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Andrew James Lawson Foundation Invitational
@@ -2130,6 +1954,16 @@ LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
 URL:https://riffraffpvd.com/events/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sects + Instrument + Cla-ras + Accordion Choir
+DTSTART;TZID="UTC-05:00":20270109T190000
+DTEND;TZID="UTC-05:00":20270109T230000
+UID:sqs-as220-99000d9a2d45@funotronic
+DESCRIPTION:Get tickets\nhttps://as220.org/calendar/sects-instrument-cla-r
+ as-accordion-choir
+LOCATION:AS220 Black Box\, 95 Empire Street
+URL:https://as220.org/calendar/sects-instrument-cla-ras-accordion-choir
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Shayne Smith
 DTSTART;TZID="UTC-05:00":20270109T190000
 DTEND;TZID="UTC-05:00":20270109T203000
@@ -2152,6 +1986,17 @@ DESCRIPTION:Get ready for an exciting weekend of cheer and dance competiti
  the-glow-tour-2027
 LOCATION:Rhode Island Convention Center\, 1 Sabin St
 URL:https://www.riconvention.com/events/detail/the-glow-tour-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PIG: Saturday Night Show - 1/9
+DTSTART;TZID="UTC-05:00":20270109T193000
+UID:pig-a83ab8d45d2d@funotronic
+DESCRIPTION:Improv Comedy Night featuring class showcases\, P.I.G House te
+ ams\, and indie teams. Show Line Up: 7:30pm: Level 2 Showcase\, Magnum Not
+ hing\, Bunzo 9:30pm: TBD ♿ PIG has a guest elevator!\nhttps://improvpig.
+ com/products/saturday-night-show-1-9
+LOCATION:Providence Improv Guild\, 95 Empire St
+URL:https://improvpig.com/products/saturday-night-show-1-9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bon Jovi and Poison Tribute
@@ -2223,6 +2068,20 @@ URL:https://www.fetemusic.com/all-shows/p0rtal-presentsclub-night-bianca-o
  blivion-w-glowworm-sga-genn-and-red-dawn-ngfr6-w9p5t-dlfxa
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sunday Morning / WORMBOUND / Frailty / Missed Opportunities / Stub
+ born Hearts
+DTSTART;TZID="UTC-05:00":20270109T210000
+UID:parlour-5c007661d53a@funotronic
+DESCRIPTION:Sunday Morning / WORMBOUND / Frailty / Missed Opportunities / 
+ Stubborn Hearts Saturday Jan. 09\, 2027 @ 9PM OPENDATE TICKET LINK The Ham
+ mer Collective Presents: Sunday Morning / WORMBOUND / Frailty / Missed Opp
+ ortunities / Stubborn Hearts…\nhttps://theparlourri.com/events/sunday-mo
+ rning-wormbound-frailty-missed-opportunities-stubborn-hearts/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/sunday-morning-wormbound-frailty-misse
+ d-opportunities-stubborn-hearts/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Shayne Smith
 DTSTART;TZID="UTC-05:00":20270109T213000
 DTEND;TZID="UTC-05:00":20270109T230000
@@ -2247,11 +2106,21 @@ URL:https://www.longlivebeerworks.com/pop-ups/2027/1/9/11th-anniversary-pa
  rty
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ChuckWho
+DTSTART;TZID="UTC-05:00":20270109T220000
+DTEND;TZID="UTC-05:00":20270110T020000
+UID:spot-reddoor-cb77da3e8885@funotronic
+DESCRIPTION:DJ- House\nhttps://reddoorpvd.com/providence-the-red-door-even
+ ts
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:New England Patriots vs Miami Dolphins
 DTSTART;TZID="UTC-05:00":20270110T000000
 UID:pro-patriots-87fca24fadbf@funotronic
 DESCRIPTION:New England Patriots host the Miami Dolphins at Gillette Stadi
- um.\nresale from $87\nhttps://www.patriots.com/tickets/
+ um.\nresale from $83\nhttps://www.patriots.com/tickets/
 LOCATION:Gillette Stadium\, 1 Patriot Pl\, Foxborough\, MA
 URL:https://www.patriots.com/tickets/
 END:VEVENT
@@ -2313,20 +2182,6 @@ URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-63hpm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Blackstone Valley 101 with Kevin Klyberg
-DTSTART;TZID="UTC-05:00":20270110T133000
-DTEND;TZID="UTC-05:00":20270110T153000
-UID:tribe-rihs-0ffa2267883f@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, beginnin
- g Sunday\, January 10th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-val
- ley-talks-blackstone-valley-101-with-kevin-klyberg/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-blackstone-valley-101-w
- ith-kevin-klyberg/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Shen Yun
 DTSTART;TZID="UTC-05:00":20270110T133000
 UID:carbonhouse-75c11778c10e@funotronic
@@ -2344,8 +2199,11 @@ UID:sqs-longlive-c8e29593afbe@funotronic
 DESCRIPTION:From 2–4PM The Haus of Pro @thehausofpro is bringing in the 
  DJ and drag queens for bingo! Drag Queens Sauvignon Blanc\, Auntie Lu and 
  Young Onyx are hosting an afternoon of entertainment with Jinx Removing St
- udio supplying the music.\nhttps://www.eventbrite.com/e/the-sauvi-show-hit
- -the-slopes-drag-bingo-providence-ri-tickets-2006359446113
+ udio supplying the music. Tickets include entry to the show with bingo* ga
+ mes included. Dress to Impress: Wear your winter best! The more faux (or r
+ eal) fur coats - the better! If you have not \nhttps://www.eventbrite.com/
+ e/the-sauvi-show-hit-the-slopes-drag-bingo-providence-ri-tickets-200635944
+ 6113
 LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2027/1/10/hit-the-slopes-dra
  g-show-w-haus-of-pro-ticketed
@@ -2538,17 +2396,17 @@ URL:https://events.brown.edu/general/event/343731-the-elephant-in-the-nurs
  ery-methodological
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TECH 911!
-DTSTART;TZID="UTC-05:00":20270111T123000
-DTEND;TZID="UTC-05:00":20270111T143000
-UID:tribe-clpvd-b3cdcb669e86@funotronic
-DESCRIPTION:EVERY MONDAY 12:30pm – 2:30 pm One-on-one help with… email
- ing\, recovering email accounts\, scanning documents\, printing\, converti
- ng files\, creating online accounts\, completing applications\, and more.
- \nhttps://clpvd.org/event/tech-911/2027-01-11/
+SUMMARY:TECH 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270111T130000
+DTEND;TZID="UTC-05:00":20270111T140000
+UID:tribe-clpvd-09eef7eb6672@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -2/2027-01-11/
 LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
  dence 02904
-URL:https://clpvd.org/event/tech-911/2027-01-11/
+URL:https://clpvd.org/event/tech-911-2/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TECH TIME @ THE LIBRARY
@@ -2563,16 +2421,45 @@ LOCATION:Washington Park Library\, 1316 Broad Street Providence 02905
 URL:https://clpvd.org/event/tech-time-the-library-3/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Monday Painting – Winter Watercolors
+DTSTART;TZID="UTC-05:00":20270111T160000
+DTEND;TZID="UTC-05:00":20270111T170000
+UID:tribe-clpvd-f864b97bd8a1@funotronic
+DESCRIPTION:Stop by on Mondays to learn a new beginner painting technique
+ \, hone your skills\, and/or get to know your neighbors! For teens & adult
+ s. All materials provided. FREE!\nhttps://clpvd.org/event/monday-painting-
+ winter-watercolors/2027-01-11/
+LOCATION:Smith Hill Library – Adult Area\, 31 Candace Street Providence 
+ 02908
+URL:https://clpvd.org/event/monday-painting-winter-watercolors/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Wienie Wonderland – Hot Dog Monday!
 DTSTART;TZID="UTC-05:00":20270111T160000
 DTEND;TZID="UTC-05:00":20270111T200000
 UID:sqs-longlive-229e2007a419@funotronic
 DESCRIPTION:Weiner Wonderland 🌭❄️ 4–8PM + shift beers\, all day W
  orked all weekend and missed all the fun? We got you! Hot Qwienie is poppi
- ng up with a special menu!\nhttps://www.longlivebeerworks.com/pop-ups/2027
- /1/11/wienie-wonderland
+ ng up with a special menu! She’ll have the favorites\, plus will be brin
+ ging back some specials from the early days of “Hot Dog Monday” in col
+ laboration with Solid Gold Provisions (4-8PM). Plus\, enjoy a special shif
+ t beer Monday\, and some drink specials overflowing from the \nhttps://www
+ .longlivebeerworks.com/pop-ups/2027/1/11/wienie-wonderland
 LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2027/1/11/wienie-wonderland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270111T170000
+DTEND;TZID="UTC-05:00":20270111T193000
+UID:tribe-clpvd-4c1f17936300@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults/2027-01-11/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Watercolour: Pressed Flower Play!
@@ -2601,6 +2488,16 @@ LOCATION:Knight Memorial Library\, 275 Elmwood Avenue Providence 02907
 URL:https://clpvd.org/event/banned-book-club-wicked/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:City of Four
+DTSTART;TZID="UTC-05:00":20270111T190000
+DTEND;TZID="UTC-05:00":20270111T220000
+UID:spot-reddoor-b9c6734e0b6f@funotronic
+DESCRIPTION:Monday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Monday Night Trivia
 DTSTART;TZID="UTC-05:00":20270111T190000
 DTEND;TZID="UTC-05:00":20270111T210000
@@ -2616,7 +2513,7 @@ SUMMARY:Boston Celtics vs Houston Rockets
 DTSTART;TZID="UTC-05:00":20270111T193000
 UID:pro-celtics-8e02ae8e78f9@funotronic
 DESCRIPTION:Boston Celtics host the Houston Rockets at TD Garden.\nresale 
- from $108\nhttps://www.nba.com/celtics/tickets
+ from $93\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -2647,6 +2544,35 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345335-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270112T100000
+DTEND;TZID="UTC-05:00":20270112T120000
+UID:tribe-clpvd-3ed3b608568f@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment that might be useful! We offer access to Silhouette and Cric
+ ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
+  laser cutter\, button maker…\nhttps://clpvd.org/event/makerspace-open-s
+ tudio-for-adults-14-2-3-2-2/2027-01-12/
+LOCATION:Knight Memorial Library – MakerSpace\, 275 Elmwood Avenue Provi
+ dence 02907
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-14-2-3-2-2/2
+ 027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270112T120000
+DTEND;TZID="UTC-05:00":20270112T130000
+UID:tribe-clpvd-ea41a101041a@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment/2027-01-12/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment/2027-01-
+ 12/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cardstock Gable Box Workshop
@@ -2684,6 +2610,18 @@ LOCATION:Mt. Pleasant Library\, 315 Academy Avenue Providence 02908
 URL:https://clpvd.org/event/iphone-photography-workshop/2027-01-12/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rhode Island Wild Plant Society Presentation
+DTSTART;TZID="UTC-05:00":20270112T173000
+DTEND;TZID="UTC-05:00":20270112T193000
+UID:tribe-clpvd-383402524f61@funotronic
+DESCRIPTION:Join us for a presentation on Native Plants by Linda O’Rourk
+ e of the Rhode Island Wild Plant Society. Bring your questions!\nhttps://c
+ lpvd.org/event/rhode-island-wild-plant-society-presentation/
+LOCATION:Fox Point Library – Adult Computer Lab\, 90 Ives Street Provide
+ nce 02906
+URL:https://clpvd.org/event/rhode-island-wild-plant-society-presentation/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kanakapilas: Ukulele Jam
 DTSTART;TZID="UTC-05:00":20270112T183000
 DTEND;TZID="UTC-05:00":20270112T193000
@@ -2713,7 +2651,7 @@ SUMMARY:Boston Bruins vs Carolina Hurricanes
 DTSTART;TZID="UTC-05:00":20270112T190000
 UID:pro-bruins-de2ffe7594b8@funotronic
 DESCRIPTION:Boston Bruins host the Carolina Hurricanes at TD Garden.\nresa
- le from $78\nhttps://www.nhl.com/bruins/tickets
+ le from $77\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -2779,6 +2717,20 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345336-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270113T100000
+DTEND;TZID="UTC-05:00":20270113T130000
+UID:tribe-clpvd-a35579b4e2b7@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-12-3-4/2027-01-13/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-12-3-4/2027-
+ 01-13/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Child & Adolescent January Grand Rounds
@@ -2853,11 +2805,31 @@ URL:https://clpvd.org/event/rooted-pvd-lgbtqia-artist-community-care-open-
  mic/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Zoë Aqua and her Transylvanian String Band
+DTSTART;TZID="UTC-05:00":20270113T183000
+DTEND;TZID="UTC-05:00":20270113T223000
+UID:sqs-as220-26167bc4104e@funotronic
+DESCRIPTION:Get tickets\nhttps://as220.org/calendar/zo-aqua-and-her-transy
+ lvanian-string-band
+LOCATION:AS220 Main Stage\, 115 Empire Street
+URL:https://as220.org/calendar/zo-aqua-and-her-transylvanian-string-band
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PVD Movie Club presents: All That Jazz
+DTSTART;TZID="UTC-05:00":20270113T184500
+DTEND;TZID="UTC-05:00":20270113T220000
+UID:sqs-as220-48ea73c93256@funotronic
+DESCRIPTION:Get tickets\nhttps://as220.org/calendar/pvd-movie-club-present
+ s-all-that-jazz
+LOCATION:AS220 Black Box\, 95 Empire Street
+URL:https://as220.org/calendar/pvd-movie-club-presents-all-that-jazz
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Boston Celtics vs New York Knicks
 DTSTART;TZID="UTC-05:00":20270113T190000
 UID:pro-celtics-0fdd6cfc4911@funotronic
 DESCRIPTION:Boston Celtics host the New York Knicks at TD Garden.\nresale 
- from $160\nhttps://www.nba.com/celtics/tickets
+ from $162\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -2878,8 +2850,13 @@ SUMMARY:Long Live Wednesdays
 DTSTART;TZID="UTC-05:00":20270113T190000
 DTEND;TZID="UTC-05:00":20270113T210000
 UID:sqs-longlive-f6d6870bf3ee@funotronic
-DESCRIPTION:Hosted by WRIK Entertainment\nhttps://www.longlivebeerworks.co
- m/pop-ups/2027/1/13/long-live-wednesday-trivia
+DESCRIPTION:Long Live Wednesdays 🍻 Trivia\, Long Live-inspired playlist
+ s + a little competition! Join us for our regular Wednesday night trivia\,
+  featuring a special anniversary-themed round celebrating all things Long 
+ Live. Along with some extra-special questions\, we’ll be playing selecti
+ ons from the “official” Long Live playlist — songs that have inspire
+ d our beers\, shaped our brand\, and remind us why we love\nhttps://www.lo
+ nglivebeerworks.com/pop-ups/2027/1/13/long-live-wednesday-trivia
 LOCATION:Long Live Beerworks\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2027/1/13/long-live-wednesda
  y-trivia
@@ -2963,8 +2940,12 @@ DTSTART;TZID="UTC-05:00":20270114T150000
 DTEND;TZID="UTC-05:00":20270114T220000
 UID:sqs-longlive-77dbed8bd2b8@funotronic
 DESCRIPTION:A Mug Club at Long Live? One Day Only Thursday 1/14 (all day) 
- For one day only\, we are hosting a mug club\, Long Live-style.\nhttps://w
- ww.longlivebeerworks.com/pop-ups/2027/1/14/one-day-mug-club
+ For one day only\, we are hosting a mug club\, Long Live-style. No members
+ hip required\, all guests can participate\, you just have to bring your ow
+ n mug! And by “mug”\, we mean glass\, beer stein\, snifter OR any othe
+ r creative container that you want to sip cold brews from (trinket dish? C
+ ookie tin? – get creative!). Think of this as a round\nhttps://www.longl
+ ivebeerworks.com/pop-ups/2027/1/14/one-day-mug-club
 LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2027/1/14/one-day-mug-club
 END:VEVENT
@@ -3011,6 +2992,21 @@ LOCATION:Narragansett Brewery\, 271 Tockwotton St
 URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Brother & Moffat Pop-Up
+DTSTART;TZID="UTC-05:00":20270114T170000
+DTEND;TZID="UTC-05:00":20270114T210000
+UID:sqs-longlive-a4160cf5f915@funotronic
+DESCRIPTION:Our neighbors\, Brother & Moffatt\, will be serving their comf
+ ort food favorites via their storefront at 49 Westfield St. just around th
+ e corner from the Long Live taproom. Order via QR code at the taproom and 
+ they will deliver to you!\nhttps://www.longlivebeerworks.com/pop-ups/3rt6m
+ tyg4ehh2ma-ehtlj-ne6x9-ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc3
+ 2e-zlrkz-h2pd8-2y45z
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/3rt6mtyg4ehh2ma-ehtlj-ne6x9-
+ ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc32e-zlrkz-h2pd8-2y45z
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bryant Men's Basketball vs UMBC
 DTSTART;TZID="UTC-05:00":20270114T180000
 UID:college-sports-1f7ab3590245@funotronic
@@ -3030,6 +3026,17 @@ DESCRIPTION:Please join us for the opening of the Illustration Department
  event/12603440
 LOCATION:RISD — Woods-Gerry Gallery\, Providence
 URL:https://involved.risd.edu/event/12603440
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Photography Print Swap Event with SESSIONS PVD
+DTSTART;TZID="UTC-05:00":20270114T180000
+DTEND;TZID="UTC-05:00":20270114T210000
+UID:ics-riffraff-7c2aeae20146@funotronic
+DESCRIPTION:Latest event details: https://riffraffevents.eventcalendarapp.
+ com/u/39909/491203 --- Bring your photo prints to trade them with other ph
+ otographers!\nhttps://riffraffpvd.com/events/
+LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
+URL:https://riffraffpvd.com/events/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Bruins vs Dallas Stars
@@ -3074,6 +3081,18 @@ DESCRIPTION:Get tickets\nhttps://as220.org/calendar/the-binoculars-thee-ph
 LOCATION:AS220 Black Box\, 95 Empire Street
 URL:https://as220.org/calendar/the-binoculars-thee-phibbs-poppy-in-the-bee
  t-patch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Dreadnoughts Unplugged Live In R.i. 2 Sets Of Sea Shanty Madne
+ ss!!!!!!!!!
+DTSTART;TZID="UTC-05:00":20270114T190000
+UID:parlour-829767dc1ddc@funotronic
+DESCRIPTION:THE DREADNOUGHTS UNPLUGGED LIVE IN R.I. 2 SETS OF SEA SHANTY M
+ ADNESS!!!!!!!!! Thursday Jan. 14\, 2027 @ 7PM TIXTREE LINK The Dreadnought
+ s: UNPLUGGED\, LIVE IN PROVIDENCE.\nhttps://theparlourri.com/events/the-dr
+ eadnoughts-consuelos-revenge/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/the-dreadnoughts-consuelos-revenge/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The English Understand Wool
@@ -3122,6 +3141,16 @@ DESCRIPTION:Ike Dee + the 3 / Honeycomb Lately / Sioo\nhttps://www.givemyr
 LOCATION:Myrtle\, 134 Waterman Avenue
 URL:https://www.givemyrtle.com/upcoming-events/ike-dee-the-3-honeycomb-lat
  ely-sioo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karaoke at The Door
+DTSTART;TZID="UTC-05:00":20270114T210000
+DTEND;TZID="UTC-05:00":20270115T000000
+UID:spot-reddoor-037ce52839fa@funotronic
+DESCRIPTION:Sing Your Heart Out Karaoke with Mel\nhttps://reddoorpvd.com/p
+ rovidence-the-red-door-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
@@ -3174,6 +3203,20 @@ URL:https://events.brown.edu/athletics/event/341965-brown-university-women
  s-squash-vs-st-lawrence
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270115T130000
+DTEND;TZID="UTC-05:00":20270115T170000
+UID:tribe-clpvd-2f0d35a64e6f@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-11/2027-01-15/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-11/2027-01-1
+ 5/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Providence College Women's Ice Hockey vs Boston College
 DTSTART;TZID="UTC-05:00":20270115T140000
 UID:college-sports-b30b27bfd699@funotronic
@@ -3181,6 +3224,20 @@ DESCRIPTION:https://admin.friars.com/calendar.aspx?game_id=12793&amp\;spor
  t_id=13
 LOCATION:Schneider Arena\, Providence
 URL:https://admin.friars.com/calendar.aspx?game_id=12793&amp;sport_id=13
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270115T140000
+DTEND;TZID="UTC-05:00":20270115T150000
+UID:tribe-clpvd-4f2804cc472c@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment-2/2027-01-15/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment-2/2027-0
+ 1-15/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Upcycle Sewing
@@ -3196,6 +3253,18 @@ LOCATION:Wanskuck Library – MakerSpace\, 233 Veazie Street Providence 02
 URL:https://clpvd.org/event/upcycle-sewing/2027-01-15/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:FYR Grill Pop-Up
+DTSTART;TZID="UTC-05:00":20270115T170000
+DTEND;TZID="UTC-05:00":20270115T210000
+UID:sqs-longlive-caf48741bed0@funotronic
+DESCRIPTION:FYR Grill infuses flame kissed ingredients to their globally i
+ nspired sandwiches\, fires + sides. Check out their menu here !\nhttps://w
+ ww.longlivebeerworks.com/pop-ups/2026/12/12/fyr-grill-pop-up-z6syz
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/2026/12/12/fyr-grill-pop-up-
+ z6syz
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pokey Fridays
 DTSTART;TZID="UTC-05:00":20270115T170000
 DTEND;TZID="UTC-05:00":20270115T200000
@@ -3205,6 +3274,16 @@ DESCRIPTION:Join us every Friday from 5-8pm in the beer garden for pokeys
  s-2zpym
 LOCATION:Moniker Brewery\, 432 West Fountain St
 URL:https://www.monikerbrewery.com/providenceevents/pokey-fridays-2zpym
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:John DeBossu & Friends
+DTSTART;TZID="UTC-05:00":20270115T180000
+DTEND;TZID="UTC-05:00":20270115T210000
+UID:spot-reddoor-cfab9d2498cf@funotronic
+DESCRIPTION:Friday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tai Chi Beginner Level
@@ -3348,6 +3427,16 @@ DESCRIPTION:Dave Attell is one of the most influential and flat-out funnie
  .com/events/dave-attell-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/dave-attell-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alaskasaurus
+DTSTART;TZID="UTC-05:00":20270115T220000
+DTEND;TZID="UTC-05:00":20270116T020000
+UID:spot-reddoor-3e866e83b494@funotronic
+DESCRIPTION:DJ- House\nhttps://reddoorpvd.com/providence-the-red-door-even
+ ts
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Geology Rocks Weekend at the Museum of Natural History and Planeta
@@ -3601,7 +3690,7 @@ SUMMARY:Boston Celtics vs Brooklyn Nets
 DTSTART;TZID="UTC-05:00":20270116T190000
 UID:pro-celtics-5f72f48d22c4@funotronic
 DESCRIPTION:Boston Celtics host the Brooklyn Nets at TD Garden.\nresale fr
- om $141\nhttps://www.nba.com/celtics/tickets
+ om $162\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -3677,6 +3766,17 @@ URL:https://www.amicamutualpavilion.com/events/detail/providence-bruins-vs
  -belleville-0116
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:PIG: Saturday Night Show - 1/16
+DTSTART;TZID="UTC-05:00":20270116T193000
+UID:pig-b3b2230136a7@funotronic
+DESCRIPTION:Improv Comedy Night featuring class showcases\, P.I.G House te
+ ams\, and indie teams. Show Line Up: 7:30pm: The Hubbub\, Magnum Nothing 9
+ :30pm: TBD ♿ PIG has a guest elevator!\nhttps://improvpig.com/products/s
+ aturday-night-show-1-16
+LOCATION:Providence Improv Guild\, 95 Empire St
+URL:https://improvpig.com/products/saturday-night-show-1-16
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Magic of Motown
 DTSTART;TZID="UTC-05:00":20270116T193000
 UID:carbonhouse-46b395ead61a@funotronic
@@ -3720,6 +3820,19 @@ DESCRIPTION:FANIA NIGHT with DJ CANDLEMAS\nhttps://www.givemyrtle.com/upco
 LOCATION:Myrtle\, 134 Waterman Avenue
 URL:https://www.givemyrtle.com/upcoming-events/fania-night-with-dj-candlem
  as-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Johnny Trama & The b3 Kings W/Special Guest: The Ryan Lee Crosby E
+ lectric Trio
+DTSTART;TZID="UTC-05:00":20270116T200000
+UID:parlour-ef273f3e4583@funotronic
+DESCRIPTION:JOHNNY TRAMA & THE B3 KINGS W/SPECIAL GUEST: THE RYAN LEE CROS
+ BY ELECTRIC TRIO Saturday Jan. 16\, 2027 @ 8PM DOORS 9PM SHOW OPENDATE TIC
+ KET LINK Groove soul rock & roll!\nhttps://theparlourri.com/events/johnny-
+ trama-the-b3-kings-w-special-guest-the-ryan-lee-crosby-electric-trio/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/johnny-trama-the-b3-kings-w-special-gu
+ est-the-ryan-lee-crosby-electric-trio/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marina Murray
@@ -3932,6 +4045,20 @@ LOCATION:The Gamm Theatre\, 1245 Jefferson Blvd
 URL:https://www.gammtheatre.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dr. Tko’s Holiday Sunday Holiday Bashment Featuring DJ Paul Mich
+ eal Free Show
+DTSTART;TZID="UTC-05:00":20270117T210000
+UID:parlour-dc3473ed70cd@funotronic
+DESCRIPTION:DR. TKO’S HOLIDAY SUNDAY HOLIDAY BASHMENT FEATURING DJ PAUL 
+ MICHEAL FREE SHOW Sunday Jan. 17\, 2027 @ 9PM NO COVER Caribean vibes feat
+ uring DJ Paul Michael! early jugglin’ by Dr.\nNo cover\nhttps://theparlo
+ urri.com/events/labor-day-weekend-bashment-featuring-dj-paul-micheal-a-dr-
+ tko-production/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/labor-day-weekend-bashment-featuring-d
+ j-paul-micheal-a-dr-tko-production/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
 DTSTART;TZID="UTC-05:00":20270118T090000
 DTEND;TZID="UTC-05:00":20270118T170000
@@ -3985,19 +4112,6 @@ URL:https://events.brown.edu/athletics/event/344523-brown-university-mens-
  tennis-vs-fordham-university
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TECH 911!
-DTSTART;TZID="UTC-05:00":20270118T123000
-DTEND;TZID="UTC-05:00":20270118T143000
-UID:tribe-clpvd-14f8ec91a45e@funotronic
-DESCRIPTION:EVERY MONDAY 12:30pm – 2:30 pm One-on-one help with… email
- ing\, recovering email accounts\, scanning documents\, printing\, converti
- ng files\, creating online accounts\, completing applications\, and more.
- \nhttps://clpvd.org/event/tech-911/2027-01-18/
-LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
- dence 02904
-URL:https://clpvd.org/event/tech-911/2027-01-18/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Afternoon Book Club
 DTSTART;TZID="UTC-05:00":20270118T130000
 DTEND;TZID="UTC-05:00":20270118T140000
@@ -4038,6 +4152,19 @@ URL:https://www.providenceri.gov/event/planetarium-show-at-the-rwp-museum-
  of-natural-history-2/2027-01-18/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TECH 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270118T130000
+DTEND;TZID="UTC-05:00":20270118T140000
+UID:tribe-clpvd-a7eb49770bbb@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -2/2027-01-18/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-2/2027-01-18/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TECH TIME @ THE LIBRARY
 DTSTART;TZID="UTC-05:00":20270118T130000
 DTEND;TZID="UTC-05:00":20270118T140000
@@ -4054,7 +4181,7 @@ SUMMARY:Boston Bruins vs Tampa Bay Lightning
 DTSTART;TZID="UTC-05:00":20270118T133000
 UID:pro-bruins-1e8eafaccd40@funotronic
 DESCRIPTION:Boston Bruins host the Tampa Bay Lightning at TD Garden.\nresa
- le from $116\nhttps://www.nhl.com/bruins/tickets
+ le from $118\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -4082,6 +4209,16 @@ LOCATION:Schneider Arena\, Providence
 URL:https://admin.friars.com/calendar.aspx?game_id=12791&amp;sport_id=13
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jazz Current
+DTSTART;TZID="UTC-05:00":20270118T190000
+DTEND;TZID="UTC-05:00":20270118T220000
+UID:spot-reddoor-e1276d423f54@funotronic
+DESCRIPTION:Monday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Monday Night Trivia
 DTSTART;TZID="UTC-05:00":20270118T190000
 DTEND;TZID="UTC-05:00":20270118T210000
@@ -4091,6 +4228,60 @@ DESCRIPTION:Every Monday. A standing night\, listed by hand from the venue
  .\nhttps://www.narragansettbeer.com/pages/calendar
 LOCATION:Narragansett Brewery\, 271 Tockwotton St
 URL:https://www.narragansettbeer.com/pages/calendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:National Theatre Live: Hay Fever
+DTSTART;VALUE=DATE:20270119
+UID:jpt-722d02bff93f@funotronic
+DESCRIPTION:Emmy and Tony winner Christine Baranski makes her West End deb
+ ut alongside Academy Award-nominated stage and screen legend Richard E. Gr
+ ant in Noël Coward’s irresistible comedy. Showtimes on the theater's pa
+ ge.\nhttps://janepickens.com/shows/natioanl-theatre-live-hay-fever
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/natioanl-theatre-live-hay-fever
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
+DTSTART;TZID="UTC-05:00":20270119T090000
+DTEND;TZID="UTC-05:00":20270119T170000
+UID:brown-events-c8c27338264e@funotronic
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition.\nFree\nhtt
+ ps://events.brown.edu/library/event/341465-a-pictorial-dragon-the-art-of-f
+ ernando-birri
+LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
+ niversity
+URL:https://events.brown.edu/library/event/341465-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
+ stance and the Legacies of Revolutionary America
+DTSTART;TZID="UTC-05:00":20270119T100000
+DTEND;TZID="UTC-05:00":20270119T150000
+UID:brown-events-94e15347cc5a@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/cssj/event/345340-exhibition-on
+ -view-liberty-for-whom-indigenous
+LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
+ terman St.\, Providence\, RI 02906\, Gallery\, Brown University
+URL:https://events.brown.edu/cssj/event/345340-exhibition-on-view-liberty-
+ for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270119T100000
+DTEND;TZID="UTC-05:00":20270119T120000
+UID:tribe-clpvd-b79c30f61b48@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment that might be useful! We offer access to Silhouette and Cric
+ ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
+  laser cutter\, button maker…\nhttps://clpvd.org/event/makerspace-open-s
+ tudio-for-adults-14-2-3-2-2/2027-01-19/
+LOCATION:Knight Memorial Library – MakerSpace\, 275 Elmwood Avenue Provi
+ dence 02907
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-14-2-3-2-2/2
+ 027-01-19/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RISD Queer Alumni Artist Salon
@@ -4103,6 +4294,20 @@ DESCRIPTION:RISD Queer Alumni is hosting a show & tell gathering of LGBTQ+
  progress.\nhttps://involved.risd.edu/event/13038815
 LOCATION:RISD — Angell Street Galleries\, Providence
 URL:https://involved.risd.edu/event/13038815
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270119T120000
+DTEND;TZID="UTC-05:00":20270119T130000
+UID:tribe-clpvd-d7f9a23fa82b@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment/2027-01-19/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment/2027-01-
+ 19/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sketch & Watercolor Social
@@ -4242,6 +4447,20 @@ URL:https://events.brown.edu/cssj/event/345341-exhibition-on-view-liberty-
  for-whom-indigenous
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270120T100000
+DTEND;TZID="UTC-05:00":20270120T130000
+UID:tribe-clpvd-f3e64cffe69b@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-12-3-4/2027-01-20/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-12-3-4/2027-
+ 01-20/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CommuniTEA &
 DTSTART;TZID="UTC-05:00":20270120T110000
 DTEND;TZID="UTC-05:00":20270120T120000
@@ -4306,14 +4525,13 @@ BEGIN:VEVENT
 SUMMARY:Community Care Kit Packing Party
 DTSTART;TZID="UTC-05:00":20270120T190000
 DTEND;TZID="UTC-05:00":20270120T203000
-UID:tribe-clpvd-213cb780498f@funotronic
+UID:tribe-clpvd-ac65d8b0cdf0@funotronic
 DESCRIPTION:Get to know your neighbors while supporting those most in need
   by joining us for a Community Care Kit Packing Party! In partnership with
   the Olneyville Resilience Hub\, the Olneyville Library will be hosting th
  is unique community event.\nhttps://clpvd.org/event/community-care-kit-pac
  king-party/
-LOCATION:Olneyville Library – Olneyville Resilience Hub\, 17 Hyat Street
-  Providence 02909
+LOCATION:Olneyville Library\, 17 Hyat Street Providence 02909
 URL:https://clpvd.org/event/community-care-kit-packing-party/
 END:VEVENT
 BEGIN:VEVENT
@@ -4327,6 +4545,17 @@ DESCRIPTION:Latest event details: https://riffraffevents.eventcalendarapp.
   a seat!\nhttps://riffraffpvd.com/events/
 LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
 URL:https://riffraffpvd.com/events/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Little City Biggish Band
+DTSTART;TZID="UTC-05:00":20270120T190000
+DTEND;TZID="UTC-05:00":20270120T220000
+UID:sqs-myrtle-11a5b7c587f9@funotronic
+DESCRIPTION:Little City Biggish Band\nhttps://www.givemyrtle.com/upcoming-
+ events/adbne534nb6nzs3b744ak2wympxebc
+LOCATION:Myrtle\, 134 Waterman Avenue
+URL:https://www.givemyrtle.com/upcoming-events/adbne534nb6nzs3b744ak2wympx
+ ebc
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Providence College vs UCONN
@@ -4368,7 +4597,7 @@ SUMMARY:Boston Celtics vs Indiana Pacers
 DTSTART;TZID="UTC-05:00":20270120T193000
 UID:pro-celtics-55fbca06db88@funotronic
 DESCRIPTION:Boston Celtics host the Indiana Pacers at TD Garden.\nresale f
- rom $70\nhttps://www.nba.com/celtics/tickets
+ rom $76\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -4391,45 +4620,6 @@ DESCRIPTION:Every Wednesday at The Parlour.\nNo cover\nhttps://theparlourr
 LOCATION:The Parlour\, 1119 North Main St
 URL:https://theparlourri.com/events/blues-jam-w-the-greg-sharrod-band-ever
  y-weds-8pm-no-cover/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20270121T090000
-DTEND;TZID="UTC-05:00":20270121T170000
-UID:brown-events-a88d3445cce0@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341467-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341467-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Introduction to Cognos Analytics for New Users
-DTSTART;TZID="UTC-05:00":20270121T093000
-DTEND;TZID="UTC-05:00":20270121T120000
-UID:brown-events-860a8d3513c7@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/BI/event/336567-introduction-to
- -cognos-analytics-for-new-users
-LOCATION:Zoom\, Providence
-URL:https://events.brown.edu/BI/event/336567-introduction-to-cognos-analyt
- ics-for-new-users
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exhibition on View | Liberty for Whom? Indigenous Unfreedom\, Resi
- stance and the Legacies of Revolutionary America
-DTSTART;TZID="UTC-05:00":20270121T100000
-DTEND;TZID="UTC-05:00":20270121T150000
-UID:brown-events-ce831885ac64@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/cssj/event/345342-exhibition-on
- -view-liberty-for-whom-indigenous
-LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
- terman St.\, Providence\, RI 02906\, Gallery\, Brown University
-URL:https://events.brown.edu/cssj/event/345342-exhibition-on-view-liberty-
- for-whom-indigenous
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Work Opportunities Unlimited
@@ -4535,6 +4725,21 @@ LOCATION:Narragansett Brewery\, 271 Tockwotton St
 URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Brother & Moffat Pop-Up
+DTSTART;TZID="UTC-05:00":20270121T170000
+DTEND;TZID="UTC-05:00":20270121T210000
+UID:sqs-longlive-bce3f9ce8445@funotronic
+DESCRIPTION:Our neighbors\, Brother & Moffatt\, will be serving their comf
+ ort food favorites via their storefront at 49 Westfield St. just around th
+ e corner from the Long Live taproom. Order via QR code at the taproom and 
+ they will deliver to you!\nhttps://www.longlivebeerworks.com/pop-ups/3rt6m
+ tyg4ehh2ma-ehtlj-ne6x9-ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc3
+ 2e-zlrkz-h2pd8-zagfs
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/3rt6mtyg4ehh2ma-ehtlj-ne6x9-
+ ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc32e-zlrkz-h2pd8-zagfs
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CLAY FAIRY HOUSES
 DTSTART;TZID="UTC-05:00":20270121T170000
 DTEND;TZID="UTC-05:00":20270121T183000
@@ -4545,6 +4750,17 @@ DESCRIPTION:Join us for this beautiful creative event! Create your own mag
 LOCATION:Washington Park Library – Main Area 2\, 1316 Broad Street Provi
  dence 02905
 URL:https://clpvd.org/event/clay-fairy-houses/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Persephone's Parlor
+DTSTART;TZID="UTC-05:00":20270121T170000
+DTEND;TZID="UTC-05:00":20270121T190000
+UID:sqs-myrtle-1110a9d6bfc7@funotronic
+DESCRIPTION:Persephone’s Parlor\nhttps://www.givemyrtle.com/upcoming-eve
+ nts/lphwf5b5h4n5jj6jm22x78atz42fjh
+LOCATION:Myrtle\, 134 Waterman Avenue
+URL:https://www.givemyrtle.com/upcoming-events/lphwf5b5h4n5jj6jm22x78atz42
+ fjh
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Men's Basketball vs New Jersey Institute of Technology
@@ -4647,7 +4863,7 @@ SUMMARY:Boston Celtics vs Philadelphia 76ers
 DTSTART;TZID="UTC-05:00":20270121T193000
 UID:pro-celtics-b7c1553d5324@funotronic
 DESCRIPTION:Boston Celtics host the Philadelphia 76ers at TD Garden.\nresa
- le from $293\nhttps://www.nba.com/celtics/tickets
+ le from $315\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -4671,6 +4887,16 @@ DESCRIPTION:Mid City Scrap / Beth Kaplan / Tom Leach\nhttps://www.givemyrt
 LOCATION:Myrtle\, 134 Waterman Avenue
 URL:https://www.givemyrtle.com/upcoming-events/mid-city-scrap-beth-kaplan-
  tom-leach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karaoke at The Door
+DTSTART;TZID="UTC-05:00":20270121T210000
+DTEND;TZID="UTC-05:00":20270122T000000
+UID:spot-reddoor-042c7426df21@funotronic
+DESCRIPTION:Sing Your Heart Out Karaoke with Mel\nhttps://reddoorpvd.com/p
+ rovidence-the-red-door-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
@@ -4699,6 +4925,34 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345343-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270122T130000
+DTEND;TZID="UTC-05:00":20270122T170000
+UID:tribe-clpvd-ced21302607f@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-11/2027-01-22/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-11/2027-01-2
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270122T140000
+DTEND;TZID="UTC-05:00":20270122T150000
+UID:tribe-clpvd-e33fe344acdd@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment-2/2027-01-22/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment-2/2027-0
+ 1-22/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Upcycle Sewing
@@ -4735,6 +4989,16 @@ DESCRIPTION:Purchase tickets in person before the concert with cash or che
  TSKLLKMRKNHHDRNVHRLPNPB
 LOCATION:The VETS\, 1 Avenue of the Arts
 URL:https://www.riphil.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Matt Kowalski
+DTSTART;TZID="UTC-05:00":20270122T180000
+DTEND;TZID="UTC-05:00":20270122T210000
+UID:spot-reddoor-4222e9fc7f4f@funotronic
+DESCRIPTION:Friday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Providence College Women's Ice Hockey vs College of the Holy Cross
@@ -4886,6 +5150,18 @@ URL:https://www.givemyrtle.com/upcoming-events/4jy6jk4r78d3le23b8nnjrwps69
  anm
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tinyghostbigballoon/Thee Phibbs/Sam Slick
+DTSTART;TZID="UTC-05:00":20270122T200000
+UID:parlour-ea8ba0e04fab@funotronic
+DESCRIPTION:Tinyghostbigballoon/Thee Phibbs/Sam Slick Friday Jan. 22\, 202
+ 7 @ 8PM DOORS 9PM SHOW OPENDATE TICKET LINK Presented by The Parlour Provi
+ dence Tinyghostbigballoon with Thee Phibbs and Sam Slick\nhttps://theparlo
+ urri.com/events/tinyghostbigballoon-thee-phibbs-sam-slick/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/tinyghostbigballoon-thee-phibbs-sam-sl
+ ick/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:P0RTAL: Kilopatrah Jones\, Lunática\, & Humana
 DTSTART;TZID="UTC-05:00":20270122T210000
 DTEND;TZID="UTC-05:00":20270123T020000
@@ -4910,6 +5186,16 @@ DESCRIPTION:Martin Amini is a standup comic based in Los Angeles\, Califor
  nts/martin-amini-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SoulTech
+DTSTART;TZID="UTC-05:00":20270122T220000
+DTEND;TZID="UTC-05:00":20270123T020000
+UID:spot-reddoor-8723085b1dde@funotronic
+DESCRIPTION:DJ- Afro House\nhttps://reddoorpvd.com/providence-the-red-door
+ -events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Men's Lacrosse vs St. John's University (EXBH.)
@@ -5091,7 +5377,7 @@ SUMMARY:Boston Celtics vs Charlotte Hornets
 DTSTART;TZID="UTC-05:00":20270123T190000
 UID:pro-celtics-e8bdfe93d152@funotronic
 DESCRIPTION:Boston Celtics host the Charlotte Hornets at TD Garden.\nresal
- e from $138\nhttps://www.nba.com/celtics/tickets
+ e from $127\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -5178,6 +5464,17 @@ URL:https://as220.org/calendar/mct3000-presents-fuck-you-its-january-3-the
  -wheelquel
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:PIG: Saturday Night Show - 1/23
+DTSTART;TZID="UTC-05:00":20270123T193000
+UID:pig-fa91f464c5b9@funotronic
+DESCRIPTION:Improv Comedy Night featuring class showcases\, P.I.G House te
+ ams\, and indie teams. Show Line Up: 7:30pm: Level 3 Showcase\, Bunzo\, Re
+ al Mature 9:30pm: TBD ♿ PIG has a guest elevator!\nhttps://improvpig.com
+ /products/saturday-night-show-1-23
+LOCATION:Providence Improv Guild\, 95 Empire St
+URL:https://improvpig.com/products/saturday-night-show-1-23
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TACO Classical 4: Romantic Chopin
 DTSTART;TZID="UTC-05:00":20270123T193000
 UID:riphil-7f376e93557a@funotronic
@@ -5198,6 +5495,19 @@ DESCRIPTION:Since the early 80's\, “1964”…The Tribute has been thril
  eatre.com/shows-tickets
 LOCATION:Stadium Theatre\, 28 Monument Sq
 URL:https://www.stadiumtheatre.com/events/beatles-tribute-1964-the-tribute
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diablogato/Neutral Nation/Joe Gittleman(bosstones)
+DTSTART;TZID="UTC-05:00":20270123T200000
+UID:parlour-6c083232342d@funotronic
+DESCRIPTION:DIABLOGATO/NEUTRAL NATION/JOE GITTLEMAN(BOSSTONES) Saturday Ja
+ n. 23\, 2027 @ 8PM DOORS 9PM SHOW OPENDATE TICKET LINK A night of exceptio
+ nal music from some of the regions finest. Bring those dancing shoes.\nhtt
+ ps://theparlourri.com/events/diablogato-neutral-nation-joe-gittlemanbossto
+ nes/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/diablogato-neutral-nation-joe-gittlema
+ nbosstones/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Get The Led Out
@@ -5261,6 +5571,16 @@ LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/martin-amini-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Baye
+DTSTART;TZID="UTC-05:00":20270123T220000
+DTEND;TZID="UTC-05:00":20270124T020000
+UID:spot-reddoor-4a81b179e215@funotronic
+DESCRIPTION:DJ- Techno\nhttps://reddoorpvd.com/providence-the-red-door-eve
+ nts
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exhibition on Screen: Renoir & Love
 DTSTART;VALUE=DATE:20270124
 UID:jpt-df5cf7b52023@funotronic
@@ -5314,21 +5634,6 @@ LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-8h2lw
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Cultural Resources of the Blackstone Valley P
- anel Discussion
-DTSTART;TZID="UTC-05:00":20270124T133000
-DTEND;TZID="UTC-05:00":20270124T153000
-UID:tribe-rihs-0de113e8f626@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, January 24th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-va
- lley-talks-cultural-resources-of-the-blackstone-valley-panel-discussion/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-cultural-resources-of-t
- he-blackstone-valley-panel-discussion/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Women’s Ice Hockey vs Yale - Youth Day
@@ -5542,19 +5847,6 @@ URL:https://clpvd.org/event/makerspace-open-studio-for-adults-2/2027-01-25
  /
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TECH 911!
-DTSTART;TZID="UTC-05:00":20270125T123000
-DTEND;TZID="UTC-05:00":20270125T143000
-UID:tribe-clpvd-2f15fdc8602f@funotronic
-DESCRIPTION:EVERY MONDAY 12:30pm – 2:30 pm One-on-one help with… email
- ing\, recovering email accounts\, scanning documents\, printing\, converti
- ng files\, creating online accounts\, completing applications\, and more.
- \nhttps://clpvd.org/event/tech-911/2027-01-25/
-LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
- dence 02904
-URL:https://clpvd.org/event/tech-911/2027-01-25/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Afternoon Book Club
 DTSTART;TZID="UTC-05:00":20270125T130000
 DTEND;TZID="UTC-05:00":20270125T140000
@@ -5567,6 +5859,19 @@ DESCRIPTION:Join us in the Community Room on the 3rd Monday of the month!
 LOCATION:Rochambeau Library – Community Room\, 708 Hope Street Providenc
  e 02906
 URL:https://clpvd.org/event/afternoon-book-club-3-2-2-2-2-2-2/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TECH 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270125T130000
+DTEND;TZID="UTC-05:00":20270125T140000
+UID:tribe-clpvd-df15fd7d1ad2@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -2/2027-01-25/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-2/2027-01-25/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TECH TIME @ THE LIBRARY
@@ -5604,6 +5909,32 @@ LOCATION:The Gamm Theatre\, 1245 Jefferson Blvd
 URL:https://www.gammtheatre.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Monday Painting – Winter Watercolors
+DTSTART;TZID="UTC-05:00":20270125T160000
+DTEND;TZID="UTC-05:00":20270125T170000
+UID:tribe-clpvd-3d42ba7e1e86@funotronic
+DESCRIPTION:Stop by on Mondays to learn a new beginner painting technique
+ \, hone your skills\, and/or get to know your neighbors! For teens & adult
+ s. All materials provided. FREE!\nhttps://clpvd.org/event/monday-painting-
+ winter-watercolors/2027-01-25/
+LOCATION:Smith Hill Library – Adult Area\, 31 Candace Street Providence 
+ 02908
+URL:https://clpvd.org/event/monday-painting-winter-watercolors/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270125T170000
+DTEND;TZID="UTC-05:00":20270125T193000
+UID:tribe-clpvd-33c57b16b790@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults/2027-01-25/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gamm Studio: Winter/Spring 2027
 DTSTART;TZID="UTC-05:00":20270125T180000
 UID:pm-gamm-ba84762a055a@funotronic
@@ -5630,7 +5961,7 @@ SUMMARY:Boston Celtics vs Toronto Raptors
 DTSTART;TZID="UTC-05:00":20270125T190000
 UID:pro-celtics-33a0020d3946@funotronic
 DESCRIPTION:Boston Celtics host the Toronto Raptors at TD Garden.\nresale 
- from $76\nhttps://www.nba.com/celtics/tickets
+ from $73\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -5645,6 +5976,16 @@ DESCRIPTION:Monday\, January 25\, 2027 / 20 Washington Place Auditorium /
  professional opportunities.\nhttps://involved.risd.edu/event/13028085
 LOCATION:RISD — 20 washington place auditorium\, Providence
 URL:https://involved.risd.edu/event/13028085
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Denis Hughes
+DTSTART;TZID="UTC-05:00":20270125T190000
+DTEND;TZID="UTC-05:00":20270125T220000
+UID:spot-reddoor-e4f6bcdace59@funotronic
+DESCRIPTION:Monday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Night Trivia
@@ -5706,6 +6047,35 @@ LOCATION:Ruth J. Simmons Center for the Study of Slavery & Justice\, 94 Wa
  terman St.\, Providence\, RI 02906\, Gallery\, Brown University
 URL:https://events.brown.edu/cssj/event/345345-exhibition-on-view-liberty-
  for-whom-indigenous
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270126T100000
+DTEND;TZID="UTC-05:00":20270126T120000
+UID:tribe-clpvd-9d4508a81b20@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment that might be useful! We offer access to Silhouette and Cric
+ ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
+  laser cutter\, button maker…\nhttps://clpvd.org/event/makerspace-open-s
+ tudio-for-adults-14-2-3-2-2/2027-01-26/
+LOCATION:Knight Memorial Library – MakerSpace\, 275 Elmwood Avenue Provi
+ dence 02907
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-14-2-3-2-2/2
+ 027-01-26/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tech 911 – Computer Help by Appointment
+DTSTART;TZID="UTC-05:00":20270126T120000
+DTEND;TZID="UTC-05:00":20270126T130000
+UID:tribe-clpvd-a576d295dea3@funotronic
+DESCRIPTION:One-on-one help with… emailing\, recovering email accounts\,
+  scanning documents\, printing\, converting files\, creating online accoun
+ ts\, completing applications\, and more.\nhttps://clpvd.org/event/tech-911
+ -computer-help-by-appointment/2027-01-26/
+LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
+ dence 02904
+URL:https://clpvd.org/event/tech-911-computer-help-by-appointment/2027-01-
+ 26/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3D Printing Introduction Workshop
@@ -5904,6 +6274,20 @@ URL:https://events.brown.edu/cssj/event/345346-exhibition-on-view-liberty-
  for-whom-indigenous
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Makerspace Open Studio for Adults
+DTSTART;TZID="UTC-05:00":20270127T100000
+DTEND;TZID="UTC-05:00":20270127T130000
+UID:tribe-clpvd-4b50113d0c4a@funotronic
+DESCRIPTION:Do you have your own creative project in mind? We have makersp
+ ace equipment\, tools\, and supplies that might be useful! Some smaller ha
+ nd tools and art supplies that are available include: a button/pin maker\,
+  tracing light pad\, cutting mat…\nhttps://clpvd.org/event/makerspace-op
+ en-studio-for-adults-12-3-4/2027-01-27/
+LOCATION:Rochambeau Library – Studio\, 708 Hope Street Providence 02906
+URL:https://clpvd.org/event/makerspace-open-studio-for-adults-12-3-4/2027-
+ 01-27/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:All Abilities Arts & Crafts
 DTSTART;TZID="UTC-05:00":20270127T103000
 DTEND;TZID="UTC-05:00":20270127T113000
@@ -5964,6 +6348,19 @@ DESCRIPTION:Join us for monthly movie night. This month’s featured movie
   is Spider-Man: Brand New Day.\nhttps://clpvd.org/event/movie-night-4/
 LOCATION:Olneyville Library\, 17 Hyat Street Providence 02909
 URL:https://clpvd.org/event/movie-night-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sewing Workshop: Library Card Pockets
+DTSTART;TZID="UTC-05:00":20270127T173000
+DTEND;TZID="UTC-05:00":20270127T190000
+UID:tribe-clpvd-1ad57fff3ed8@funotronic
+DESCRIPTION:Join us for this easy beginner-friendly sewing workshop! Parti
+ cipants will learn how to use a sewing machine or hand sew (depending on p
+ reference) a small fabric pocket perfect for keeping an ID\, credit\, or l
+ ibrary card.\nhttps://clpvd.org/event/sewing-workshop-library-card-pockets
+ /
+LOCATION:Olneyville Library\, 17 Hyat Street Providence 02909
+URL:https://clpvd.org/event/sewing-workshop-library-card-pockets/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:URI Women's Basketball vs VCU
@@ -6081,7 +6478,7 @@ SUMMARY:Boston Celtics vs LA Clippers
 DTSTART;TZID="UTC-05:00":20270127T193000
 UID:pro-celtics-1b4c95214c67@funotronic
 DESCRIPTION:Boston Celtics host the LA Clippers at TD Garden.\nresale from
-  $64\nhttps://www.nba.com/celtics/tickets
+  $67\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -6238,6 +6635,21 @@ LOCATION:Narragansett Brewery\, 271 Tockwotton St
 URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Brother & Moffat Pop-Up
+DTSTART;TZID="UTC-05:00":20270128T170000
+DTEND;TZID="UTC-05:00":20270128T210000
+UID:sqs-longlive-b4c5926f975e@funotronic
+DESCRIPTION:Our neighbors\, Brother & Moffatt\, will be serving their comf
+ ort food favorites via their storefront at 49 Westfield St. just around th
+ e corner from the Long Live taproom. Order via QR code at the taproom and 
+ they will deliver to you!\nhttps://www.longlivebeerworks.com/pop-ups/3rt6m
+ tyg4ehh2ma-ehtlj-ne6x9-ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc3
+ 2e-zlrkz-h2pd8-atrbd
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/3rt6mtyg4ehh2ma-ehtlj-ne6x9-
+ ejr6j-3fs2d-bdnm9-cwdy9-d4ssf-syzgl-mz7ws-6f6k4-yc32e-zlrkz-h2pd8-atrbd
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Opening Reception for “Stones Unturned” - Brown|RISD Dual Degr
  ee Exhibition
 DTSTART;TZID="UTC-05:00":20270128T173000
@@ -6300,6 +6712,18 @@ DESCRIPTION:Chris Franjola is a writer/comedian who can currently be heard
  .com/events/chris-franjola-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/chris-franjola-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dr. Kate Lister reading from FLICK\, THE STORY OF FEMALE PLEASURE
+DTSTART;TZID="UTC-05:00":20270128T190000
+DTEND;TZID="UTC-05:00":20270128T200000
+UID:ics-riffraff-f97448a5c0eb@funotronic
+DESCRIPTION:Latest event details: https://riffraffevents.eventcalendarapp.
+ com/u/39909/491205 --- From the host of the award-winning Betwixt the Shee
+ ts podcast\, a rousing global history of women throughout time who\, quite
+  literally\, came before us.\nhttps://riffraffpvd.com/events/
+LOCATION:Riffraff Bookstore + Bar\, 60 Valley St
+URL:https://riffraffpvd.com/events/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The English Understand Wool
@@ -6381,6 +6805,16 @@ LOCATION:Narrows Center for the Arts\, 16 Anawan St\, Fall River\, MA
 URL:https://narrowscenter.showare.com/eventperformances.asp?evt=707
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karaoke at The Door
+DTSTART;TZID="UTC-05:00":20270128T210000
+DTEND;TZID="UTC-05:00":20270129T000000
+UID:spot-reddoor-ff4ff9ba4f31@funotronic
+DESCRIPTION:Sing Your Heart Out Karaoke with Mel\nhttps://reddoorpvd.com/p
+ rovidence-the-red-door-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Stones Unturned” - Brown|RISD Dual Degree Exhibition
 DTSTART;VALUE=DATE:20270129
 UID:brown-events-681f0a1d9179@funotronic
@@ -6429,19 +6863,6 @@ URL:https://events.brown.edu/athletics/event/341958-brown-university-women
  s-squash-vs-denison
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Upcycle Sewing
-DTSTART;TZID="UTC-05:00":20270129T150000
-DTEND;TZID="UTC-05:00":20270129T170000
-UID:tribe-clpvd-8363977fb66a@funotronic
-DESCRIPTION:Join us each Friday to use the sewing area of the Makerspace 
- – fabric and supplies are provided – all ages! Upcycle to wear\, repai
- r and repurpose – call 401-274-4145\, x4701 or email dbrophy@clpvd.org w
- ith questions.\nhttps://clpvd.org/event/upcycle-sewing/2027-01-29/
-LOCATION:Wanskuck Library – MakerSpace\, 233 Veazie Street Providence 02
- 904
-URL:https://clpvd.org/event/upcycle-sewing/2027-01-29/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brown University Men’s Tennis vs Old Dominion University
 DTSTART;TZID="UTC-05:00":20270129T170000
 DTEND;TZID="UTC-05:00":20270129T200000
@@ -6451,6 +6872,18 @@ DESCRIPTION:https://events.brown.edu/athletics/event/344519-brown-universi
 LOCATION:Providence\, R.I.\, Providence
 URL:https://events.brown.edu/athletics/event/344519-brown-university-mens-
  tennis-vs-old-dominion
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FYR Grill Pop-Up
+DTSTART;TZID="UTC-05:00":20270129T170000
+DTEND;TZID="UTC-05:00":20270129T210000
+UID:sqs-longlive-1bf509b55d0c@funotronic
+DESCRIPTION:FYR Grill infuses flame kissed ingredients to their globally i
+ nspired sandwiches\, fires + sides. Check out their menu here !\nhttps://w
+ ww.longlivebeerworks.com/pop-ups/2026/12/12/fyr-grill-pop-up-6js74
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/2026/12/12/fyr-grill-pop-up-
+ 6js74
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pokey Fridays
@@ -6473,6 +6906,28 @@ DESCRIPTION:https://events.brown.edu/athletics/event/344493-brown-universi
 LOCATION:Katherine Moran Coleman Aquatics Center\, Providence
 URL:https://events.brown.edu/athletics/event/344493-brown-university-women
  s-water-polo-vs-la-salle
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anthony Carabello
+DTSTART;TZID="UTC-05:00":20270129T180000
+DTEND;TZID="UTC-05:00":20270129T210000
+UID:spot-reddoor-bd38e233a68b@funotronic
+DESCRIPTION:Friday Jazz\nhttps://reddoorpvd.com/providence-the-red-door-ev
+ ents
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Book Fair w/ Symposium Books
+DTSTART;TZID="UTC-05:00":20270129T180000
+DTEND;TZID="UTC-05:00":20270129T220000
+UID:sqs-longlive-dbc29b1cce33@funotronic
+DESCRIPTION:Symposium Books will be popping up in the taproom selling a va
+ riety of books from their downtown location.\nhttps://www.longlivebeerwork
+ s.com/pop-ups/2027/1/29/book-fair-w-symposium-books
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/2027/1/29/book-fair-w-sympos
+ ium-books
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Women’s Ice Hockey vs Quinnipiac
@@ -6558,7 +7013,7 @@ SUMMARY:Boston Celtics vs Phoenix Suns
 DTSTART;TZID="UTC-05:00":20270129T193000
 UID:pro-celtics-2cd840efa6fc@funotronic
 DESCRIPTION:Boston Celtics host the Phoenix Suns at TD Garden.\nresale fro
- m $108\nhttps://www.nba.com/celtics/tickets
+ m $97\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -6679,6 +7134,16 @@ LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/william-montgomery-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:DJ Flimsy
+DTSTART;TZID="UTC-05:00":20270129T220000
+DTEND;TZID="UTC-05:00":20270130T020000
+UID:spot-reddoor-0445be56a6ff@funotronic
+DESCRIPTION:DJ- Garage/Dubstep\nhttps://reddoorpvd.com/providence-the-red-
+ door-events
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Stones Unturned” - Brown|RISD Dual Degree Exhibition
 DTSTART;VALUE=DATE:20270130
 UID:brown-events-3b352d7920e2@funotronic
@@ -6728,19 +7193,6 @@ URL:https://events.brown.edu/athletics/event/344492-brown-university-women
  s-water-polo-vs-san-jose
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PVD Banned Book Club
-DTSTART;TZID="UTC-05:00":20270130T113000
-DTEND;TZID="UTC-05:00":20270130T133000
-UID:tribe-clpvd-4084f8018049@funotronic
-DESCRIPTION:In 2023 over 4\,000 unique titles have been either banned or c
- hallenged across the country. These book bans tend to target subjects conc
- erning Race and LGBTQ+ topics.\nhttps://clpvd.org/event/banned-book-club-2
- -3-2-2-2-2-3-2-2/2027-01-30/
-LOCATION:Rochambeau Library – Community Room\, 708 Hope Street Providenc
- e 02906
-URL:https://clpvd.org/event/banned-book-club-2-3-2-2-2-2-3-2-2/2027-01-30/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Providence College vs Seton Hall
 DTSTART;TZID="UTC-05:00":20270130T120000
 UID:ch-amica-2534589e2cb0@funotronic
@@ -6769,18 +7221,6 @@ LOCATION:Schneider Arena\, Providence
 URL:https://admin.friars.com/calendar.aspx?game_id=12783&amp;sport_id=13
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tufting Workshop
-DTSTART;TZID="UTC-05:00":20270130T130000
-DTEND;TZID="UTC-05:00":20270130T170000
-UID:tribe-clpvd-07d48f3302d2@funotronic
-DESCRIPTION:Email Lee at Lsmith@clpvd.org to be added to the email list ab
- out upcoming tufting workshops. You will receive a registration link via e
- mail when new workshops are scheduled.\nhttps://clpvd.org/event/tufting-wo
- rkshop/2027-01-30/
-LOCATION:Mt. Pleasant Library\, 315 Academy Avenue Providence 02908
-URL:https://clpvd.org/event/tufting-workshop/2027-01-30/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dark Matinee with Chrome Jackson / Mirror Men / Strega DADA
 DTSTART;TZID="UTC-05:00":20270130T140000
 DTEND;TZID="UTC-05:00":20270130T170000
@@ -6791,19 +7231,6 @@ DESCRIPTION:Dark Matinee with Chrome Jackson / Mirror Men / Strega DADA\nh
 LOCATION:Myrtle\, 134 Waterman Avenue
 URL:https://www.givemyrtle.com/upcoming-events/dark-matinee-with-chrome-ja
  ckson-mirror-men-strega
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Flip-O-Rama
-DTSTART;TZID="UTC-05:00":20270130T140000
-DTEND;TZID="UTC-05:00":20270130T160000
-UID:tribe-clpvd-55fed048f09f@funotronic
-DESCRIPTION:Bookmark Gallery presents Flip-O-Rama – an exhibit of flip-b
- ooks made by artists in Providence and beyond! Opening reception Saturday
- \, January 30 from 2-4pm in the Russian Study Room.\nhttps://clpvd.org/eve
- nt/flip-o-rama/
-LOCATION:Rochambeau Library – Study Room\, 708 Hope Street Providence 02
- 906
-URL:https://clpvd.org/event/flip-o-rama/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planetarium Show at the RWP Museum of Natural History
@@ -7015,6 +7442,17 @@ LOCATION:Providence Performing Arts Center\, 220 Weybosset St
 URL:https://www.ppacri.org/events/detail/death-becomes-her
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:PIG: Saturday Night Show - 1/30
+DTSTART;TZID="UTC-05:00":20270130T193000
+UID:pig-a834017283df@funotronic
+DESCRIPTION:Improv Comedy Night featuring class showcases\, P.I.G House te
+ ams\, and indie teams. Show Line Up: 7:30pm: Level 3 Showcase 9:30pm: TBD 
+ ♿ PIG has a guest elevator!\nhttps://improvpig.com/products/saturday-nig
+ ht-show-1-30
+LOCATION:Providence Improv Guild\, 95 Empire St
+URL:https://improvpig.com/products/saturday-night-show-1-30
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:All About Joel: Billy Joel Tribute
 DTSTART;TZID="UTC-05:00":20270130T200000
 UID:stadium-306bf1c39237@funotronic
@@ -7061,6 +7499,16 @@ DESCRIPTION:William Flournoy Montgomery is an American comedian currently
  nection.com/events/william-montgomery-2026
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/william-montgomery-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halfway House
+DTSTART;TZID="UTC-05:00":20270130T220000
+DTEND;TZID="UTC-05:00":20270131T020000
+UID:spot-reddoor-95928fc34c52@funotronic
+DESCRIPTION:DJ- House\nhttps://reddoorpvd.com/providence-the-red-door-even
+ ts
+LOCATION:The Red Door\, 49 Peck St
+URL:https://reddoorpvd.com/providence-the-red-door-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Stones Unturned” - Brown|RISD Dual Degree Exhibition
@@ -7255,46 +7703,6 @@ URL:https://events.brown.edu/library/event/341474-a-pictorial-dragon-the-a
  rt-of-fernando-birri
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mindfulness Meditation
-DTSTART;TZID="UTC-05:00":20270201T094500
-DTEND;TZID="UTC-05:00":20270201T104500
-UID:tribe-clpvd-8f634a034b91@funotronic
-DESCRIPTION:Join us for our weekly Mindfulness Meditation program every Mo
- nday at 9:45am to learn and practice meditation and mindfulness techniques
- .\nhttps://clpvd.org/event/mindfulness-meditation-2/2027-02-01/
-LOCATION:Rochambeau Library – Community Room\, 708 Hope Street Providenc
- e 02906
-URL:https://clpvd.org/event/mindfulness-meditation-2/2027-02-01/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Makerspace Open Studio for Adults
-DTSTART;TZID="UTC-05:00":20270201T100000
-DTEND;TZID="UTC-05:00":20270201T113000
-UID:tribe-clpvd-59551f7044af@funotronic
-DESCRIPTION:Do you have your own creative project in mind? We have makersp
- ace equipment that might be useful! We offer access to Silhouette and Cric
- ut cutting machines\, sewing machines\, sublimation printing\, a Glowforge
-  laser cutter\, heat presses for…\nhttps://clpvd.org/event/makerspace-op
- en-studio-for-adults-2/2027-02-01/
-LOCATION:Olneyville Library – Makerspace\, 17 Hyat Street Providence 029
- 09
-URL:https://clpvd.org/event/makerspace-open-studio-for-adults-2/2027-02-01
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TECH 911!
-DTSTART;TZID="UTC-05:00":20270201T123000
-DTEND;TZID="UTC-05:00":20270201T143000
-UID:tribe-clpvd-fd32b0435c53@funotronic
-DESCRIPTION:EVERY MONDAY 12:30pm – 2:30 pm One-on-one help with… email
- ing\, recovering email accounts\, scanning documents\, printing\, converti
- ng files\, creating online accounts\, completing applications\, and more.
- \nhttps://clpvd.org/event/tech-911/2027-02-01/
-LOCATION:Wanskuck Library – Adult Computer Lab\, 233 Veazie Street Provi
- dence 02904
-URL:https://clpvd.org/event/tech-911/2027-02-01/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SustainableED Virtual Seminar: Patricia Fabian
 DTSTART;TZID="UTC-05:00":20270201T130000
 UID:brown-events-9e8eba468a9e@funotronic
@@ -7303,18 +7711,6 @@ DESCRIPTION:https://events.brown.edu/general/event/340357-sustainableed-vi
 LOCATION:Zoom\, Providence
 URL:https://events.brown.edu/general/event/340357-sustainableed-virtual-se
  minar-patricia-fabian
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TECH TIME @ THE LIBRARY
-DTSTART;TZID="UTC-05:00":20270201T130000
-DTEND;TZID="UTC-05:00":20270201T140000
-UID:tribe-clpvd-4236e3dfc6fd@funotronic
-DESCRIPTION:💻 Tech Help @ the Library Empowering Our Hispanic Community
-  Through Technology 📍 Washington Park Library 🗓 Mondays & Wednesdays
- \, 1:00 – 2:00 PM Join us for free technology assistance in Spanish & En
- glish!\nhttps://clpvd.org/event/tech-time-the-library-3/2027-02-01/
-LOCATION:Washington Park Library\, 1316 Broad Street Providence 02905
-URL:https://clpvd.org/event/tech-time-the-library-3/2027-02-01/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Enjoy a $5 Shift Beer!
@@ -7429,18 +7825,6 @@ URL:https://www.providenceri.gov/event/sun-style-tai-chi-for-beginners/202
  7-02-02/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sketch & Watercolor Social
-DTSTART;TZID="UTC-05:00":20270202T160000
-DTEND;TZID="UTC-05:00":20270202T173000
-UID:tribe-clpvd-d05756666f4d@funotronic
-DESCRIPTION:Each Tuesday afternoon adults are invited to meet in the Patri
- cia Raub Wing to practice techniques of sketching and using watercolor pai
- nts.\nhttps://clpvd.org/event/painting-round-table/2027-02-02/
-LOCATION:Wanskuck Library – Adult Area\, 233 Veazie Street Providence 02
- 904
-URL:https://clpvd.org/event/painting-round-table/2027-02-02/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Toolbox Tuesday: Save the Date
 DTSTART;TZID="UTC-05:00":20270202T170000
 DTEND;TZID="UTC-05:00":20270202T180000
@@ -7494,7 +7878,7 @@ SUMMARY:Boston Celtics vs Los Angeles Lakers
 DTSTART;TZID="UTC-05:00":20270202T200000
 UID:pro-celtics-475be845008c@funotronic
 DESCRIPTION:Boston Celtics host the Los Angeles Lakers at TD Garden.\nresa
- le from $141\nhttps://www.nba.com/celtics/tickets
+ le from $134\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -8373,21 +8757,6 @@ URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-j5665
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Ecology of the Blackstone River Panel Discuss
- ion
-DTSTART;TZID="UTC-05:00":20270207T133000
-DTEND;TZID="UTC-05:00":20270207T153000
-UID:tribe-rihs-f47552cd8cb5@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, February 7th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-va
- lley-talks-ecology-of-the-blackstone-river-panel-discussion/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-ecology-of-the-blacksto
- ne-river-panel-discussion/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brown University Women’s Gymnastics vs Bridgeport
 DTSTART;TZID="UTC-05:00":20270207T140000
 DTEND;TZID="UTC-05:00":20270207T170000
@@ -8708,7 +9077,7 @@ SUMMARY:Boston Celtics vs Denver Nuggets
 DTSTART;TZID="UTC-05:00":20270209T193000
 UID:pro-celtics-b550c48d4146@funotronic
 DESCRIPTION:Boston Celtics host the Denver Nuggets at TD Garden.\nresale f
- rom $80\nhttps://www.nba.com/celtics/tickets
+ rom $81\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -8724,6 +9093,77 @@ URL:https://events.brown.edu/the-college/event/345431-stones-unturned-brow
  nrisd-dual-degree-exhibition
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 Summit on the Future of Health Policy in Rhode Island
+DTSTART;TZID="UTC-05:00":20270210T083000
+UID:brown-events-e5824fd8e6ec@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/public-health/event/344404-2027
+ -summit-on-the-future-of-health-policy-in
+LOCATION:South Street Landing\, 350 Eddy St\, Providence\, RI 02903\, 4th 
+ Floor\, Brown University
+URL:https://events.brown.edu/public-health/event/344404-2027-summit-on-the
+ -future-of-health-policy-in
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
+DTSTART;TZID="UTC-05:00":20270210T090000
+DTEND;TZID="UTC-05:00":20270210T170000
+UID:brown-events-bdd2c63c9a66@funotronic
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition.\nFree\nhtt
+ ps://events.brown.edu/library/event/341481-a-pictorial-dragon-the-art-of-f
+ ernando-birri
+LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
+ niversity
+URL:https://events.brown.edu/library/event/341481-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nancy G. Zimmerman Center for Computational Brain Science Seminar:
+  Ken Miller
+DTSTART;TZID="UTC-05:00":20270210T120000
+UID:brown-events-1d404c8a5e74@funotronic
+DESCRIPTION:https://events.brown.edu/brain-science/event/340000-nancy-g-zi
+ mmerman-center-for-computational-brain-scie
+LOCATION:164 Angell Street\, 4th Floor\, Innovation Zone\, Brown Universit
+ y
+URL:https://events.brown.edu/brain-science/event/340000-nancy-g-zimmerman-
+ center-for-computational-brain-scie
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Animate Materials: How We Build a More Sustainable Future
+DTSTART;TZID="UTC-05:00":20270210T150000
+DTEND;TZID="UTC-05:00":20270210T160000
+UID:brown-events-3649eab24f2a@funotronic
+DESCRIPTION:https://events.brown.edu/live/events/345264-animate-materials-
+ how-we-build-a-more-sustainable
+LOCATION:Andrews House\, 110\, Brown University
+URL:https://events.brown.edu/live/events/345264-animate-materials-how-we-b
+ uild-a-more-sustainable
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Book Talk: Black Jamaican Women and Self-Making in Times of HIV/AI
+ DS
+DTSTART;TZID="UTC-05:00":20270210T160000
+DTEND;TZID="UTC-05:00":20270210T180000
+UID:brown-events-47bc964c63f3@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/pembroke/event/340441-book-talk
+ -black-jamaican-women-and-self-making-in-tim
+LOCATION:Pembroke\, 305\, Brown University
+URL:https://events.brown.edu/pembroke/event/340441-book-talk-black-jamaica
+ n-women-and-self-making-in-tim
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Computational Biology Seminar: Jessica Patricoski-Chavez (Brown)
+DTSTART;TZID="UTC-05:00":20270210T160000
+UID:brown-events-ee1d33c3a5c9@funotronic
+DESCRIPTION:https://events.brown.edu/ccmb/event/345309-computational-biolo
+ gy-seminar-jessica
+LOCATION:164 Angell Street\, 302\, Brown University
+URL:https://events.brown.edu/ccmb/event/345309-computational-biology-semin
+ ar-jessica
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Nanu Burmese Fusion Pop-up
 DTSTART;TZID="UTC-05:00":20270210T160000
 DTEND;TZID="UTC-05:00":20270210T200000
@@ -8734,6 +9174,19 @@ DESCRIPTION:Variety of Asian cuisines fresh from our food truck!\nhttps://
 LOCATION:Long Live Beerworks\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/44tpesx4d6h6y7e-zw4f4-66fyb-
  ceeys-pn9j9-tfxww-45w5g-tzjyd-jsn4d-lmath
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Equitable Climate Futures: Aligning Research & Community for RI’
+ s Climate Plans
+DTSTART;TZID="UTC-05:00":20270210T163000
+DTEND;TZID="UTC-05:00":20270210T193000
+UID:brown-events-34c28aa5ed75@funotronic
+DESCRIPTION:Free\nhttps://events.brown.edu/live/events/338160-equitable-cl
+ imate-futures-aligning-research-community
+LOCATION:William D’Abate Elementary School\, Cafeteria\, Brown Universit
+ y
+URL:https://events.brown.edu/live/events/338160-equitable-climate-futures-
+ aligning-research-community
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:URI Women's Basketball vs Richmond
@@ -8795,7 +9248,7 @@ SUMMARY:Boston Celtics vs Golden State Warriors
 DTSTART;TZID="UTC-05:00":20270210T193000
 UID:pro-celtics-8466e70b2dd9@funotronic
 DESCRIPTION:Boston Celtics host the Golden State Warriors at TD Garden.\nr
- esale from $139\nhttps://www.nba.com/celtics/tickets
+ esale from $138\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -8808,6 +9261,17 @@ DESCRIPTION:Every Wednesday at The Parlour.\nNo cover\nhttps://theparlourr
 LOCATION:The Parlour\, 1119 North Main St
 URL:https://theparlourri.com/events/blues-jam-w-the-greg-sharrod-band-ever
  y-weds-8pm-no-cover/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eternal Sunshine Of The Spotless Mind
+DTSTART;VALUE=DATE:20270211
+UID:jpt-3d86616e43d2@funotronic
+DESCRIPTION:When their relationship turns sour\, a young couple undergoes 
+ a medical procedure to have each other erased from their memories. Showtim
+ es on the theater's page.\nhttps://janepickens.com/shows/eternal-sunshine-
+ of-the-spotless-mind
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/eternal-sunshine-of-the-spotless-mind
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Stones Unturned” - Brown|RISD Dual Degree Exhibition
@@ -8989,46 +9453,6 @@ URL:https://events.brown.edu/the-college/event/345431-stones-unturned-brow
  nrisd-dual-degree-exhibition
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
-DTSTART;TZID="UTC-05:00":20270212T090000
-DTEND;TZID="UTC-05:00":20270212T170000
-UID:brown-events-474f187b3afa@funotronic
-DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
- n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
-  at Brown University\, and online through a digital exhibition.\nFree\nhtt
- ps://events.brown.edu/library/event/341483-a-pictorial-dragon-the-art-of-f
- ernando-birri
-LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
- niversity
-URL:https://events.brown.edu/library/event/341483-a-pictorial-dragon-the-a
- rt-of-fernando-birri
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Isabella Bellezza & Ayse Kaya - Network Capital in Complex Regimes
- : Social Position & Access to Multilateral Climate Finance
-DTSTART;TZID="UTC-05:00":20270212T140000
-DTEND;TZID="UTC-05:00":20270212T150000
-UID:brown-events-56d57c2724b5@funotronic
-DESCRIPTION:https://events.brown.edu/climate-solutions-lab/event/338985-is
- abella-bellezza-ayse-kaya-network-capital-in-comple
-LOCATION:Stephen Robert ’62 Hall\, 280 Brook Street\, True North (RM 101
- )\, Brown University
-URL:https://events.brown.edu/climate-solutions-lab/event/338985-isabella-b
- ellezza-ayse-kaya-network-capital-in-comple
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Philosophy Colloquium: “The Roles of Imagination in Decision-Mak
- ing” Timothy Williamson\, University of Oxford
-DTSTART;TZID="UTC-05:00":20270212T153000
-DTEND;TZID="UTC-05:00":20270212T173000
-UID:brown-events-855ac8c3297c@funotronic
-DESCRIPTION:https://events.brown.edu/philosophy/event/343793-philosophy-co
- lloquium-the-roles-of-imagination-in-dec
-LOCATION:Andrews House\, 110\, Brown University
-URL:https://events.brown.edu/philosophy/event/343793-philosophy-colloquium
- -the-roles-of-imagination-in-dec
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pokey Fridays
 DTSTART;TZID="UTC-05:00":20270212T170000
 DTEND;TZID="UTC-05:00":20270212T200000
@@ -9040,15 +9464,14 @@ LOCATION:Moniker Brewery\, 432 West Fountain St
 URL:https://www.monikerbrewery.com/providenceevents/pokey-fridays-phcaf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Women’s Ice Hockey vs Colgate- Jersey Night
+SUMMARY:Brown Women's Ice Hockey vs Colgate - Jersey Night
 DTSTART;TZID="UTC-05:00":20270212T180000
-DTEND;TZID="UTC-05:00":20270212T210000
-UID:brown-events-a9215ec2c026@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/336452-brown-universi
- ty-womens-ice-hockey-vs-colgate
+UID:college-sports-b561d0b91d8a@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=20932&amp\;
+ sport_id=28
 LOCATION:Meehan Auditorium\, Providence
-URL:https://events.brown.edu/athletics/event/336452-brown-university-women
- s-ice-hockey-vs-colgate
+URL:https://admin.brownbears.com/calendar.aspx?game_id=20932&amp;sport_id=
+ 28
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Amica Rush Hour 3: Tchaikovsky's Fifth
@@ -9076,15 +9499,14 @@ LOCATION:Gateway Center at Roger Williams Park\, 1197 Broad Street Provide
 URL:https://www.providenceri.gov/event/taichi-beginner-level/2027-02-12/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Men’s Basketball vs Dartmouth
+SUMMARY:Brown Men's Basketball vs Dartmouth
 DTSTART;TZID="UTC-05:00":20270212T190000
-DTEND;TZID="UTC-05:00":20270212T210000
-UID:brown-events-baf16019aa5d@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/335820-brown-universi
- ty-mens-basketball-vs-dartmouth
+UID:college-sports-62028d0ddb41@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21123&amp\;
+ sport_id=8
 LOCATION:Pizzitola Sports Center\, Providence
-URL:https://events.brown.edu/athletics/event/335820-brown-university-mens-
- basketball-vs-dartmouth
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21123&amp;sport_id=
+ 8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Greg Warren
@@ -9144,7 +9566,7 @@ SUMMARY:Boston Celtics vs Minnesota Timberwolves
 DTSTART;TZID="UTC-05:00":20270212T200000
 UID:pro-celtics-f936afb10f4f@funotronic
 DESCRIPTION:Boston Celtics host the Minnesota Timberwolves at TD Garden.\n
- resale from $165\nhttps://www.nba.com/celtics/tickets
+ resale from $173\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -9159,6 +9581,19 @@ DESCRIPTION:“The music of ABBA” are no strangers to the incomparable s
  1294169
 LOCATION:Greenwich Odeum\, 59 Main St
 URL:https://www.greenwichodeum.com/events/direct-from-sweden
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LADIES ❤ R&B: Hosted by Sammie
+DTSTART;TZID="UTC-05:00":20270212T210000
+UID:rhp-strand-c6ad6b091e68@funotronic
+DESCRIPTION:Friday\, February 12\, 2027 Doors 9 pm | 18+ Event Presented b
+ y The Rosendale Group\, MedinaStyle Ent & The Juice FM Music by Cali Waves
+ \, Kay D & Ladyruck Hosted by Intuitive Logiq First 200 RSVPs are Free!\nh
+ ttps://thestrandri.com/event/ladies-%e2%9d%a4-rb-hosted-by-sammie/the-stra
+ nd/
+LOCATION:The Strand Ballroom & Theatre\, 79 Washington St
+URL:https://thestrandri.com/event/ladies-%e2%9d%a4-rb-hosted-by-sammie/the
+ -strand/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The TRL Party: The Ultimate 2000s Throwback Party
@@ -9194,6 +9629,17 @@ DESCRIPTION:https://events.brown.edu/athletics/event/344069-brown-universi
 LOCATION:Stevenson-Pincince Field\, Providence
 URL:https://events.brown.edu/athletics/event/344069-brown-university-mens-
  lacrosse-vs-lehigh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slumdog Millionaire
+DTSTART;VALUE=DATE:20270213
+UID:jpt-18714b63421a@funotronic
+DESCRIPTION:A Mumbai teen reflects on his upbringing in the slums when he 
+ is accused of cheating on the Indian Version of "Who Wants to be a Million
+ aire?" Showtimes on the theater's page.\nhttps://janepickens.com/shows/slu
+ mdog-millionaire
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/slumdog-millionaire
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Princess Bride
@@ -9400,6 +9846,16 @@ LOCATION:The VETS\, 1 Avenue of the Arts
 URL:https://www.riphil.org/events
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Taylor Swift Tribute - Let's Sing Taylor
+DTSTART;TZID="UTC-05:00":20270213T193000
+UID:stadium-14f399ec5546@funotronic
+DESCRIPTION:Let’s Sing Taylor - A Live Band Experience - is the ultimate
+  tribute to the music of Taylor Swift.\n$29\nhttps://www.stadiumtheatre.co
+ m/shows-tickets
+LOCATION:Stadium Theatre\, 28 Monument Sq
+URL:https://www.stadiumtheatre.com/events/taylor-swift-tribute
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Notebook
 DTSTART;TZID="UTC-05:00":20270213T193000
 UID:carbonhouse-675d03b13aff@funotronic
@@ -9442,6 +9898,28 @@ DESCRIPTION:Greg Warren is a beloved stand-up comedian known for his sharp
  y.\n$33.99\nhttps://www.ricomedyconnection.com/events/greg-warren-2027
 LOCATION:Comedy Connection\, 39 Warren Ave
 URL:https://www.ricomedyconnection.com/events/greg-warren-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Moonstruck (40th Anniversary)
+DTSTART;VALUE=DATE:20270214
+UID:jpt-b7426fe65310@funotronic
+DESCRIPTION:Loretta Castorini\, a bookkeeper from Brooklyn\, New York\, fi
+ nds herself in a difficult situation when she falls for the brother of the
+  man she has agreed to marry. Showtimes on the theater's page.\nhttps://ja
+ nepickens.com/shows/moonstruck-40th-anniversary
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/moonstruck-40th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Portrait Of A Lady On Fire
+DTSTART;VALUE=DATE:20270214
+UID:jpt-ccdad9cff036@funotronic
+DESCRIPTION:On an isolated island in Brittany at the end of the eighteenth
+  century\, a female painter is obliged to paint a wedding portrait of a yo
+ ung woman. Showtimes on the theater's page.\nhttps://janepickens.com/shows
+ /portrait-of
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/portrait-of
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Stones Unturned” - Brown|RISD Dual Degree Exhibition
@@ -9490,7 +9968,7 @@ SUMMARY:Boston Celtics vs Toronto Raptors
 DTSTART;TZID="UTC-05:00":20270214T130000
 UID:pro-celtics-7622f5e10469@funotronic
 DESCRIPTION:Boston Celtics host the Toronto Raptors at TD Garden.\nresale 
- from $121\nhttps://www.nba.com/celtics/tickets
+ from $136\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -10655,22 +11133,6 @@ LOCATION:JetBlue Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Sentinellist Movement in Woonsocket (1924
- –1929) with Paul Bourget
-DTSTART;TZID="UTC-05:00":20270221T133000
-DTEND;TZID="UTC-05:00":20270221T153000
-UID:tribe-rihs-e7dae1ade3e1@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, February 21st at 1:30pm…\nhttps://www.rihs.org/event/hybrid-
- valley-talks-the-sentinellist-movement-in-woonsocket-1924-1929-with-paul-b
- ourget/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-the-sentinellist-moveme
- nt-in-woonsocket-1924-1929-with-paul-bourget/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Brown University Women’s Gymnastics vs New Hampshire
 DTSTART;TZID="UTC-05:00":20270221T140000
 DTEND;TZID="UTC-05:00":20270221T170000
@@ -10884,6 +11346,17 @@ LOCATION:Moniker Brewery\, 432 West Fountain St
 URL:https://www.monikerbrewery.com/providenceevents/trivia-tuesday-moniker
  -1-pksts-47h8h-69cex-y8mk6-65j2f-leh3h-bpkzp-m3hec-r7szl-act4c-regpy-lrp96
  -zbtr3-h299m-6fmb5-87b88-k43nb-b7neb-2wc5w-nlkjy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Parlour Award Winning Open Mic W/ Host Corinne Southern Every 
+ Tues Doors 6pm Sign-up 6:30
+DTSTART;TZID="UTC-05:00":20270223T190000
+UID:parlour-c44b9423e266@funotronic
+DESCRIPTION:Every Tuesday at The Parlour.\nNo cover\nhttps://theparlourri.
+ com/events/the-parlour-award-winning-open-mic-w-host-corinne-southern/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/the-parlour-award-winning-open-mic-w-h
+ ost-corinne-southern/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maybe Happy Ending
@@ -11118,6 +11591,16 @@ LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Blues Jam W/The Fillmores Band Every Weds 8pm No Cover
+DTSTART;TZID="UTC-05:00":20270224T200000
+UID:parlour-a7bc3dc03df8@funotronic
+DESCRIPTION:Every Wednesday at The Parlour.\nNo cover\nhttps://theparlourr
+ i.com/events/blues-jam-w-the-greg-sharrod-band-every-weds-8pm-no-cover/
+LOCATION:The Parlour\, 1119 North Main St
+URL:https://theparlourri.com/events/blues-jam-w-the-greg-sharrod-band-ever
+ y-weds-8pm-no-cover/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
 DTSTART;TZID="UTC-05:00":20270225T090000
 DTEND;TZID="UTC-05:00":20270225T170000
@@ -11183,6 +11666,17 @@ DESCRIPTION:Boston Red Sox host the Baltimore Orioles at Fenway Park.\nhtt
  ps://www.mlb.com/redsox/tickets
 LOCATION:JetBlue Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:After Work Acoustic Series
+DTSTART;TZID="UTC-05:00":20270225T170000
+DTEND;TZID="UTC-05:00":20270225T200000
+UID:standing-gansett-acoustic-3e62e92ae85f@funotronic
+DESCRIPTION:Every Thursday. A standing night\, listed by hand from the ven
+ ue's page and last checked Dec 29\, 2026. Check with the venue before you 
+ go.\nhttps://www.narragansettbeer.com/pages/calendar
+LOCATION:Narragansett Brewery\, 271 Tockwotton St
+URL:https://www.narragansettbeer.com/pages/calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Men's Basketball vs University of Massachusetts Lowell
@@ -11421,7 +11915,7 @@ SUMMARY:Boston Celtics vs Cleveland Cavaliers
 DTSTART;TZID="UTC-05:00":20270226T193000
 UID:pro-celtics-6650ff63ba7f@funotronic
 DESCRIPTION:Boston Celtics host the Cleveland Cavaliers at TD Garden.\nres
- ale from $110\nhttps://www.nba.com/celtics/tickets
+ ale from $114\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -11542,7 +12036,7 @@ SUMMARY:Boston Bruins vs Detroit Red Wings
 DTSTART;TZID="UTC-05:00":20270227T123000
 UID:pro-bruins-65eafcf7575b@funotronic
 DESCRIPTION:Boston Bruins host the Detroit Red Wings at TD Garden.\nresale
-  from $160\nhttps://www.nhl.com/bruins/tickets
+  from $156\nhttps://www.nhl.com/bruins/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
@@ -12017,6 +12511,21 @@ LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:A Pictorial Dragon: The Art of Fernando Birri Exhibit
+DTSTART;TZID="UTC-05:00":20270304T090000
+DTEND;TZID="UTC-05:00":20270304T170000
+UID:brown-events-b1595809cff0@funotronic
+DESCRIPTION:The exhibit A Pictorial Dragon: The Art of Fernando Birri is o
+ n view in the Harriette Hemmasi Exhibition Gallery at the John Hay Library
+  at Brown University\, and online through a digital exhibition.\nFree\nhtt
+ ps://events.brown.edu/library/event/341497-a-pictorial-dragon-the-art-of-f
+ ernando-birri
+LOCATION:John Hay Library\, Harriette Hemmasi Exhibition Gallery\, Brown U
+ niversity
+URL:https://events.brown.edu/library/event/341497-a-pictorial-dragon-the-a
+ rt-of-fernando-birri
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BALLET HISPÁNICO NEW YORK: CARMEN.MAQUIA (Student Matinee)
 DTSTART;TZID="UTC-05:00":20270304T100000
 DTEND;TZID="UTC-05:00":20270304T123000
@@ -12029,6 +12538,26 @@ DESCRIPTION:March 4th 2027\, 10:00 am Presented in Collaboration with Musi
 LOCATION:The Hanover Theatre — Main Stage\, 2 Southbridge St Worcester 0
  1608
 URL:https://thehanovertheatre.org/event/ballet-hispanico-student-matinee/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TBA
+DTSTART;TZID="UTC-05:00":20270304T120000
+DTEND;TZID="UTC-05:00":20270304T130000
+UID:brown-events-635051f1bbe9@funotronic
+DESCRIPTION:https://events.brown.edu/pstc/event/345098-tba
+LOCATION:Mencoff Hall\, 205\, Brown University
+URL:https://events.brown.edu/pstc/event/345098-tba
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brown University Men’s Tennis vs Bryant University
+DTSTART;TZID="UTC-05:00":20270304T130000
+DTEND;TZID="UTC-05:00":20270304T160000
+UID:brown-events-8fc9c53afa74@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344508-brown-universi
+ ty-mens-tennis-vs-bryant-university
+LOCATION:Providence\, R.I.\, Providence
+URL:https://events.brown.edu/athletics/event/344508-brown-university-mens-
+ tennis-vs-bryant-university
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:In Our Own Image: A Story of African American Art
@@ -12264,17 +12793,6 @@ LOCATION:Gateway Center at Roger Williams Park\, 1197 Broad Street Provide
 URL:https://www.providenceri.gov/event/bachata-merengue/2027-03-06/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Women’s Rugby vs Intrasquad
-DTSTART;TZID="UTC-05:00":20270306T110000
-DTEND;TZID="UTC-05:00":20270306T140000
-UID:brown-events-ea920ea2ce16@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/343539-brown-universi
- ty-womens-rugby-vs-intrasquad
-LOCATION:Berylson Family Fields\, Providence
-URL:https://events.brown.edu/athletics/event/343539-brown-university-women
- s-rugby-vs-intrasquad
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Boston Bruins vs Pittsburgh Penguins
 DTSTART;TZID="UTC-05:00":20270306T123000
 UID:pro-bruins-cc1264ff142d@funotronic
@@ -12284,15 +12802,14 @@ LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nhl.com/bruins/tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Women’s Basketball vs Penn- Senior Day
+SUMMARY:Brown Women's Basketball vs Penn - Senior Day
 DTSTART;TZID="UTC-05:00":20270306T130000
-DTEND;TZID="UTC-05:00":20270306T150000
-UID:brown-events-720bffbef7b8@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/335974-brown-universi
- ty-womens-basketball-vs-penn
+UID:college-sports-e06b22bef0d0@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21157&amp\;
+ sport_id=22
 LOCATION:Pizzitola Sports Center\, Providence
-URL:https://events.brown.edu/athletics/event/335974-brown-university-women
- s-basketball-vs-penn
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21157&amp;sport_id=
+ 22
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mother Russia
@@ -12332,17 +12849,6 @@ LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
 URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
  op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
  7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-zrjn8
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Brown University Women’s Tennis vs Davidson
-DTSTART;TZID="UTC-05:00":20270306T150000
-DTEND;TZID="UTC-05:00":20270306T180000
-UID:brown-events-b04a8c216160@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344939-brown-universi
- ty-womens-tennis-vs-davidson
-LOCATION:Providence\, R.I.\, Providence
-URL:https://events.brown.edu/athletics/event/344939-brown-university-women
- s-tennis-vs-davidson
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cory Branan
@@ -12505,7 +13011,7 @@ SUMMARY:Boston Celtics vs Philadelphia 76ers
 DTSTART;TZID="UTC-05:00":20270307T130000
 UID:pro-celtics-de2685b31791@funotronic
 DESCRIPTION:Boston Celtics host the Philadelphia 76ers at TD Garden.\nresa
- le from $320\nhttps://www.nba.com/celtics/tickets
+ le from $334\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -12541,22 +13047,6 @@ DESCRIPTION:Boston Red Sox host the Toronto Blue Jays at Fenway Park.\nhtt
  ps://www.mlb.com/redsox/tickets
 LOCATION:JetBlue Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: Contested Currents: Rivers and the Remaking o
- f New England with author Zachary Bennett
-DTSTART;TZID="UTC-05:00":20270307T133000
-DTEND;TZID="UTC-05:00":20270307T153000
-UID:tribe-rihs-3480341053db@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, continui
- ng Sunday\, March 7th at 1:30pm .\nhttps://www.rihs.org/event/hybrid-valle
- y-talks-contested-currents-rivers-and-the-remaking-of-new-england-with-aut
- hor-zachary-bennett/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-contested-currents-rive
- rs-and-the-remaking-of-new-england-with-author-zachary-bennett/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brown University Men’s Tennis vs New Jersey Institute of Technol
@@ -13044,11 +13534,14 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Providence Bruins vs Hamilton Hammers
 DTSTART;TZID="UTC-05:00":20270312T190500
-UID:pbruins-838c4471544f@funotronic
-DESCRIPTION:AHL hockey: the P-Bruins host the Hamilton Hammers at the Amic
- a Mutual Pavilion.\nhttps://am.ticketmaster.com/providence/
+UID:ch-amica-5448bc276338@funotronic
+DESCRIPTION:Buy Tickets > Buy Save $10 > Event Details: The P-Bruins take 
+ on Hamilton on this special night at The AMP\, honoring the brave First Re
+ sponders in our community!\nhttps://www.providencebruins.com/games/mar12vs
+ ham
 LOCATION:Amica Mutual Pavilion\, 1 La Salle Square
-URL:https://www.providencebruins.com/schedule
+URL:https://www.amicamutualpavilion.com/events/detail/providence-bruins-vs
+ -hamilton-0312
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Beautiful Noise: The Neil Diamond Musical
@@ -13065,7 +13558,7 @@ SUMMARY:Boston Celtics vs Oklahoma City Thunder
 DTSTART;TZID="UTC-05:00":20270312T193000
 UID:pro-celtics-2c5c4a02bf24@funotronic
 DESCRIPTION:Boston Celtics host the Oklahoma City Thunder at TD Garden.\nr
- esale from $121\nhttps://www.nba.com/celtics/tickets
+ esale from $133\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -13262,6 +13755,20 @@ LOCATION:Museum of Natural History and Planetarium\, 1000 Elmwood Ave\, Pr
  ovidence\, RI 02907\, USA\, 1000 Elmwood Ave Providence 02907
 URL:https://www.providenceri.gov/event/planetarium-show-at-the-rwp-museum-
  of-natural-history/2027-03-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:South County BBQ Pop-Up
+DTSTART;TZID="UTC-05:00":20270313T140000
+DTEND;TZID="UTC-05:00":20270313T200000
+UID:sqs-longlive-5865243d0afe@funotronic
+DESCRIPTION:South County Barbeque is a Rhode Island based\, mobile food se
+ rvice and catering company that features traditional wood fired meats\, sa
+ vory sides\, and unique smoked creations.\nhttps://www.longlivebeerworks.c
+ om/pop-ups/2024/3/7/south-county-bbq-pop-up-gtyjn-w9tka-e76jk-w4rpj-w7xzx-
+ f8gs7
+LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
+URL:https://www.longlivebeerworks.com/pop-ups/2024/3/7/south-county-bbq-po
+ p-up-gtyjn-w9tka-e76jk-w4rpj-w7xzx-f8gs7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boston Bruins vs Calgary Flames
@@ -13603,7 +14110,7 @@ SUMMARY:Boston Celtics vs Sacramento Kings
 DTSTART;TZID="UTC-04:00":20270316T193000
 UID:pro-celtics-d52efb3dd62b@funotronic
 DESCRIPTION:Boston Celtics host the Sacramento Kings at TD Garden.\nresale
-  from $66\nhttps://www.nba.com/celtics/tickets
+  from $74\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -13834,7 +14341,7 @@ SUMMARY:Boston Celtics vs Orlando Magic
 DTSTART;TZID="UTC-04:00":20270318T193000
 UID:pro-celtics-e5283f90f0cb@funotronic
 DESCRIPTION:Boston Celtics host the Orlando Magic at TD Garden.\nresale fr
- om $81\nhttps://www.nba.com/celtics/tickets
+ om $80\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -14513,22 +15020,6 @@ LOCATION:JetBlue Park\, 4 Jersey St\, Boston\, MA
 URL:https://www.mlb.com/redsox/tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HYBRID VALLEY TALKS: The Blackstone Valley in Recent History and M
- emory with Allison Horrocks
-DTSTART;TZID="UTC-04:00":20270321T133000
-DTEND;TZID="UTC-04:00":20270321T153000
-UID:tribe-rihs-021e885b61b1@funotronic
-DESCRIPTION:The Museum of Work & Culture\, a Rhode Island Historical Socie
- ty Museum\, will host its annual Valley Talks series\, featuring six free 
- lectures on the essentials of the Blackstone Valley’s history\, culminat
- ing Sunday\, March 21st at 1:30pm .\nhttps://www.rihs.org/event/hybrid-val
- ley-talks-the-blackstone-valley-in-recent-history-and-memory-with-allison-
- horrocks/
-LOCATION:Museum of Work & Culture\, 42 S Main St Woonsocket 02895
-URL:https://www.rihs.org/event/hybrid-valley-talks-the-blackstone-valley-i
- n-recent-history-and-memory-with-allison-horrocks/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Bryant Softball vs Cornell University
 DTSTART;TZID="UTC-04:00":20270321T140000
 UID:college-sports-2f5317522a82@funotronic
@@ -14632,6 +15123,19 @@ LOCATION:Alchemy\, 71 Richmond St
 URL:https://alchemyri.net/providence-downtown-alchemy-events
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:National Theatre Live: Who's Afaid of Virginia Woolf?
+DTSTART;VALUE=DATE:20270323
+UID:jpt-2cc74e961af0@funotronic
+DESCRIPTION:Emmy and Golden Globe winner Gillian Anderson stars alongside 
+ Emmy and Tony winner Billy Crudup in this five-star\, powerhouse productio
+ n of Edward Albee’s Who’s Afraid of Virginia Woolf?. Showtimes on the 
+ theater's page.\nhttps://janepickens.com/shows/national-theatre-live-whos-
+ afaid-of-virginia-woolf
+LOCATION:Jane Pickens Theater\, 49 Touro St\, Newport
+URL:https://janepickens.com/shows/national-theatre-live-whos-afaid-of-virg
+ inia-woolf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Brown University Baseball vs Stonehill
 DTSTART;TZID="UTC-04:00":20270323T150000
 DTEND;TZID="UTC-04:00":20270323T180000
@@ -14729,7 +15233,7 @@ SUMMARY:Boston Celtics vs San Antonio Spurs
 DTSTART;TZID="UTC-04:00":20270324T193000
 UID:pro-celtics-f52e6bfadaa5@funotronic
 DESCRIPTION:Boston Celtics host the San Antonio Spurs at TD Garden.\nresal
- e from $169\nhttps://www.nba.com/celtics/tickets
+ e from $167\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -14851,14 +15355,15 @@ URL:https://www.greenwichodeum.com/events/ddxs-the-music-of-duran-duran-an
  d-inxs
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Baseball vs Penn
+SUMMARY:Brown University Baseball vs Penn
 DTSTART;TZID="UTC-04:00":20270326T150000
-UID:college-sports-14cc0780f18e@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21601&amp\;
- sport_id=1
+DTEND;TZID="UTC-04:00":20270326T180000
+UID:brown-events-c5a00bcec1e8@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344328-brown-universi
+ ty-baseball-vs-penn
 LOCATION:Attanasio Family Field at Murray Stadium\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21601&amp;sport_id=
- 1
+URL:https://events.brown.edu/athletics/event/344328-brown-university-baseb
+ all-vs-penn
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Baseball vs University of Maine
@@ -15070,17 +15575,18 @@ LOCATION:The Gamm Theatre\, 1245 Jefferson Blvd
 URL:https://www.gammtheatre.org/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Teddi's Food Truck Pop-Up
+SUMMARY:South County BBQ Pop-Up
 DTSTART;TZID="UTC-04:00":20270327T140000
 DTEND;TZID="UTC-04:00":20270327T200000
-UID:sqs-longlive-07468e1e445c@funotronic
-DESCRIPTION:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food
- -truck-pop-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-
- n3ysl-8h7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-d2gs3
+UID:sqs-longlive-772df0a616df@funotronic
+DESCRIPTION:South County Barbeque is a Rhode Island based\, mobile food se
+ rvice and catering company that features traditional wood fired meats\, sa
+ vory sides\, and unique smoked creations.\nhttps://www.longlivebeerworks.c
+ om/pop-ups/2024/3/7/south-county-bbq-pop-up-gtyjn-w9tka-e76jk-w4rpj-w7xzx-
+ mkb99
 LOCATION:Long Live Beerworks | Providence\, 40R Sprague Street
-URL:https://www.longlivebeerworks.com/pop-ups/2023/6/3/teddis-food-truck-p
- op-up-kgaeb-3zcan-rhdkz-59m2e-nnfcd-hwhm6-44tha-zpky9-hx4ct-l9p4k-n3ysl-8h
- 7ws-a8fg5-enejb-pm79g-fcjfb-adbkd-d2gs3
+URL:https://www.longlivebeerworks.com/pop-ups/2024/3/7/south-county-bbq-po
+ p-up-gtyjn-w9tka-e76jk-w4rpj-w7xzx-mkb99
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Worcester Red Sox vs Scranton/Wilkes-Barre Highlanders
@@ -15195,15 +15701,14 @@ LOCATION:Conaty Park\, Smithfield
 URL:https://bryantbulldogs.com/calendar.aspx?game_id=12787&amp;sport_id=15
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown University Baseball vs Penn
+SUMMARY:Brown Baseball vs Penn
 DTSTART;TZID="UTC-04:00":20270328T130000
-DTEND;TZID="UTC-04:00":20270328T160000
-UID:brown-events-9151a0324617@funotronic
-DESCRIPTION:https://events.brown.edu/athletics/event/344326-brown-universi
- ty-baseball-vs-penn
+UID:college-sports-566c3a25b9ad@funotronic
+DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21603&amp\;
+ sport_id=1
 LOCATION:Attanasio Family Field at Murray Stadium\, Providence
-URL:https://events.brown.edu/athletics/event/344326-brown-university-baseb
- all-vs-penn
+URL:https://admin.brownbears.com/calendar.aspx?game_id=21603&amp;sport_id=
+ 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bryant Baseball vs University of Maine
@@ -15414,7 +15919,7 @@ DESCRIPTION:By William Shakespeare Directed by Ben Steinfeld Running in ro
  tating repertory with The Roommate February 12 – March 22\, 2026 A freew
  heeling blend of comedy and tragedy\, Shakespeare’s The Winter’s Tale 
  is a journey through jealousy…\nhttps://trinityrep.my.salesforce-sites.c
- om/ticket/#/instances/a0FQr00000ETxRFMA1
+ om/ticket/#/instances/a0FQr00000ETvhBMAT
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
 END:VEVENT
@@ -15540,7 +16045,7 @@ SUMMARY:Boston Celtics vs Miami Heat
 DTSTART;TZID="UTC-04:00":20270402T193000
 UID:pro-celtics-cf65b035338e@funotronic
 DESCRIPTION:Boston Celtics host the Miami Heat at TD Garden.\nresale from 
- $127\nhttps://www.nba.com/celtics/tickets
+ $128\nhttps://www.nba.com/celtics/tickets
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
 URL:https://www.nba.com/celtics/tickets
 END:VEVENT
@@ -17068,7 +17573,7 @@ UID:ch-shubertnh-cb1e896a352f@funotronic
 DESCRIPTION:Recently featured in Essence Magazine\, Orchestra Noir is brin
  ging its all-new Culture 2000 Tour II to New Haven. Experience the biggest
   Hip-Hop and R&B hits of the 2000s reimagined with the power of a live orc
- hestra.\nhttps://www.shubert.com/events/detail/orchestra-noir
+ hestra.\nhttps://my.shubert.com/12095/12097
 LOCATION:Shubert Theatre\, 247 College St\, New Haven\, CT
 URL:https://www.shubert.com/events/detail/orchestra-noir
 END:VEVENT
@@ -17177,24 +17682,37 @@ LOCATION:Chapey Field at Anderson Stadium\, Providence
 URL:https://admin.friars.com/calendar.aspx?game_id=13070&amp;sport_id=6
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Softball vs Dartmouth College
+SUMMARY:Brown University Softball vs Dartmouth College
 DTSTART;TZID="UTC-04:00":20270417T123000
-UID:college-sports-f8737b6628a5@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21673&amp\;
- sport_id=21
+DTEND;TZID="UTC-04:00":20270417T143000
+UID:brown-events-f4fe958646d3@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344999-brown-universi
+ ty-softball-vs-dartmouth-college
 LOCATION:Brown Softball Field\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21673&amp;sport_id=
- 21
+URL:https://events.brown.edu/athletics/event/344999-brown-university-softb
+ all-vs-dartmouth-college
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Women's Lacrosse vs Columbia
+SUMMARY:Brown University Women’s Lacrosse vs Columbia
 DTSTART;TZID="UTC-04:00":20270417T130000
-UID:college-sports-fafe5ec91e4b@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21726&amp\;
- sport_id=29
+DTEND;TZID="UTC-04:00":20270417T160000
+UID:brown-events-3892bdf61478@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/345277-brown-universi
+ ty-womens-lacrosse-vs-columbia
 LOCATION:Stevenson-Pincince Field\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21726&amp;sport_id=
- 29
+URL:https://events.brown.edu/athletics/event/345277-brown-university-women
+ s-lacrosse-vs-columbia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brown University Women’s Tennis vs Cornell
+DTSTART;TZID="UTC-04:00":20270417T130000
+DTEND;TZID="UTC-04:00":20270417T160000
+UID:brown-events-00dad1b2b3cc@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344931-brown-universi
+ ty-womens-tennis-vs-cornell
+LOCATION:Providence\, R.I.\, Providence
+URL:https://events.brown.edu/athletics/event/344931-brown-university-women
+ s-tennis-vs-cornell
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Planetarium Show at the RWP Museum of Natural History
@@ -17212,14 +17730,15 @@ URL:https://www.providenceri.gov/event/planetarium-show-at-the-rwp-museum-
  of-natural-history/2027-04-17/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brown Softball vs Dartmouth College
+SUMMARY:Brown University Softball vs Dartmouth College
 DTSTART;TZID="UTC-04:00":20270417T150000
-UID:college-sports-511e0e9bd88f@funotronic
-DESCRIPTION:https://admin.brownbears.com/calendar.aspx?game_id=21674&amp\;
- sport_id=21
+DTEND;TZID="UTC-04:00":20270417T170000
+UID:brown-events-c9bcd8197abf@funotronic
+DESCRIPTION:https://events.brown.edu/athletics/event/344998-brown-universi
+ ty-softball-vs-dartmouth-college
 LOCATION:Brown Softball Field\, Providence
-URL:https://admin.brownbears.com/calendar.aspx?game_id=21674&amp;sport_id=
- 21
+URL:https://events.brown.edu/athletics/event/344998-brown-university-softb
+ all-vs-dartmouth-college
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jeffrey Keller
@@ -17691,6 +18210,19 @@ DESCRIPTION:By August Wilson Directed by Josiah Davis Ongoing Holiday Sale
  force-sites.com/ticket/#/instances/a0FQr00000NZ41tMAD
 LOCATION:Dowling Theater\, Providence
 URL:https://www.trinityrep.com/shows/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Wailers - Exodus 2027 World Tour
+DTSTART;TZID="UTC-04:00":20270422T200000
+DTEND;TZID="UTC-04:00":20270422T220000
+UID:narrows-01caec45a930@funotronic
+DESCRIPTION:Thursday\, April 22\, 2027 $65 Advance | $68 Day of Show [all-
+ in pricing\, no additional fees] Doors 7pm | Show 8pm THE WAILERS — EXOD
+ US 2027 WORLD TOUR - ALBUM OF THE CENTURY In 2027\, The Wailers celebrate 
+ the 50th anniversary of one of the…\nhttps://narrowscenter.showare.com/e
+ ventperformances.asp?evt=586
+LOCATION:Narrows Center for the Arts\, 16 Anawan St\, Fall River\, MA
+URL:https://narrowscenter.showare.com/eventperformances.asp?evt=586
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Climate\, Water\, & Food Security in Africa Conference
@@ -19258,17 +19790,6 @@ DESCRIPTION:https://events.brown.edu/general/event/343735-sleep-eeg-finger
 LOCATION:Zoom\, Providence
 URL:https://events.brown.edu/general/event/343735-sleep-eeg-fingerprints-p
  rovide-a-powerful-new-tool
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blood Drive with RI Blood Center at Student Health & Wellness
-DTSTART;TZID="UTC-04:00":20270511T090000
-DTEND;TZID="UTC-04:00":20270511T170000
-UID:brown-events-c1f7f0dccb7d@funotronic
-DESCRIPTION:Free\nhttps://events.brown.edu/live/events/334936-blood-drive-
- with-ri-blood-center-at-student-health-we
-LOCATION:450 Brook St\, Multipurpose Room\, Brown University
-URL:https://events.brown.edu/live/events/334936-blood-drive-with-ri-blood-
- center-at-student-health-we
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Worcester Red Sox vs Buffalo Bisons
